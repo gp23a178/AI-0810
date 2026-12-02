@@ -1,0 +1,154 @@
+{
+  "test_games": 8,
+  "test_positions": 9308,
+  "models": {
+    "pifw_mse_high_dan_200": {
+      "saved_as": "pifw_mse_high_dan_200",
+      "loss": "mse",
+      "train_games": 200,
+      "achievement_day_train_games": 7,
+      "model_mae": 0.4354358911514282,
+      "uniform_expected_mae": 0.4686168996977198,
+      "allocation_cases": 256,
+      "mean_matched_tiles_per_opponent": {
+        "uniform": 3.9635416666666665,
+        "proportional": 5.446614583333333,
+        "joint": 5.829427083333333
+      },
+      "display": {
+        "threshold": 0.35,
+        "hits": 4399,
+        "shown": 9161,
+        "precision": 0.48018775242877415
+      },
+      "model_mse": 0.34574273228645325,
+      "expected_total_per_opponent": 11.71190357208252,
+      "actual_total_per_opponent": 12.384803394929094,
+      "feasible_negative_mean_expected": 0.3174687325954437,
+      "presence": {
+        "threshold_expected_count": 0.5,
+        "precision": 0.5112877951861683,
+        "recall": 0.40465769120075684,
+        "f1": 0.45176605336042996,
+        "false_positives": 426029,
+        "false_negatives": 655738
+      },
+      "by_game_mae": {
+        "2011020613gm-00a9-0000-3774f8d1": 0.43439605832099915,
+        "2011120822gm-00a9-0000-d9e166ec": 0.4317585229873657,
+        "2014021221gm-00a9-0000-23324af3": 0.42979589104652405,
+        "2014092702gm-00a9-0000-b9482be0": 0.43087878823280334,
+        "2015042022gm-00a9-0000-e28a3f54": 0.4442937970161438,
+        "2021032711gm-00a9-0000-78b3c374": 0.4364660382270813,
+        "2022050811gm-00a9-0000-0972fc19": 0.4353806674480438,
+        "2024120321gm-00a9-0000-7b9af3aa": 0.4661610722541809
+      },
+      "by_event": {
+        "initial": {
+          "positions": 89,
+          "model_mae": 0.5048949718475342,
+          "uniform_expected_mae": 0.5041931674124798
+        },
+        "draw": {
+          "positions": 4398,
+          "model_mae": 0.4387827515602112,
+          "uniform_expected_mae": 0.47154137790711637
+        },
+        "discard": {
+          "positions": 4527,
+          "model_mae": 0.43168339133262634,
+          "uniform_expected_mae": 0.4656033334847875
+        },
+        "meld": {
+          "positions": 164,
+          "model_mae": 0.41967663168907166,
+          "uniform_expected_mae": 0.4534522772389399
+        },
+        "riichi": {
+          "positions": 125,
+          "model_mae": 0.42876172065734863,
+          "uniform_expected_mae": 0.47335471520939154
+        },
+        "dora": {
+          "positions": 5,
+          "model_mae": 0.3364157974720001,
+          "uniform_expected_mae": 0.37042537943483167
+        }
+      }
+    },
+    "pifw_count_distribution_0to4_200": {
+      "saved_as": "pifw_count_distribution_0to4_200",
+      "loss": "sparse_categorical_crossentropy",
+      "train_games": 200,
+      "achievement_day_train_games": 7,
+      "model_mae": 0.42937132716178894,
+      "uniform_expected_mae": 0.4686168996977198,
+      "allocation_cases": 256,
+      "mean_matched_tiles_per_opponent": {
+        "uniform": 3.9635416666666665,
+        "proportional": 5.446614583333333,
+        "joint": 5.811197916666667
+      },
+      "display": {
+        "threshold": 0.35,
+        "hits": 4399,
+        "shown": 9175,
+        "precision": 0.4794550408719346
+      },
+      "model_mse": 0.34458741545677185,
+      "expected_total_per_opponent": 11.575363159179688,
+      "actual_total_per_opponent": 12.384803394929094,
+      "feasible_negative_mean_expected": 0.30962204933166504,
+      "presence": {
+        "threshold_expected_count": 0.5,
+        "precision": 0.5067243098561982,
+        "recall": 0.4207610534142814,
+        "f1": 0.4597589629962516,
+        "false_positives": 451146,
+        "false_negatives": 638001
+      },
+      "by_game_mae": {
+        "2011020613gm-00a9-0000-3774f8d1": 0.42746803164482117,
+        "2011120822gm-00a9-0000-d9e166ec": 0.42303186655044556,
+        "2014021221gm-00a9-0000-23324af3": 0.4240967333316803,
+        "2014092702gm-00a9-0000-b9482be0": 0.42643558979034424,
+        "2015042022gm-00a9-0000-e28a3f54": 0.43813368678092957,
+        "2021032711gm-00a9-0000-78b3c374": 0.4304216802120209,
+        "2022050811gm-00a9-0000-0972fc19": 0.42987677454948425,
+        "2024120321gm-00a9-0000-7b9af3aa": 0.4606815576553345
+      },
+      "by_event": {
+        "initial": {
+          "positions": 89,
+          "model_mae": 0.5054865479469299,
+          "uniform_expected_mae": 0.5041931674124798
+        },
+        "draw": {
+          "positions": 4398,
+          "model_mae": 0.4329044222831726,
+          "uniform_expected_mae": 0.47154137790711637
+        },
+        "discard": {
+          "positions": 4527,
+          "model_mae": 0.4253827631473541,
+          "uniform_expected_mae": 0.4656033334847875
+        },
+        "meld": {
+          "positions": 164,
+          "model_mae": 0.4125232398509979,
+          "uniform_expected_mae": 0.4534522772389399
+        },
+        "riichi": {
+          "positions": 125,
+          "model_mae": 0.42155423760414124,
+          "uniform_expected_mae": 0.47335471520939154
+        },
+        "dora": {
+          "positions": 5,
+          "model_mae": 0.32610011100769043,
+          "uniform_expected_mae": 0.37042537943483167
+        }
+      }
+    }
+  }
+}

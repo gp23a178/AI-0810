@@ -1,0 +1,34 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796130000.170194    1344 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796130003.109509    1344 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+達成日当日の 7 対局を学習側だけに追加します
+公開局面を抽出中: 学習 39対局 / 評価 8対局
+学習 42652局面・511824行 / 評価 9308局面 / 特徴量 1230
+Epoch 1/12
+3999/3999 - 26s - 7ms/step - loss: 0.3257 - mae: 0.4278
+Epoch 2/12
+3999/3999 - 21s - 5ms/step - loss: 0.3045 - mae: 0.4024
+Epoch 3/12
+3999/3999 - 23s - 6ms/step - loss: 0.2955 - mae: 0.3920
+Epoch 4/12
+3999/3999 - 23s - 6ms/step - loss: 0.2905 - mae: 0.3862
+Epoch 5/12
+3999/3999 - 22s - 5ms/step - loss: 0.2876 - mae: 0.3828
+Epoch 6/12
+3999/3999 - 24s - 6ms/step - loss: 0.2857 - mae: 0.3806
+Epoch 7/12
+3999/3999 - 27s - 7ms/step - loss: 0.2846 - mae: 0.3791
+Epoch 8/12
+3999/3999 - 26s - 7ms/step - loss: 0.2836 - mae: 0.3778
+Epoch 9/12
+3999/3999 - 25s - 6ms/step - loss: 0.2831 - mae: 0.3771
+Epoch 10/12
+3999/3999 - 23s - 6ms/step - loss: 0.2826 - mae: 0.3764
+Epoch 11/12
+3999/3999 - 22s - 6ms/step - loss: 0.2823 - mae: 0.3759
+Epoch 12/12
+3999/3999 - 23s - 6ms/step - loss: 0.2818 - mae: 0.3755
+Fitting discard pattern on training games
+{"model_mae": 0.43914473056793213, "uniform_expected_mae": 0.4686168996977198, "allocation_cases": 256, "mean_matched_tiles_per_opponent": {"uniform": 3.9635416666666665, "proportional": 5.446614583333333, "joint": 5.3671875}, "by_event": {"initial": {"positions": 89, "model_mae": 0.5100529193878174, "uniform_expected_mae": 0.5041931674124798}, "draw": {"positions": 4398, "model_mae": 0.44245103001594543, "uniform_expected_mae": 0.47154137790711637}, "discard": {"positions": 4527, "model_mae": 0.43539005517959595, "uniform_expected_mae": 0.4656033334847875}, "meld": {"positions": 164, "model_mae": 0.4231047034263611, "uniform_expected_mae": 0.4534522772389399}, "riichi": {"positions": 125, "model_mae": 0.43246737122535706, "uniform_expected_mae": 0.47335471520939154}, "dora": {"positions": 5, "model_mae": 0.36130088567733765, "uniform_expected_mae": 0.37042537943483167}}}
+モデル作成完了: /home/p-user/WSL/AI-0810/tenhou_data/models/39_games/pifw_mse_discard_order_tedashi_tsumogiri_39

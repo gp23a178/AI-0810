@@ -1,0 +1,31 @@
+{
+  "pifw_mse_high_dan_200": {
+    "rounded_expected_tile_count_accuracy": 0.6703578831618595,
+    "rounded_expected_2plus_recall": 0.00017788558722458056,
+    "joint_2plus": {
+      "actual": 1650,
+      "predicted": 9,
+      "hits": 1,
+      "recall": 0.0006060606060606061,
+      "precision": 0.1111111111111111
+    }
+  },
+  "pifw_count_distribution_0to4_200": {
+    "native_distribution_nll": 0.6941967606544495,
+    "native_distribution_brier": 0.3981796205043793,
+    "native_mode_tile_count_accuracy": 0.7105399529816224,
+    "native_mode_2plus_recall": 0.002498483929654336,
+    "native_presence_probability_half": {
+      "f1": 0.27565182192335325,
+      "precision": 0.5611892597385213,
+      "recall": 0.1826951274096711
+    },
+    "joint_2plus": {
+      "actual": 1650,
+      "predicted": 20,
+      "hits": 8,
+      "recall": 0.0048484848484848485,
+      "precision": 0.4
+    }
+  }
+}

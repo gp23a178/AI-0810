@@ -1,0 +1,43 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796172779.889027    5863 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796172781.135449    5863 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Training games 200, positions 214620 rows 2575440 features 390
+Epoch 1/12
+Saved completed epoch 1
+20121/20121 - 67s - 3ms/step - count_accuracy: 0.7066 - loss: 0.7017
+Epoch 2/12
+Saved completed epoch 2
+20121/20121 - 68s - 3ms/step - count_accuracy: 0.7069 - loss: 0.7000
+Epoch 3/12
+Saved completed epoch 3
+20121/20121 - 65s - 3ms/step - count_accuracy: 0.7071 - loss: 0.6995
+Epoch 4/12
+Saved completed epoch 4
+20121/20121 - 66s - 3ms/step - count_accuracy: 0.7072 - loss: 0.6988
+Epoch 5/12
+Saved completed epoch 5
+20121/20121 - 65s - 3ms/step - count_accuracy: 0.7073 - loss: 0.6985
+Epoch 6/12
+Saved completed epoch 6
+20121/20121 - 66s - 3ms/step - count_accuracy: 0.7074 - loss: 0.6981
+Epoch 7/12
+Saved completed epoch 7
+20121/20121 - 64s - 3ms/step - count_accuracy: 0.7074 - loss: 0.6980
+Epoch 8/12
+Saved completed epoch 8
+20121/20121 - 65s - 3ms/step - count_accuracy: 0.7075 - loss: 0.6980
+Epoch 9/12
+Saved completed epoch 9
+20121/20121 - 65s - 3ms/step - count_accuracy: 0.7074 - loss: 0.6980
+Epoch 10/12
+Saved completed epoch 10
+20121/20121 - 65s - 3ms/step - count_accuracy: 0.7075 - loss: 0.6979
+Epoch 11/12
+Saved completed epoch 11
+20121/20121 - 65s - 3ms/step - count_accuracy: 0.7074 - loss: 0.6979
+Epoch 12/12
+Saved completed epoch 12
+20121/20121 - 66s - 3ms/step - count_accuracy: 0.7074 - loss: 0.6979
+Fitting the same six-signal discard correction on training games only
+Completed probability model: /home/p-user/WSL/AI-0810/tenhou_data/models/200_games/pifw_count_distribution_0to4_200

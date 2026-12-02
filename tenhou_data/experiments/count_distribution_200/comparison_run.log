@@ -1,0 +1,93 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796173718.162396    8856 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796173718.182843    8856 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796173719.215138    8856 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+牌ごとの0〜4枚の確率分布を直接学習するモデルの比較
+
+従来モデル: pifw_mse_high_dan_200
+新モデル: pifw_count_distribution_0to4_200
+同じ学習200対局・214620局面・2575440対象行。評価8対局・9308局面を固定。対局IDの重複なし。
+入力390特徴量と正規化統計、隠れ層64/32、ReLU、Dropout0.15、L2=0.001を一致。
+全学習行を使用し、クラス重み・正負例の再サンプリングは追加していない。
+12epoch、batch128、Adam学習率0.001、seed42。新モデルの隠れ層・出力層は独立に初期化し、既存モデルの学習済み重みは流用していない。
+変更点: 34期待枚数のMSE回帰から、34牌種×5枚数のSoftmaxと疎カテゴリ交差エントロピーへ変更。
+初期分布は公開残り牌プールからの超幾何分布。初期期待枚数は従来の残り牌比例予測と一致。
+公開残り枚数や対象者の伏せ牌枚数を超えるクラスは確率0。牌ごとの周辺分布であり、手牌全体の同時分布ではない。
+出力ヘッドのパラメータ数は増加する。出力形式・損失・分布の表現に必要な制約以外はできるだけ一致させた。
+主比較はP(0)..P(4)から期待枚数=sum(k*P(k))を計算し、従来と同じ最小費用流で整数配分。分布に基づく別の配分器は導入していない。
+両モデルに同じ6信号・正則化500の打牌傾向補正を適用。係数はそれぞれ学習対局のみで推定。
+SavedModelのcount_probabilitiesは補正前の学習済み確率。HandPredictorの期待枚数には追加の線形補正が入るため、その平均とは区別する。
+保有判定は期待枚数0.5以上、表示は整数配分かつ期待枚数0.35以上。従来と同じ。
+MAE/MSE/F1は評価全体、一致枚数・表示的中率は共通seed42の256観測（相手768人分）。
+
+主比較（補正後）: 指標 / 従来MSE200 / 新0〜4枚分布200
+MAE / 0.435435891 / 0.429371327
+MSE / 0.345742732 / 0.344587415
+保有判定F1 / 0.451766053 / 0.459758963
+平均一致枚数 / 5.829427083 / 5.811197917
+表示牌的中率 / 0.480187752 / 0.479455041
+
+補正前同士: 指標 / 従来MSE200 / 新0〜4枚分布200
+MAE / 0.458013505 / 0.446836978
+MSE / 0.351079971 / 0.348088920
+保有判定F1 / 0.446983443 / 0.452738226
+平均一致枚数 / 5.648437500 / 5.666666667
+表示牌的中率 / 0.464594128 / 0.467597101
+
+対局別MAE（補正後） / 従来 / 新モデル
+2011020613gm-00a9-0000-3774f8d1 / 0.434396058 / 0.427468032
+2011120822gm-00a9-0000-d9e166ec / 0.431758523 / 0.423031867
+2014021221gm-00a9-0000-23324af3 / 0.429795891 / 0.424096733
+2014092702gm-00a9-0000-b9482be0 / 0.430878788 / 0.426435590
+2015042022gm-00a9-0000-e28a3f54 / 0.444293797 / 0.438133687
+2021032711gm-00a9-0000-78b3c374 / 0.436466038 / 0.430421680
+2022050811gm-00a9-0000-0972fc19 / 0.435380667 / 0.429876775
+2024120321gm-00a9-0000-7b9af3aa / 0.466161072 / 0.460681558
+対局別MAE改善: 8対局中8件。
+
+追加の分布診断（主指標とは別）:
+{
+  "pifw_mse_high_dan_200": {
+    "rounded_expected_tile_count_accuracy": 0.6703578831618595,
+    "rounded_expected_2plus_recall": 0.00017788558722458056,
+    "joint_2plus": {
+      "actual": 1650,
+      "predicted": 9,
+      "hits": 1,
+      "recall": 0.0006060606060606061,
+      "precision": 0.1111111111111111
+    }
+  },
+  "pifw_count_distribution_0to4_200": {
+    "native_distribution_nll": 0.6941967606544495,
+    "native_distribution_brier": 0.3981796205043793,
+    "native_mode_tile_count_accuracy": 0.7105399529816224,
+    "native_mode_2plus_recall": 0.002498483929654336,
+    "native_presence_probability_half": {
+      "f1": 0.27565182192335325,
+      "precision": 0.5611892597385213,
+      "recall": 0.1826951274096711
+    },
+    "joint_2plus": {
+      "actual": 1650,
+      "predicted": 20,
+      "hits": 8,
+      "recall": 0.0048484848484848485,
+      "precision": 0.4
+    }
+  }
+}
+牌単位の枚数正答率は0枚の多さに影響される。丸め値と分布最頻値の比較であり、主比較の制約付き手牌とは異なる。
+NLL/Brierは新モデルの生の分布に対する値。従来MSEモデルには直接学習した確率分布がないため同じ列の値は作らない。
+offline_probability_example.jsonに固定評価サンプル1件の0〜4枚分布を保存。実手牌はオフライン評価用として明示。
+
+条件上の限界:
+既存200対局版は途中保存から再開しており、学習中のshuffle乱数列までの完全一致は保証しない。
+既存の評価8対局を繰り返し使用。1seedであり、最終判断には新しい独立評価対局での確認が必要。
+GUI/engineや既定モデルは変更していない。
+
+再実行:
+python tenhou_data/experiments/count_distribution_200/train.py
+python tenhou_data/experiments/count_distribution_200/compare.py

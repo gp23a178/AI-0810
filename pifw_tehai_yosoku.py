@@ -12,7 +12,8 @@ PRE_DISCARD_SCHEMA = 'pifw-mahjong-observation-v1'
 SCHEMA = 'pifw-mahjong-observation-v2'
 TILE_IDS = range(1, 35)
 DISPLAY_THRESHOLD = 0.35
-FEATURE_PROFILES = ('counts', 'recent')
+FEATURE_PROFILES = ('counts', 'recent', 'discard_sequence')
+HISTORY_SLOTS = 24
 MODELS_DIR = Path(__file__).resolve().parent / 'tenhou_data/models'
 MSE_BASELINE = 'pifw_mse_baseline'
 MSE_BASELINE_SOURCE = 'pifw_02'
@@ -51,6 +52,10 @@ def feature_names(profile, schema=SCHEMA):
             names.append(f'seat{seat}_concealed_size')
         if profile == 'recent':
             names.extend(f'seat{seat}_last{back}_{tile}' for back in range(1, 4) for tile in TILE_IDS)
+    if profile == 'discard_sequence':
+        for turn in range(1, HISTORY_SLOTS + 1):
+            names.extend(f'target_discard{turn}_tile_{tile}' for tile in TILE_IDS)
+            names.append(f'target_discard{turn}_tsumogiri')
     names.extend(f'target_relative_{seat}' for seat in range(1, 4))
     names.extend(f'remaining_{tile}' for tile in TILE_IDS)
     return names + ['target_concealed_size']
@@ -75,6 +80,8 @@ def encode_observation(observation, profile, feature_schema=None):
         raise ValueError('公開局面JSONのスキーマが一致しません')
     if schema == SCHEMA:
         fields.add('concealed_sizes')
+    if profile == 'discard_sequence':
+        fields.add('discard_history')
     if set(observation) != fields:
         raise ValueError('公開局面JSONの項目が一致しません')
     feature_schema = feature_schema or schema
@@ -116,6 +123,13 @@ def encode_observation(observation, profile, feature_schema=None):
     if min(remaining) < 0:
         raise ValueError('同種の可視牌が4枚を超えています。鳴かれた牌の二重計上を確認してください')
 
+    histories = observation.get('discard_history')
+    if profile == 'discard_sequence':
+        if (not isinstance(histories, list) or len(histories) != 4
+                or any(not isinstance(h, list) or len(h) > HISTORY_SLOTS for h in histories)
+                or any(type(t) is not int or abs(t) not in TILE_IDS for h in histories for t in h)):
+            raise ValueError('discard_history requires four chronological signed tile lists; negative means tsumogiri')
+
     common = own + dora
     for offset in range(4):
         seat = (observer + offset) % 4
@@ -131,8 +145,16 @@ def encode_observation(observation, profile, feature_schema=None):
     sizes = [concealed[seat] for seat in seats]
     if sum(sizes) > sum(remaining):
         raise ValueError('見えていない牌が3人分の伏せ牌を満たしません')
-    rows = [common + [int(index == target) for index in range(3)] + remaining + [size]
-            for target, size in enumerate(sizes)]
+    rows = []
+    for target, size in enumerate(sizes):
+        history_features = []
+        if profile == 'discard_sequence':
+            history = histories[seats[target]]
+            for turn in range(HISTORY_SLOTS):
+                tile = history[turn] if turn < len(history) else 0
+                history_features.extend(int(abs(tile) == kind) for kind in TILE_IDS)
+                history_features.append(int(tile < 0))
+        rows.append(common + history_features + [int(index == target) for index in range(3)] + remaining + [size])
     return rows, seats, remaining, sizes
 
 
@@ -213,7 +235,7 @@ class HandPredictor:
         if self.discard_pattern is not None:
             import math
             weights = self.discard_pattern.get('coefficients', [])
-            if (self.profile != 'counts' or self.discard_pattern.get('version') != 1
+            if (self.profile not in ('counts', 'discard_sequence') or self.discard_pattern.get('version') != 1
                     or len(weights) != 6 or not all(math.isfinite(w) for w in weights)):
                 raise ValueError('Invalid discard pattern coefficients')
 

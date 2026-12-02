@@ -335,12 +335,12 @@ source ~/WSL/venv/bin/activate
     printf '%s\n' "$command"
     [ "$command" = quit ] && break
   done
-} | (cd ~/AI-1009/pifw_engine && bin/pifw -ncsx) \
+} | (cd ~/gp23a178/pifw_engine && bin/pifw -ncsx) \
   | sed -un '/^{"schema":"pifw-mahjong-observation-v2",/p' \
   | python pifw_tehai_yosoku.py --stream --allocation joint
 ```
 
-この例では先手は1Pで、観測席は2Pです。最初の予測に続けて、同じ端末に `genmove 1P` を入力すると先手のAI着手を進めます。`play` で手動着手もできます。`quit` で終了します。別端末でソースからエンジンを作るには `(cd ~/AI-1009/pifw_engine && make -j4)` を実行します。Unityで使う場合は「Unityの4人麻雀で手牌予測を表示する」を参照してください。
+この例では先手は1Pで、観測席は2Pです。最初の予測に続けて、同じ端末に `genmove 1P` を入力すると先手のAI着手を進めます。`play` で手動着手もできます。`quit` で終了します。別端末でソースからエンジンを作るには `(cd ~/gp23a178/pifw_engine && make -j4)` を実行します。Unityで使う場合は「Unityの4人麻雀で手牌予測を表示する」を参照してください。
 
 1局面だけ取得するコマンドは `mahjong_public_observation 2P` です。そのJSONを `python pifw_tehai_yosoku.py` の標準入力に渡すか、`--input` でファイルを指定できます。出力の席番号は0始まりです。
 

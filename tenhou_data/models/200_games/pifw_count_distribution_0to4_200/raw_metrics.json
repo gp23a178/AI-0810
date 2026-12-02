@@ -1,0 +1,70 @@
+{
+  "model_mae": 0.4468369781970978,
+  "uniform_expected_mae": 0.4686168996977198,
+  "allocation_cases": 256,
+  "mean_matched_tiles_per_opponent": {
+    "uniform": 3.9635416666666665,
+    "proportional": 5.446614583333333,
+    "joint": 5.666666666666667
+  },
+  "display": {
+    "threshold": 0.35,
+    "hits": 4322,
+    "shown": 9243,
+    "precision": 0.4675971005084929
+  },
+  "model_mse": 0.34808892011642456,
+  "expected_total_per_opponent": 12.378750801086426,
+  "actual_total_per_opponent": 12.384803394929094,
+  "feasible_negative_mean_expected": 0.34102559089660645,
+  "presence": {
+    "threshold_expected_count": 0.5,
+    "precision": 0.4900088396761887,
+    "recall": 0.4207365402057475,
+    "f1": 0.4527382261380638,
+    "false_positives": 482317,
+    "false_negatives": 638028
+  },
+  "by_game_mae": {
+    "2011020613gm-00a9-0000-3774f8d1": 0.444136381149292,
+    "2011120822gm-00a9-0000-d9e166ec": 0.4432859420776367,
+    "2014021221gm-00a9-0000-23324af3": 0.44382745027542114,
+    "2014092702gm-00a9-0000-b9482be0": 0.4440120756626129,
+    "2015042022gm-00a9-0000-e28a3f54": 0.4560454189777374,
+    "2021032711gm-00a9-0000-78b3c374": 0.4454502761363983,
+    "2022050811gm-00a9-0000-0972fc19": 0.4455665051937103,
+    "2024120321gm-00a9-0000-7b9af3aa": 0.47768592834472656
+  },
+  "by_event": {
+    "initial": {
+      "positions": 89,
+      "model_mae": 0.5054865479469299,
+      "uniform_expected_mae": 0.5041931674124798
+    },
+    "draw": {
+      "positions": 4398,
+      "model_mae": 0.45008713006973267,
+      "uniform_expected_mae": 0.47154137790711637
+    },
+    "discard": {
+      "positions": 4527,
+      "model_mae": 0.44331201910972595,
+      "uniform_expected_mae": 0.4656033334847875
+    },
+    "meld": {
+      "positions": 164,
+      "model_mae": 0.4306070804595947,
+      "uniform_expected_mae": 0.4534522772389399
+    },
+    "riichi": {
+      "positions": 125,
+      "model_mae": 0.4438057541847229,
+      "uniform_expected_mae": 0.47335471520939154
+    },
+    "dora": {
+      "positions": 5,
+      "model_mae": 0.3437131345272064,
+      "uniform_expected_mae": 0.37042537943483167
+    }
+  }
+}

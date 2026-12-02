@@ -76,6 +76,12 @@ def examples(paths, profile, schema):
                     dora_indicators=[RED_BASE.get(tile, tile) for n in range(1, 6)
                                      if (tile := int(row[f'dora_{n}']))],
                 )
+                if profile == 'discard_sequence':
+                    public_observation['discard_history'] = [
+                        [(1 if (raw := int(row[f'p{seat}_disc_{n}'])) > 0 else -1)
+                         * RED_BASE.get(abs(raw), abs(raw))
+                         for n in range(1, 25) if int(row[f'p{seat}_disc_{n}'])]
+                        for seat in range(4)]
                 if schema == SCHEMA:
                     public_observation['concealed_sizes'] = concealed
                 hand_counts = [tile_counts(hand) for hand in hands]
@@ -124,7 +130,12 @@ def build_model(tf, train, width, learning_rate, loss='mse'):
     ratio = ops.clip(size / ops.maximum(ops.sum(remaining, axis=-1, keepdims=True), 1), 0.001, 0.999)
     prior = ops.log(ratio) - ops.log1p(-ratio)
     mean = train.mean(axis=0, dtype=np.float32)
-    variance = np.maximum(train.var(axis=0, dtype=np.float32), 1e-6)
+    # Bound temporary memory for the chronological one-hot features.
+    squared_sum = np.zeros(train.shape[-1], dtype=np.float64)
+    for start in range(0, len(train), 4096):
+        delta = train[start:start + 4096].astype(np.float32) - mean
+        squared_sum += np.square(delta).sum(axis=0, dtype=np.float64)
+    variance = np.maximum(squared_sum / len(train), 1e-6).astype(np.float32)
     x = keras.layers.Normalization(mean=mean, variance=variance)(features)
     for units in (width, max(8, width // 2)):
         x = keras.layers.Dense(units, activation='relu', kernel_regularizer=keras.regularizers.L2(0.001))(x)
@@ -135,7 +146,7 @@ def build_model(tf, train, width, learning_rate, loss='mse'):
     return model
 
 
-def load_dataset(paths, ids, profile, schema=SCHEMA):
+def load_dataset(paths, ids, profile, schema=SCHEMA, *, progress=False):
     import numpy as np
 
     selected = [path for path in paths if path[2]['game_id'] in ids]
@@ -148,6 +159,8 @@ def load_dataset(paths, ids, profile, schema=SCHEMA):
         xs.append(np.asarray(x, dtype=np.uint8))
         ys.append(np.asarray(y, dtype=np.uint8))
         events.append(np.asarray(event, dtype=np.uint8))
+        if progress and len(xs) % 32 == 0:
+            print(f'Loaded observer cases: {sum(len(v) for v in xs)}', flush=True)
     if not xs:
         raise ValueError('学習または評価に使用できる局面がありません')
     return np.concatenate(xs), np.concatenate(ys), np.concatenate(events)
@@ -181,7 +194,7 @@ def count_metrics(predictions, labels, remaining):
     }
 
 
-def evaluate(predict, features, labels, seed, events=None, *, detailed=False):
+def evaluate(predict, features, labels, seed, events=None, *, detailed=False, game_lengths=None):
     import numpy as np
 
     x = features.reshape(-1, features.shape[-1])
@@ -194,19 +207,34 @@ def evaluate(predict, features, labels, seed, events=None, *, detailed=False):
         raise ValueError('予測枚数が公開情報の制約を満たしません')
     indices = random.Random(seed).sample(range(len(features)), min(256, len(features)))
     matched = {}
+    display_hits = display_total = 0
     for strategy in ('uniform', 'proportional', 'joint'):
         total = 0
         for i in indices:
             hands, _ = assign_hands(predictions[i], remaining[i].astype(int).tolist(),
                                     sizes[i].astype(int).tolist(), strategy, seed + i)
             total += int(np.minimum(hands, labels[i]).sum())
+            if strategy == 'joint':
+                shown = np.where(predictions[i] >= DISPLAY_THRESHOLD, hands, 0)
+                display_hits += int(np.minimum(shown, labels[i]).sum())
+                display_total += int(shown.sum())
         matched[strategy] = total / (3 * len(indices))
     errors = np.abs(predictions - labels)
     baseline_errors = np.abs(baseline - labels)
     metrics = {'model_mae': float(errors.mean()), 'uniform_expected_mae': float(baseline_errors.mean()),
                'allocation_cases': len(indices), 'mean_matched_tiles_per_opponent': matched}
     if detailed:
+        metrics['display'] = {'threshold': DISPLAY_THRESHOLD, 'hits': display_hits, 'shown': display_total,
+                              'precision': display_hits / display_total if display_total else 0}
         metrics.update(count_metrics(predictions, labels, remaining))
+    if game_lengths is not None:
+        if sum(length for _, length in game_lengths) != len(features):
+            raise ValueError('Game boundaries do not match evaluation cases')
+        start = 0
+        metrics['by_game_mae'] = {}
+        for game_id, length in game_lengths:
+            metrics['by_game_mae'][game_id] = float(errors[start:start + length].mean())
+            start += length
     if events is not None:
         metrics['by_event'] = {
             name: {'positions': int(mask.sum()) // 4, 'model_mae': float(errors[mask].mean()),
@@ -241,7 +269,7 @@ def achievement_day_games(directory, players, excluded):
     return list(selected.values())
 
 
-def high_dan_games(directory, players, excluded, count, seed):
+def high_dan_games(directory, players, excluded, count, seed, *, per_player_limit=2, required_ids=()):
     # Only pre-achievement matches with a confirmed starting rank.
     from collections import Counter
     from gzip import BadGzipFile
@@ -253,13 +281,15 @@ def high_dan_games(directory, players, excluded, count, seed):
                 and r['game_id'] and r['game_id'] not in excluded
                 and r['game_date'] < by_name[r['source_player']]['achievement_date']]
     random.Random(seed).shuffle(rows)
+    required_ids = set(required_ids)
+    rows.sort(key=lambda row: row['game_id'] not in required_ids)
     wanted = {18: count // 2, 19: (count + 1) // 2}
     selected, seen, per_player = [], set(excluded), Counter()
     unreadable = 0
     for row in rows:
         player = row['source_player']
         game_id = row['game_id']
-        if game_id in seen or per_player[player] >= 2:
+        if game_id in seen or per_player[player] >= per_player_limit:
             continue
         archive = DATA_DIR / 'archives' / Path(by_name[player]['zip_filename']).name
         try:
@@ -285,6 +315,8 @@ def high_dan_games(directory, players, excluded, count, seed):
         per_player[player] += 1
         wanted[rank] -= 1
         if not any(wanted.values()):
+            if not required_ids.issubset(seen):
+                raise ValueError('Required previous training games could not all be selected')
             print(f'Unreadable or unsupported log entries skipped: {unreadable}', flush=True)
             return sorted(selected, key=lambda game: game['game_id'])
     raise ValueError(f'Insufficient matching high-dan games: {wanted}')
@@ -305,13 +337,15 @@ def fit_discard_pattern(predict, features, labels, names):
 
 
 def convert_extra_games(games, directory):
-    (directory / 'games').mkdir()
+    (directory / 'games').mkdir(parents=True, exist_ok=True)
     paths = []
     for game in games:
-        result, error = convert_one((game, str(directory), False))
+        result, error = convert_one((game, str(directory), True))
         if error:
             raise ValueError(f"{error['game_id']}: {error['error']}")
         paths.append((directory / result['csv_file'], directory / result['meta_file'], result))
+        if len(paths) % 20 == 0 or len(paths) == len(games):
+            print(f'Converted extra games: {len(paths)}/{len(games)}', flush=True)
     return paths
 
 
@@ -340,42 +374,153 @@ def train(args, output):
         extra_ids = {game['game_id'] for game in games}
         train_ids |= extra_ids
         print(f'達成日当日の {len(extra_ids)} 対局を学習側だけに追加します', flush=True)
+    expansion = None
+    required_ids = set()
+    if args.expand_training_model:
+        expansion = json.loads((model_path(args.expand_training_model) / 'model.json').read_text())
+        evaluation_ids(expansion)
+        if set(expansion['test_game_ids']) != test_ids:
+            raise ValueError('Expansion evaluation split differs')
+        required_ids = set(expansion['train_game_ids']) - train_ids
     if args.add_high_dan_games:
-        rank_games = high_dan_games(args.input_dir, players, train_ids | test_ids,
-                                    args.add_high_dan_games, args.seed)
+        selection_file = args.extra_cache_dir / 'selection.json' if args.extra_cache_dir else None
+        cached_selection = json.loads(selection_file.read_text()) if selection_file and selection_file.exists() else None
+        settings = {'seed': args.seed, 'extra_games_per_player': args.extra_games_per_player,
+                    'add_high_dan_games': args.add_high_dan_games}
+        if cached_selection and cached_selection.get('selection_settings') == settings:
+            rank_games = [g for g in cached_selection['extra_games'] if g.get('starting_rank_code') in (18,19)]
+            if (len(rank_games) != args.add_high_dan_games or
+                    {g['game_id'] for g in rank_games} & (train_ids | test_ids)):
+                raise ValueError('Cached selection is inconsistent')
+            print('Reusing audited independent-game selection', flush=True)
+        else:
+            rank_games = high_dan_games(args.input_dir, players, train_ids | test_ids,
+                                        args.add_high_dan_games, args.seed,
+                                        per_player_limit=args.extra_games_per_player, required_ids=required_ids)
         games.extend(rank_games)
         train_ids.update(game['game_id'] for game in rank_games)
         output = output.parent / f'{len(train_ids)}_games' / output.name
         if output.exists():
             raise FileExistsError(output)
         print(f'Additional high-dan training games: {len(rank_games)}', flush=True)
+    if expansion is not None:
+        if not set(expansion['train_game_ids']).issubset(train_ids):
+            raise ValueError('Expanded model must retain every previous training game')
+        for key, actual in [('feature_profile', args.features), ('epochs', args.epochs),
+                            ('width', args.width), ('seed', args.seed), ('batch_size', args.batch_size),
+                            ('learning_rate', args.learning_rate), ('loss', args.loss)]:
+            if expansion[key] != actual:
+                raise ValueError(f'Expansion training condition mismatch: {key}')
+    if train_ids & test_ids:
+        raise ValueError('Training and evaluation game IDs overlap')
+    if args.reference_model:
+        reference = json.loads((model_path(args.reference_model) / 'model.json').read_text())
+        for key, actual in [('train_game_ids', sorted(train_ids)), ('test_game_ids', sorted(test_ids)),
+                            ('epochs', args.epochs), ('width', args.width), ('seed', args.seed),
+                            ('batch_size', args.batch_size), ('learning_rate', args.learning_rate)]:
+            if reference[key] != actual:
+                raise ValueError(f'Reference model mismatch: {key}')
+    if args.features == 'discard_sequence':
+        output = model_path(args.name).parent / f'{len(train_ids)}_games' / args.name
     print(f'公開局面を抽出中: 学習 {len(train_ids)}対局 / 評価 {len(test_ids)}対局', flush=True)
-    if games:
+    if games and args.extra_cache_dir:
+        args.extra_cache_dir.mkdir(parents=True, exist_ok=True)
+        (args.extra_cache_dir / 'selection.json').write_text(json.dumps({
+            'train_game_ids': sorted(train_ids), 'test_game_ids': sorted(test_ids),
+            'extra_games': games, 'selection_settings': {'seed': args.seed,
+                'extra_games_per_player': args.extra_games_per_player,
+                'add_high_dan_games': args.add_high_dan_games}}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        extra_paths = convert_extra_games(games, args.extra_cache_dir)
+        from pifw_dataset_cache import cached_dataset
+        x_train, y_train, _ = cached_dataset(paths + extra_paths, train_ids, args.features, SCHEMA,
+                                             args.extra_cache_dir / 'feature_cache')
+    elif games:
         with tempfile.TemporaryDirectory(prefix='pifw-training-games-') as tmp:
             extra_paths = convert_extra_games(games, Path(tmp))
-            x_train, y_train, _ = load_dataset(paths + extra_paths, train_ids, args.features)
+            x_train, y_train, _ = load_dataset(paths + extra_paths, train_ids, args.features, progress=True)
     else:
-        x_train, y_train, _ = load_dataset(paths, train_ids, args.features)
+        x_train, y_train, _ = load_dataset(paths, train_ids, args.features, progress=True)
     x_test, y_test, test_events = load_dataset(paths, test_ids, args.features)
     order = np.random.default_rng(args.seed).permutation(len(x_train))
-    x_train, y_train = x_train[order], y_train[order]
+    if args.extra_cache_dir and games:
+        from pifw_dataset_cache import shuffled_cases
+        x_train, y_train = shuffled_cases(x_train, y_train, order, args.extra_cache_dir / 'feature_cache')
+    else:
+        x_train, y_train = x_train[order], y_train[order]
     names = feature_names(args.features)
     flat_x, flat_y = x_train.reshape(-1, len(names)), y_train.reshape(-1, 34)
     print(f'学習 {len(x_train)//4}局面・{len(flat_x)}行 / 評価 {len(x_test)//4}局面 / 特徴量 {len(names)}',
           flush=True)
 
     loss = hand_count_loss(tf, args.loss, args.negative_weight, args.hard_k)
-    model = build_model(tf, flat_x, args.width, args.learning_rate, loss)
+    has_checkpoint = bool(args.extra_cache_dir and (args.extra_cache_dir / 'checkpoints/state.json').exists())
+    model = None if has_checkpoint else build_model(tf, flat_x, args.width, args.learning_rate, loss)
     options = tf.data.Options()
     options.threading.private_threadpool_size = 1
-    data = tf.data.Dataset.from_tensor_slices((flat_x, flat_y)).shuffle(
-        min(len(flat_x), 32768), seed=args.seed).batch(args.batch_size).with_options(options)
-    history = model.fit(data, epochs=args.epochs, verbose=2, shuffle=False)
+    if args.extra_cache_dir and games:
+        from pifw_dataset_cache import tensor_chunks
+        data = tf.data.Dataset.from_generator(
+            lambda: tensor_chunks(flat_x, flat_y),
+            output_signature=(tf.TensorSpec((None, len(names)), tf.uint8),
+                              tf.TensorSpec((None, 34), tf.uint8))).unbatch()
+    else:
+        data = tf.data.Dataset.from_tensor_slices((flat_x, flat_y))
+    data = data.apply(tf.data.experimental.assert_cardinality(len(flat_x)))
+    data = data.shuffle(min(len(flat_x), 32768), seed=args.seed).batch(args.batch_size).with_options(options)
+    callbacks = []
+    initial_epoch = 0
+    resume_epochs = []
+    checkpoint_dir = args.extra_cache_dir / 'checkpoints' if args.extra_cache_dir and games else None
+    if checkpoint_dir is not None:
+        checkpoint_dir.mkdir(exist_ok=True)
+        state_path = checkpoint_dir / 'state.json'
+        checkpoint = checkpoint_dir / 'latest.keras'
+        prior_history = {}
+        if state_path.exists():
+            state = json.loads(state_path.read_text())
+            if state['train_game_ids'] != sorted(train_ids) or state['test_game_ids'] != sorted(test_ids):
+                raise ValueError('Checkpoint split mismatch')
+            checkpoint = checkpoint_dir / state['model_file']
+            initial_epoch = state['completed_epochs']
+            prior_history = state['history']
+            model = tf.keras.models.load_model(checkpoint)
+            expected_steps = (len(flat_x) + args.batch_size - 1) // args.batch_size
+            if (model.input_shape[-1] != len(names) or not 0 <= initial_epoch <= args.epochs
+                    or int(model.optimizer.iterations.numpy()) != initial_epoch * expected_steps
+                    or any(len(values) != initial_epoch for values in prior_history.values())):
+                raise ValueError('Checkpoint parameters, history or optimizer steps are inconsistent')
+            resume_epochs = state.get('resume_epochs', []) + [initial_epoch]
+            print(f'Resuming saved epoch {initial_epoch}', flush=True)
+        class SaveEpoch(tf.keras.callbacks.Callback):
+            def on_epoch_end(self, epoch, logs=None):
+                for key, value in (logs or {}).items():
+                    prior_history.setdefault(key, []).append(float(value))
+                completed_model = checkpoint_dir / f'epoch{epoch + 1}.keras'
+                temporary = checkpoint_dir / f'epoch{epoch + 1}.partial.keras'
+                self.model.save(temporary)
+                temporary.replace(completed_model)
+                temporary_state = checkpoint_dir / 'state.partial.json'
+                temporary_state.write_text(json.dumps({'completed_epochs': epoch + 1, 'model_file': completed_model.name,
+                    'train_game_ids': sorted(train_ids), 'test_game_ids': sorted(test_ids),
+                    'history': prior_history, 'resume_epochs': resume_epochs,
+                    'optimizer_steps': int(self.model.optimizer.iterations.numpy())}))
+                temporary_state.replace(state_path)
+                print(f'Saved completed epoch {epoch + 1}', flush=True)
+        callbacks.append(SaveEpoch())
+        from pifw_dataset_cache import release_pages
+        release_pages(x_train,y_train)
+    history = model.fit(data, epochs=args.epochs, initial_epoch=initial_epoch,
+                        callbacks=callbacks, verbose=2, shuffle=False)
+    if checkpoint_dir is not None:
+        history.history = prior_history
     def predict_unadjusted(rows):
-        return model(rows, training=False).numpy()
+        result = model(rows, training=False).numpy()
+        if args.extra_cache_dir and games:
+            release_pages(x_train,y_train)
+        return result
 
     pattern = None
-    if rank_games:
+    if rank_games or args.features == 'discard_sequence':
         print('Fitting discard pattern on training games', flush=True)
         coefficients = fit_discard_pattern(predict_unadjusted, flat_x, flat_y, names)
         pattern = {'version': 1, 'coefficients': coefficients.tolist(),
@@ -396,6 +541,11 @@ def train(args, output):
         return {'expected_counts': export.model(features, training=False)}
 
     manifest = {
+        'reference_model': args.reference_model,
+        'expanded_from_model': args.expand_training_model,
+        'training_resume_epochs': resume_epochs,
+        'extra_games_per_player_limit': args.extra_games_per_player,
+        'extra_game_policy': 'pre-achievement target nine/ten dan, all four players seven dan or higher',
         'model_name': args.name, 'observation_schema': SCHEMA, 'feature_profile': args.features,
         'feature_names': names, 'dtype': 'float32', 'input': 'features', 'output': 'expected_counts',
         'output_meaning': 'expected concealed counts for tile IDs 1 to 34', 'tensorflow': tf.__version__,
@@ -524,8 +674,10 @@ def compare_saved(args):
     first = manifests[0]
     for manifest in manifests:
         evaluation_ids(manifest)
-    comparable = ('observation_schema', 'feature_names', 'test_game_ids',
+    comparable = ('observation_schema', 'test_game_ids',
                   'seed', 'epochs', 'width', 'learning_rate', 'batch_size')
+    if not args.allow_different_features:
+        comparable += ('feature_names',)
     if not args.allow_different_training_games:
         comparable += ('train_game_ids',)
     for path, manifest in zip(paths[1:], manifests[1:]):
@@ -535,11 +687,17 @@ def compare_saved(args):
     files, _, _ = select_csvs(args.input_dir, 'L', first['seed'])
     schema = first['observation_schema']
     features, labels, events = load_dataset(files, first['test_game_ids'], first['feature_profile'], schema)
+    game_lengths = [(info['game_id'], int(info['training_rows']) * first.get('observers_per_position', 1))
+                    for _, _, info in files if info['game_id'] in first['test_game_ids']]
     result = {}
     for name, path, manifest in zip(args.names, paths, manifests):
         predictor = HandPredictor(path)
-        metrics = evaluate(predictor.predict_features, features, labels, first['seed'],
-                           events if schema == SCHEMA else None, detailed=True)
+        model_features, model_labels, model_events = (features, labels, events) if manifest['feature_names'] == first['feature_names'] else load_dataset(files, first['test_game_ids'], predictor.profile, schema)
+        import numpy as np
+        if not np.array_equal(labels, model_labels) or not np.array_equal(events, model_events):
+            raise ValueError('Comparison positions or labels differ')
+        metrics = evaluate(predictor.predict_features, model_features, labels, first['seed'],
+                           events if schema == SCHEMA else None, detailed=True, game_lengths=game_lengths)
         result[name] = {
             'saved_as': path.name, 'loss': manifest.get('loss', 'mse'),
             'train_games': len(manifest['train_game_ids']),
@@ -577,6 +735,11 @@ def main():
                           help='達成当日に天鳳位として開始した牌譜を学習側に追加する')
     training.add_argument('--add-high-dan-games', type=int, default=0, metavar='N',
                           help='add ninth- and tenth-dan training games and fit the discard pattern')
+    comparison.add_argument('--allow-different-features', action='store_true', help='Compare different input features on identical positions')
+    training.add_argument('--reference-model', help='Require identical game split and training parameters')
+    training.add_argument('--expand-training-model', help='Retain all training games and evaluation IDs of this model')
+    training.add_argument('--extra-games-per-player', type=int, default=2, help='Maximum additional games per archive target')
+    training.add_argument('--extra-cache-dir', type=Path, help='Persistent resumable cache for converted extra games')
     training.add_argument('--features', choices=FEATURE_PROFILES, default='counts')
     training.add_argument('--epochs', type=int, default=20)
     training.add_argument('--width', type=int, default=64)
@@ -611,6 +774,8 @@ def main():
                 training.error('--hard-k は hard_negative で1から34の範囲です')
             args.negative_weight = 0.0 if args.loss == 'mse' else (args.negative_weight or DEFAULT_NEGATIVE_WEIGHT)
             args.hard_k = (args.hard_k or DEFAULT_HARD_K) if args.loss == 'hard_negative' else None
+            if args.extra_games_per_player < 1 or (args.expand_training_model and not args.add_high_dan_games):
+                training.error('Expansion requires additional games and a positive per-player limit')
             if args.add_high_dan_games < 0 or (args.add_high_dan_games and
                     (args.loss != 'mse' or args.features != 'counts' or not args.include_achievement_day)):
                 training.error('--add-high-dan-games requires MSE, counts and --include-achievement-day')

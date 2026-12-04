@@ -1,0 +1,1398 @@
+{
+  "reference_model": "pifw_mse_high_dan_200",
+  "expanded_from_model": "pifw_mse_high_dan_78",
+  "training_resume_epochs": [],
+  "extra_games_per_player_limit": 10,
+  "extra_game_policy": "pre-achievement target nine/ten dan, all four players seven dan or higher",
+  "model_name": "pifw_count_distribution_calibrated_max_overlap_200",
+  "observation_schema": "pifw-mahjong-observation-v2",
+  "feature_profile": "counts",
+  "feature_names": [
+    "own_1",
+    "own_2",
+    "own_3",
+    "own_4",
+    "own_5",
+    "own_6",
+    "own_7",
+    "own_8",
+    "own_9",
+    "own_10",
+    "own_11",
+    "own_12",
+    "own_13",
+    "own_14",
+    "own_15",
+    "own_16",
+    "own_17",
+    "own_18",
+    "own_19",
+    "own_20",
+    "own_21",
+    "own_22",
+    "own_23",
+    "own_24",
+    "own_25",
+    "own_26",
+    "own_27",
+    "own_28",
+    "own_29",
+    "own_30",
+    "own_31",
+    "own_32",
+    "own_33",
+    "own_34",
+    "dora_1",
+    "dora_2",
+    "dora_3",
+    "dora_4",
+    "dora_5",
+    "dora_6",
+    "dora_7",
+    "dora_8",
+    "dora_9",
+    "dora_10",
+    "dora_11",
+    "dora_12",
+    "dora_13",
+    "dora_14",
+    "dora_15",
+    "dora_16",
+    "dora_17",
+    "dora_18",
+    "dora_19",
+    "dora_20",
+    "dora_21",
+    "dora_22",
+    "dora_23",
+    "dora_24",
+    "dora_25",
+    "dora_26",
+    "dora_27",
+    "dora_28",
+    "dora_29",
+    "dora_30",
+    "dora_31",
+    "dora_32",
+    "dora_33",
+    "dora_34",
+    "seat0_river_1",
+    "seat0_river_2",
+    "seat0_river_3",
+    "seat0_river_4",
+    "seat0_river_5",
+    "seat0_river_6",
+    "seat0_river_7",
+    "seat0_river_8",
+    "seat0_river_9",
+    "seat0_river_10",
+    "seat0_river_11",
+    "seat0_river_12",
+    "seat0_river_13",
+    "seat0_river_14",
+    "seat0_river_15",
+    "seat0_river_16",
+    "seat0_river_17",
+    "seat0_river_18",
+    "seat0_river_19",
+    "seat0_river_20",
+    "seat0_river_21",
+    "seat0_river_22",
+    "seat0_river_23",
+    "seat0_river_24",
+    "seat0_river_25",
+    "seat0_river_26",
+    "seat0_river_27",
+    "seat0_river_28",
+    "seat0_river_29",
+    "seat0_river_30",
+    "seat0_river_31",
+    "seat0_river_32",
+    "seat0_river_33",
+    "seat0_river_34",
+    "seat0_meld_1",
+    "seat0_meld_2",
+    "seat0_meld_3",
+    "seat0_meld_4",
+    "seat0_meld_5",
+    "seat0_meld_6",
+    "seat0_meld_7",
+    "seat0_meld_8",
+    "seat0_meld_9",
+    "seat0_meld_10",
+    "seat0_meld_11",
+    "seat0_meld_12",
+    "seat0_meld_13",
+    "seat0_meld_14",
+    "seat0_meld_15",
+    "seat0_meld_16",
+    "seat0_meld_17",
+    "seat0_meld_18",
+    "seat0_meld_19",
+    "seat0_meld_20",
+    "seat0_meld_21",
+    "seat0_meld_22",
+    "seat0_meld_23",
+    "seat0_meld_24",
+    "seat0_meld_25",
+    "seat0_meld_26",
+    "seat0_meld_27",
+    "seat0_meld_28",
+    "seat0_meld_29",
+    "seat0_meld_30",
+    "seat0_meld_31",
+    "seat0_meld_32",
+    "seat0_meld_33",
+    "seat0_meld_34",
+    "seat0_meld_count",
+    "seat0_riichi",
+    "seat0_concealed_size",
+    "seat1_river_1",
+    "seat1_river_2",
+    "seat1_river_3",
+    "seat1_river_4",
+    "seat1_river_5",
+    "seat1_river_6",
+    "seat1_river_7",
+    "seat1_river_8",
+    "seat1_river_9",
+    "seat1_river_10",
+    "seat1_river_11",
+    "seat1_river_12",
+    "seat1_river_13",
+    "seat1_river_14",
+    "seat1_river_15",
+    "seat1_river_16",
+    "seat1_river_17",
+    "seat1_river_18",
+    "seat1_river_19",
+    "seat1_river_20",
+    "seat1_river_21",
+    "seat1_river_22",
+    "seat1_river_23",
+    "seat1_river_24",
+    "seat1_river_25",
+    "seat1_river_26",
+    "seat1_river_27",
+    "seat1_river_28",
+    "seat1_river_29",
+    "seat1_river_30",
+    "seat1_river_31",
+    "seat1_river_32",
+    "seat1_river_33",
+    "seat1_river_34",
+    "seat1_meld_1",
+    "seat1_meld_2",
+    "seat1_meld_3",
+    "seat1_meld_4",
+    "seat1_meld_5",
+    "seat1_meld_6",
+    "seat1_meld_7",
+    "seat1_meld_8",
+    "seat1_meld_9",
+    "seat1_meld_10",
+    "seat1_meld_11",
+    "seat1_meld_12",
+    "seat1_meld_13",
+    "seat1_meld_14",
+    "seat1_meld_15",
+    "seat1_meld_16",
+    "seat1_meld_17",
+    "seat1_meld_18",
+    "seat1_meld_19",
+    "seat1_meld_20",
+    "seat1_meld_21",
+    "seat1_meld_22",
+    "seat1_meld_23",
+    "seat1_meld_24",
+    "seat1_meld_25",
+    "seat1_meld_26",
+    "seat1_meld_27",
+    "seat1_meld_28",
+    "seat1_meld_29",
+    "seat1_meld_30",
+    "seat1_meld_31",
+    "seat1_meld_32",
+    "seat1_meld_33",
+    "seat1_meld_34",
+    "seat1_meld_count",
+    "seat1_riichi",
+    "seat1_concealed_size",
+    "seat2_river_1",
+    "seat2_river_2",
+    "seat2_river_3",
+    "seat2_river_4",
+    "seat2_river_5",
+    "seat2_river_6",
+    "seat2_river_7",
+    "seat2_river_8",
+    "seat2_river_9",
+    "seat2_river_10",
+    "seat2_river_11",
+    "seat2_river_12",
+    "seat2_river_13",
+    "seat2_river_14",
+    "seat2_river_15",
+    "seat2_river_16",
+    "seat2_river_17",
+    "seat2_river_18",
+    "seat2_river_19",
+    "seat2_river_20",
+    "seat2_river_21",
+    "seat2_river_22",
+    "seat2_river_23",
+    "seat2_river_24",
+    "seat2_river_25",
+    "seat2_river_26",
+    "seat2_river_27",
+    "seat2_river_28",
+    "seat2_river_29",
+    "seat2_river_30",
+    "seat2_river_31",
+    "seat2_river_32",
+    "seat2_river_33",
+    "seat2_river_34",
+    "seat2_meld_1",
+    "seat2_meld_2",
+    "seat2_meld_3",
+    "seat2_meld_4",
+    "seat2_meld_5",
+    "seat2_meld_6",
+    "seat2_meld_7",
+    "seat2_meld_8",
+    "seat2_meld_9",
+    "seat2_meld_10",
+    "seat2_meld_11",
+    "seat2_meld_12",
+    "seat2_meld_13",
+    "seat2_meld_14",
+    "seat2_meld_15",
+    "seat2_meld_16",
+    "seat2_meld_17",
+    "seat2_meld_18",
+    "seat2_meld_19",
+    "seat2_meld_20",
+    "seat2_meld_21",
+    "seat2_meld_22",
+    "seat2_meld_23",
+    "seat2_meld_24",
+    "seat2_meld_25",
+    "seat2_meld_26",
+    "seat2_meld_27",
+    "seat2_meld_28",
+    "seat2_meld_29",
+    "seat2_meld_30",
+    "seat2_meld_31",
+    "seat2_meld_32",
+    "seat2_meld_33",
+    "seat2_meld_34",
+    "seat2_meld_count",
+    "seat2_riichi",
+    "seat2_concealed_size",
+    "seat3_river_1",
+    "seat3_river_2",
+    "seat3_river_3",
+    "seat3_river_4",
+    "seat3_river_5",
+    "seat3_river_6",
+    "seat3_river_7",
+    "seat3_river_8",
+    "seat3_river_9",
+    "seat3_river_10",
+    "seat3_river_11",
+    "seat3_river_12",
+    "seat3_river_13",
+    "seat3_river_14",
+    "seat3_river_15",
+    "seat3_river_16",
+    "seat3_river_17",
+    "seat3_river_18",
+    "seat3_river_19",
+    "seat3_river_20",
+    "seat3_river_21",
+    "seat3_river_22",
+    "seat3_river_23",
+    "seat3_river_24",
+    "seat3_river_25",
+    "seat3_river_26",
+    "seat3_river_27",
+    "seat3_river_28",
+    "seat3_river_29",
+    "seat3_river_30",
+    "seat3_river_31",
+    "seat3_river_32",
+    "seat3_river_33",
+    "seat3_river_34",
+    "seat3_meld_1",
+    "seat3_meld_2",
+    "seat3_meld_3",
+    "seat3_meld_4",
+    "seat3_meld_5",
+    "seat3_meld_6",
+    "seat3_meld_7",
+    "seat3_meld_8",
+    "seat3_meld_9",
+    "seat3_meld_10",
+    "seat3_meld_11",
+    "seat3_meld_12",
+    "seat3_meld_13",
+    "seat3_meld_14",
+    "seat3_meld_15",
+    "seat3_meld_16",
+    "seat3_meld_17",
+    "seat3_meld_18",
+    "seat3_meld_19",
+    "seat3_meld_20",
+    "seat3_meld_21",
+    "seat3_meld_22",
+    "seat3_meld_23",
+    "seat3_meld_24",
+    "seat3_meld_25",
+    "seat3_meld_26",
+    "seat3_meld_27",
+    "seat3_meld_28",
+    "seat3_meld_29",
+    "seat3_meld_30",
+    "seat3_meld_31",
+    "seat3_meld_32",
+    "seat3_meld_33",
+    "seat3_meld_34",
+    "seat3_meld_count",
+    "seat3_riichi",
+    "seat3_concealed_size",
+    "target_relative_1",
+    "target_relative_2",
+    "target_relative_3",
+    "remaining_1",
+    "remaining_2",
+    "remaining_3",
+    "remaining_4",
+    "remaining_5",
+    "remaining_6",
+    "remaining_7",
+    "remaining_8",
+    "remaining_9",
+    "remaining_10",
+    "remaining_11",
+    "remaining_12",
+    "remaining_13",
+    "remaining_14",
+    "remaining_15",
+    "remaining_16",
+    "remaining_17",
+    "remaining_18",
+    "remaining_19",
+    "remaining_20",
+    "remaining_21",
+    "remaining_22",
+    "remaining_23",
+    "remaining_24",
+    "remaining_25",
+    "remaining_26",
+    "remaining_27",
+    "remaining_28",
+    "remaining_29",
+    "remaining_30",
+    "remaining_31",
+    "remaining_32",
+    "remaining_33",
+    "remaining_34",
+    "target_concealed_size"
+  ],
+  "dtype": "float32",
+  "input": "features",
+  "output": "expected_counts",
+  "output_meaning": "calibrated probabilities for 0..4 copies and their expected counts",
+  "tensorflow": "2.21.0",
+  "training_data": "Tenhou four-player logs",
+  "seed": 42,
+  "epochs": 12,
+  "width": 64,
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "loss": "sparse_categorical_crossentropy",
+  "negative_weight": 0.0,
+  "hard_k": null,
+  "train_game_ids": [
+    "2009101222gm-00a9-0000-f0e3f511",
+    "2010082917gm-00a9-0000-603cb2f2",
+    "2010083020gm-00a9-0000-85f733f5",
+    "2010091816gm-00a9-0000-f47f810c",
+    "2010100423gm-00a9-0000-16efbee2",
+    "2010102021gm-00a9-0000-5a8b1344",
+    "2010102218gm-00a9-0000-d7d82e25",
+    "2010110318gm-00a9-0000-98a73698",
+    "2010110718gm-00a9-0000-9939c601",
+    "2010112122gm-00a9-0000-d8c0324f",
+    "2010120221gm-00a9-0000-ee3733ff",
+    "2010122400gm-00a9-0000-2a9914d2",
+    "2010122809gm-00a9-0000-f425a8eb",
+    "2011011221gm-00a9-0000-1248431d",
+    "2011020504gm-00a9-0000-27c0af8b",
+    "2011021316gm-00a9-0000-1f21b9e8",
+    "2011022010gm-00a9-0000-17334a92",
+    "2011091800gm-00a9-0000-b4221c0e",
+    "2011100613gm-00a9-0000-d3983e9e",
+    "2011110910gm-00a9-0000-9983f3b7",
+    "2011111712gm-00a9-0000-0c8c7e1d",
+    "2012102020gm-00a9-0000-3972e9ed",
+    "2012102323gm-00a9-0000-2cc39b57",
+    "2012103111gm-00a9-0000-07d7e68a",
+    "2012112009gm-00a9-0000-78525cce",
+    "2013010115gm-00a9-0000-ccde5cd2",
+    "2013060912gm-00a9-0000-c70c35a4",
+    "2013082518gm-00a9-0000-42e85eb0",
+    "2013112420gm-00a9-0000-051bdd52",
+    "2013120701gm-00a9-0000-40f4b60a",
+    "2014010218gm-00a9-0000-c6492e97",
+    "2014010401gm-00a9-0000-a9fe258d",
+    "2014030205gm-00a9-0000-6bb30edd",
+    "2014030310gm-00a9-0000-4dfacea6",
+    "2014032000gm-00a9-0000-f36ba646",
+    "2014032505gm-00a9-0000-710389de",
+    "2014032723gm-00a9-0000-6e257fe6",
+    "2014060601gm-00a9-0000-115a9787",
+    "2014060723gm-00a9-0000-e79543b2",
+    "2014070519gm-00a9-0000-6d07b52e",
+    "2014070822gm-00a9-0000-18b75f52",
+    "2014080722gm-00a9-0000-9d9164fe",
+    "2014090602gm-00a9-0000-aea970df",
+    "2014091700gm-00a9-0000-f760f11d",
+    "2014092213gm-00a9-0000-fcc92aed",
+    "2014092300gm-00a9-0000-113ea275",
+    "2014092311gm-00a9-0000-68c724bc",
+    "2014092312gm-00a9-0000-bb1f4469",
+    "2014092313gm-00a9-0000-2123b756",
+    "2014092319gm-00a9-0000-7f682f78",
+    "2014092401gm-00a9-0000-5ee30d29",
+    "2014092422gm-00a9-0000-5045bd59",
+    "2014092423gm-00a9-0000-04cb744f",
+    "2014092601gm-00a9-0000-0e2bdfe3",
+    "2014092602gm-00a9-0000-427385fe",
+    "2014092604gm-00a9-0000-e65ea78a",
+    "2014092611gm-00a9-0000-cab9b940",
+    "2014092622gm-00a9-0000-63ef9894",
+    "2014092709gm-00a9-0000-d1ea620e",
+    "2014092803gm-00a9-0000-ed289519",
+    "2014092900gm-00a9-0000-0a9f601b",
+    "2014092901gm-00a9-0000-da40f22d",
+    "2014092921gm-00a9-0000-92980b2f",
+    "2014092922gm-00a9-0000-3de62e07",
+    "2014100414gm-00a9-0000-0ae4e579",
+    "2014102721gm-00a9-0000-f9f081c4",
+    "2015010419gm-00a9-0000-16f0c7ab",
+    "2015011600gm-00a9-0000-d5e899b1",
+    "2015020121gm-00a9-0000-910807fa",
+    "2015022823gm-00a9-0000-908b3675",
+    "2015031221gm-00a9-0000-ab71e1c0",
+    "2015050518gm-00a9-0000-a715736c",
+    "2015052822gm-00a9-0000-c9bdb883",
+    "2015060522gm-00a9-0000-2910ebd0",
+    "2015062500gm-00a9-0000-7b735832",
+    "2015070502gm-00a9-0000-0f7bd0ec",
+    "2015072604gm-00a9-0000-5503c7d0",
+    "2015080201gm-00a9-0000-25047299",
+    "2015082523gm-00a9-0000-1ccf12ca",
+    "2016020402gm-00a9-0000-8024be5f",
+    "2016030920gm-00a9-0000-6c471e95",
+    "2016033020gm-00a9-0000-806d554d",
+    "2016061221gm-00a9-0000-8430787c",
+    "2016061701gm-00a9-0000-816bd8e3",
+    "2016062101gm-00a9-0000-ba40978a",
+    "2016071712gm-00a9-0000-ed412f4f",
+    "2016071917gm-00a9-0000-ab22c333",
+    "2016071923gm-00a9-0000-aa81f057",
+    "2016072300gm-00a9-0000-e6ca549a",
+    "2016081800gm-00a9-0000-ac1c5a3d",
+    "2016082221gm-00a9-0000-ebc65731",
+    "2016082721gm-00a9-0000-74fab05a",
+    "2016091519gm-00a9-0000-8eb7a8c2",
+    "2016100122gm-00a9-0000-eafa5e2a",
+    "2016121304gm-00a9-0000-43feb1fd",
+    "2017021000gm-00a9-0000-05c8a0ac",
+    "2017032722gm-00a9-0000-37d53c6f",
+    "2018012014gm-00a9-0000-249ffb23",
+    "2018040114gm-00a9-0000-e7ee6b0a",
+    "2018050602gm-00a9-0000-040c80ef",
+    "2018051603gm-00a9-0000-cedfaa40",
+    "2018053102gm-00a9-0000-60f188e2",
+    "2018062420gm-00a9-0000-0aa9b61e",
+    "2018062722gm-00a9-0000-3c605105",
+    "2018062822gm-00a9-0000-eb4cce02",
+    "2018063022gm-00a9-0000-8562ec3f",
+    "2018070317gm-00a9-0000-8dfd2e4f",
+    "2018071501gm-00a9-0000-89e71708",
+    "2018071720gm-00a9-0000-51b8b7ad",
+    "2018080511gm-00a9-0000-2e682079",
+    "2018082619gm-00a9-0000-37c1300c",
+    "2018090602gm-00a9-0000-0a12a97f",
+    "2018091500gm-00a9-0000-3d386ba3",
+    "2018092418gm-00a9-0000-d86b03c5",
+    "2018101810gm-00a9-0000-bbad3a8d",
+    "2018102317gm-00a9-0000-c2131601",
+    "2018102403gm-00a9-0000-f6bba575",
+    "2018102916gm-00a9-0000-d367a7a1",
+    "2018111004gm-00a9-0000-994b1749",
+    "2018120521gm-00a9-0000-22e65c9e",
+    "2019041617gm-00a9-0000-019f9318",
+    "2019060800gm-00a9-0000-95f462ea",
+    "2019081018gm-00a9-0000-629e2840",
+    "2019090114gm-00a9-0000-3b4aec1d",
+    "2019091221gm-00a9-0000-f3d6770c",
+    "2019120406gm-00a9-0000-91983a6c",
+    "2019120722gm-00a9-0000-754eeb9b",
+    "2019122417gm-00a9-0000-4ddf6fbe",
+    "2019122921gm-00a9-0000-91cc16c0",
+    "2020010202gm-00a9-0000-5ba42d33",
+    "2020010823gm-00a9-0000-f8fcee20",
+    "2020011723gm-00a9-0000-d7ec4acf",
+    "2020012421gm-00a9-0000-504a1169",
+    "2020012905gm-00a9-0000-6e392223",
+    "2020053016gm-00a9-0000-be253733",
+    "2020062801gm-00a9-0000-794bd4eb",
+    "2020071901gm-00a9-0000-cb335997",
+    "2020081220gm-00a9-0000-9ee6ab3b",
+    "2020120701gm-00a9-0000-b3d0ca8e",
+    "2020123111gm-00a9-0000-e4fc3f4d",
+    "2021011201gm-00a9-0000-67a85630",
+    "2021012213gm-00a9-0000-32b21eb2",
+    "2021030116gm-00a9-0000-83317be5",
+    "2021030217gm-00a9-0000-4e034543",
+    "2021030909gm-00a9-0000-db2676ff",
+    "2021031918gm-00a9-0000-a808bb73",
+    "2021032221gm-00a9-0000-f5412504",
+    "2021060821gm-00a9-0000-727460db",
+    "2021081000gm-00a9-0000-0341ee7e",
+    "2021092521gm-00a9-0000-29dd1fbd",
+    "2021110718gm-00a9-0000-54609fdc",
+    "2021120622gm-00a9-0000-af3a1897",
+    "2021122403gm-00a9-0000-66b608b6",
+    "2021123117gm-00a9-0000-24f37601",
+    "2022011019gm-00e1-0000-0f12445e",
+    "2022012720gm-00a9-0000-8523e8f9",
+    "2022012821gm-00a9-0000-263543f6",
+    "2022020520gm-00a9-0000-d569f7bf",
+    "2022021221gm-00a9-0000-ae986ad4",
+    "2022030222gm-00a9-0000-d30b6bd8",
+    "2022031221gm-00a9-0000-1d8edf8a",
+    "2022040618gm-00a9-0000-59ce7bd6",
+    "2022041309gm-00a9-0000-2a8f03fa",
+    "2022111309gm-00a9-0000-1a37a412",
+    "2022122313gm-00a9-0000-2dbb928f",
+    "2023051902gm-00a9-0000-5ce6f98d",
+    "2024040820gm-00a9-0000-7474d5f7",
+    "2024042418gm-00a9-0000-1864f94d",
+    "2024042510gm-00a9-0000-971301e8",
+    "2024052220gm-00a9-0000-e1a4611f",
+    "2024053014gm-00a9-0000-3c9f835d",
+    "2024060422gm-00a9-0000-a9ad3a67",
+    "2024061321gm-00a9-0000-dcf3e187",
+    "2024070113gm-00a9-0000-171e994d",
+    "2024070622gm-00a9-0000-44abbd78",
+    "2024070822gm-00a9-0000-d6b78f80",
+    "2024072715gm-00a9-0000-576c14da",
+    "2024080114gm-00a9-0000-e8fff6aa",
+    "2024080520gm-00a9-0000-77a12270",
+    "2024100108gm-00a9-0000-18242eac",
+    "2024110411gm-00a9-0000-c3a58eeb",
+    "2024111321gm-00a9-0000-471ab9f3",
+    "2024112219gm-00a9-0000-b22719cb",
+    "2024120510gm-00a9-0000-a895d39d",
+    "2024121921gm-00a9-0000-1730149a",
+    "2025010808gm-00a9-0000-8875a35d",
+    "2025012314gm-00a9-0000-bde9cf26",
+    "2025022213gm-00a9-0000-39078c82",
+    "2025031514gm-00a9-0000-179f60cd",
+    "2025042523gm-00a9-0000-efa55768",
+    "2025050518gm-00a9-0000-cbb15267",
+    "2025051318gm-00a9-0000-94f53065",
+    "2025060315gm-00a9-0000-4999c3e4",
+    "2025080911gm-00a9-0000-8ccca2b1",
+    "2025101723gm-00a9-0000-817c6362",
+    "2025102722gm-00a9-0000-352520ab",
+    "2026011101gm-00a9-0000-0abb7f45",
+    "2026021020gm-00a9-0000-fa0a9e21",
+    "2026021120gm-00a9-0000-e0ae6868",
+    "2026051522gm-00a9-0000-0925ded1"
+  ],
+  "test_game_ids": [
+    "2011020613gm-00a9-0000-3774f8d1",
+    "2011120822gm-00a9-0000-d9e166ec",
+    "2014021221gm-00a9-0000-23324af3",
+    "2014092702gm-00a9-0000-b9482be0",
+    "2015042022gm-00a9-0000-e28a3f54",
+    "2021032711gm-00a9-0000-78b3c374",
+    "2022050811gm-00a9-0000-0972fc19",
+    "2024120321gm-00a9-0000-7b9af3aa"
+  ],
+  "achievement_day_train_game_ids": [
+    "2016100122gm-00a9-0000-eafa5e2a",
+    "2016121304gm-00a9-0000-43feb1fd",
+    "2020081220gm-00a9-0000-9ee6ab3b",
+    "2022011019gm-00e1-0000-0f12445e",
+    "2024111321gm-00a9-0000-471ab9f3",
+    "2025060315gm-00a9-0000-4999c3e4",
+    "2025102722gm-00a9-0000-352520ab"
+  ],
+  "train_positions": 214620,
+  "test_positions": 9308,
+  "observers_per_position": 4,
+  "train_target_rows": 2575440,
+  "test_target_rows": 111696,
+  "high_dan_train_games": [
+    {
+      "game_id": "2009101222gm-00a9-0000-f0e3f511",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2010082917gm-00a9-0000-603cb2f2",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2010083020gm-00a9-0000-85f733f5",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2010091816gm-00a9-0000-f47f810c",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2010100423gm-00a9-0000-16efbee2",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2010102021gm-00a9-0000-5a8b1344",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2010102218gm-00a9-0000-d7d82e25",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2010110318gm-00a9-0000-98a73698",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2010110718gm-00a9-0000-9939c601",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2010112122gm-00a9-0000-d8c0324f",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2010120221gm-00a9-0000-ee3733ff",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2010122400gm-00a9-0000-2a9914d2",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2010122809gm-00a9-0000-f425a8eb",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2011011221gm-00a9-0000-1248431d",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2011020504gm-00a9-0000-27c0af8b",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2011021316gm-00a9-0000-1f21b9e8",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2011091800gm-00a9-0000-b4221c0e",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2011100613gm-00a9-0000-d3983e9e",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2011110910gm-00a9-0000-9983f3b7",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2011111712gm-00a9-0000-0c8c7e1d",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2012102020gm-00a9-0000-3972e9ed",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2012102323gm-00a9-0000-2cc39b57",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2012103111gm-00a9-0000-07d7e68a",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2012112009gm-00a9-0000-78525cce",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2013010115gm-00a9-0000-ccde5cd2",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2013060912gm-00a9-0000-c70c35a4",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2013082518gm-00a9-0000-42e85eb0",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2013112420gm-00a9-0000-051bdd52",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2013120701gm-00a9-0000-40f4b60a",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2014010218gm-00a9-0000-c6492e97",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2014010401gm-00a9-0000-a9fe258d",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2014030205gm-00a9-0000-6bb30edd",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2014030310gm-00a9-0000-4dfacea6",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2014032000gm-00a9-0000-f36ba646",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2014032505gm-00a9-0000-710389de",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2014032723gm-00a9-0000-6e257fe6",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2014060601gm-00a9-0000-115a9787",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2014060723gm-00a9-0000-e79543b2",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2014070519gm-00a9-0000-6d07b52e",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2014070822gm-00a9-0000-18b75f52",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2014080722gm-00a9-0000-9d9164fe",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2014090602gm-00a9-0000-aea970df",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2014091700gm-00a9-0000-f760f11d",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2014092213gm-00a9-0000-fcc92aed",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2014102721gm-00a9-0000-f9f081c4",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2015010419gm-00a9-0000-16f0c7ab",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2015011600gm-00a9-0000-d5e899b1",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2015022823gm-00a9-0000-908b3675",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2015031221gm-00a9-0000-ab71e1c0",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2015050518gm-00a9-0000-a715736c",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2015052822gm-00a9-0000-c9bdb883",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2015062500gm-00a9-0000-7b735832",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2015070502gm-00a9-0000-0f7bd0ec",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2015072604gm-00a9-0000-5503c7d0",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2015080201gm-00a9-0000-25047299",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2015082523gm-00a9-0000-1ccf12ca",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2016020402gm-00a9-0000-8024be5f",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2016030920gm-00a9-0000-6c471e95",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2016033020gm-00a9-0000-806d554d",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2016061221gm-00a9-0000-8430787c",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2016061701gm-00a9-0000-816bd8e3",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2016062101gm-00a9-0000-ba40978a",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2016071712gm-00a9-0000-ed412f4f",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2016071917gm-00a9-0000-ab22c333",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2016071923gm-00a9-0000-aa81f057",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2016072300gm-00a9-0000-e6ca549a",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2016081800gm-00a9-0000-ac1c5a3d",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2016082721gm-00a9-0000-74fab05a",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2016091519gm-00a9-0000-8eb7a8c2",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2017021000gm-00a9-0000-05c8a0ac",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2017032722gm-00a9-0000-37d53c6f",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2018012014gm-00a9-0000-249ffb23",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2018040114gm-00a9-0000-e7ee6b0a",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2018050602gm-00a9-0000-040c80ef",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2018051603gm-00a9-0000-cedfaa40",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2018053102gm-00a9-0000-60f188e2",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2018062420gm-00a9-0000-0aa9b61e",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2018062722gm-00a9-0000-3c605105",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2018062822gm-00a9-0000-eb4cce02",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2018063022gm-00a9-0000-8562ec3f",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2018070317gm-00a9-0000-8dfd2e4f",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2018071501gm-00a9-0000-89e71708",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2018071720gm-00a9-0000-51b8b7ad",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2018080511gm-00a9-0000-2e682079",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2018082619gm-00a9-0000-37c1300c",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2018090602gm-00a9-0000-0a12a97f",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2018092418gm-00a9-0000-d86b03c5",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2018101810gm-00a9-0000-bbad3a8d",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2018102317gm-00a9-0000-c2131601",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2018102403gm-00a9-0000-f6bba575",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2018102916gm-00a9-0000-d367a7a1",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2018120521gm-00a9-0000-22e65c9e",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2019041617gm-00a9-0000-019f9318",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2019060800gm-00a9-0000-95f462ea",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2019081018gm-00a9-0000-629e2840",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2019090114gm-00a9-0000-3b4aec1d",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2019091221gm-00a9-0000-f3d6770c",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2019120406gm-00a9-0000-91983a6c",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2019120722gm-00a9-0000-754eeb9b",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2019122417gm-00a9-0000-4ddf6fbe",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2019122921gm-00a9-0000-91cc16c0",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2020010202gm-00a9-0000-5ba42d33",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2020010823gm-00a9-0000-f8fcee20",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2020011723gm-00a9-0000-d7ec4acf",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2020012421gm-00a9-0000-504a1169",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2020053016gm-00a9-0000-be253733",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2020062801gm-00a9-0000-794bd4eb",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2020071901gm-00a9-0000-cb335997",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2020123111gm-00a9-0000-e4fc3f4d",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2021011201gm-00a9-0000-67a85630",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2021012213gm-00a9-0000-32b21eb2",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2021030116gm-00a9-0000-83317be5",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2021030217gm-00a9-0000-4e034543",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2021030909gm-00a9-0000-db2676ff",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2021031918gm-00a9-0000-a808bb73",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2021032221gm-00a9-0000-f5412504",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2021060821gm-00a9-0000-727460db",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2021081000gm-00a9-0000-0341ee7e",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2021092521gm-00a9-0000-29dd1fbd",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2021110718gm-00a9-0000-54609fdc",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2021122403gm-00a9-0000-66b608b6",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2021123117gm-00a9-0000-24f37601",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2022012720gm-00a9-0000-8523e8f9",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2022012821gm-00a9-0000-263543f6",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2022020520gm-00a9-0000-d569f7bf",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2022021221gm-00a9-0000-ae986ad4",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2022030222gm-00a9-0000-d30b6bd8",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2022031221gm-00a9-0000-1d8edf8a",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2022040618gm-00a9-0000-59ce7bd6",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2022041309gm-00a9-0000-2a8f03fa",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2022111309gm-00a9-0000-1a37a412",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2022122313gm-00a9-0000-2dbb928f",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2023051902gm-00a9-0000-5ce6f98d",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2024040820gm-00a9-0000-7474d5f7",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2024042418gm-00a9-0000-1864f94d",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2024042510gm-00a9-0000-971301e8",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2024052220gm-00a9-0000-e1a4611f",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2024053014gm-00a9-0000-3c9f835d",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2024060422gm-00a9-0000-a9ad3a67",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2024061321gm-00a9-0000-dcf3e187",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2024070113gm-00a9-0000-171e994d",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2024070622gm-00a9-0000-44abbd78",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2024070822gm-00a9-0000-d6b78f80",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2024072715gm-00a9-0000-576c14da",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2024080114gm-00a9-0000-e8fff6aa",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2024080520gm-00a9-0000-77a12270",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2024100108gm-00a9-0000-18242eac",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2024110411gm-00a9-0000-c3a58eeb",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2024112219gm-00a9-0000-b22719cb",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2024120510gm-00a9-0000-a895d39d",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2024121921gm-00a9-0000-1730149a",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2025010808gm-00a9-0000-8875a35d",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2025012314gm-00a9-0000-bde9cf26",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2025022213gm-00a9-0000-39078c82",
+      "starting_rank_code": 18
+    },
+    {
+      "game_id": "2025042523gm-00a9-0000-efa55768",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2025050518gm-00a9-0000-cbb15267",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2025051318gm-00a9-0000-94f53065",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2025080911gm-00a9-0000-8ccca2b1",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2025101723gm-00a9-0000-817c6362",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2026021020gm-00a9-0000-fa0a9e21",
+      "starting_rank_code": 19
+    },
+    {
+      "game_id": "2026021120gm-00a9-0000-e0ae6868",
+      "starting_rank_code": 19
+    }
+  ],
+  "model_type": "categorical_count_0to4",
+  "reference_training_resume_epochs": [
+    1,
+    2
+  ],
+  "probability_output": "count_probabilities",
+  "probability_shape": [
+    34,
+    5
+  ],
+  "probability_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "probability_prior": "hypergeometric public remaining pool",
+  "probability_stage": "after_five_class_public_signal_calibration",
+  "parent_model": "pifw_count_distribution_max_overlap_200",
+  "allocation_strategy": "max_expected_overlap",
+  "allocation_objective": "maximize sum over opponents and tiles of E[min(assigned_count,true_count)]",
+  "allocation_marginal_gain": "P(true_count >= kth_copy)",
+  "allocation_cost_scale": 1000000000,
+  "distribution_used_for_allocation": "calibrated_count_probabilities",
+  "source_discard_pattern": {
+    "version": 1,
+    "coefficients": [
+      -0.30766843457215315,
+      -0.29427272403241456,
+      -0.06540480488234524,
+      0.008605435449716045,
+      -0.32902828865315875,
+      -0.06917163226883186
+    ],
+    "fit": {
+      "regularization": 500,
+      "games": 200,
+      "target_rows": 2575440
+    }
+  },
+  "retrained_for_allocation": false,
+  "probability_parent_model": "pifw_count_distribution_0to4_200",
+  "calibration_epochs": 12,
+  "calibration_learning_rate": 0.001,
+  "calibration_regularization": 1e-05,
+  "calibration_trainable_parameters": 28,
+  "calibration_reference_count": 0,
+  "calibration_signal_names": [
+    "same_tile_discard",
+    "nearby_discard",
+    "river_suit_bias",
+    "meld_suit_bias",
+    "river_suit_bias_phase",
+    "meld_suit_bias_phase"
+  ],
+  "calibration_weights": [
+    [
+      [
+        -1.8406091928482056,
+        -4.334707260131836,
+        -2.012465476989746,
+        0.0
+      ],
+      [
+        -1.8156888484954834,
+        -1.6498558521270752,
+        -0.48862066864967346,
+        -0.29599279165267944
+      ],
+      [
+        -0.23740020394325256,
+        -0.29416587948799133,
+        -0.22333921492099762,
+        -0.10183335840702057
+      ],
+      [
+        0.02866162359714508,
+        0.07320541888475418,
+        0.25568556785583496,
+        0.0471382699906826
+      ],
+      [
+        -0.6091356873512268,
+        -0.5141253471374512,
+        -0.2656222879886627,
+        -0.06797940284013748
+      ],
+      [
+        -0.4654120206832886,
+        -0.13666754961013794,
+        -0.004634377546608448,
+        0.02928941324353218
+      ]
+    ],
+    [
+      0.11846885830163956,
+      0.16465875506401062,
+      0.1580168455839157,
+      0.159347802400589
+    ]
+  ],
+  "calibration_resume_epochs": [
+    2,
+    8
+  ],
+  "frozen_base_weights_sha256": "b56ba848458fa262aa071bdd2bf8c5bfec04b82173f4bb27ce58b9ea682b77ae",
+  "retrained_base_network": false,
+  "calibration_execution": "cached fixed probabilities and public signals",
+  "history_stage": "five_class_calibration_only"
+}

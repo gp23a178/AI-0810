@@ -1,0 +1,123 @@
+{
+  "section": "inventory",
+  "complete": true,
+  "errors": 0,
+  "findings": [
+    {
+      "level": "PASS",
+      "check": "partial_files",
+      "detail": "未完了一時ファイル",
+      "paths": []
+    },
+    {
+      "level": "PASS",
+      "check": "empty_python",
+      "detail": "空のPythonソース",
+      "paths": []
+    },
+    {
+      "level": "PASS",
+      "check": "json",
+      "detail": "読めた正式JSON",
+      "files": 1062
+    },
+    {
+      "level": "INFO",
+      "check": "storage",
+      "detail": "ハードリンク重複を除く論理容量",
+      "bytes": 1990860528
+    },
+    {
+      "level": "INFO",
+      "check": "cache_inventory",
+      "detail": "再生成可能配列。削除せず、スクリプト依存関係を別途確認する",
+      "bytes": 3630,
+      "files": 1,
+      "items": [
+        {
+          "path": "tenhou_data/experiments/count_distribution_200/normalization.npz",
+          "bytes": 3630,
+          "inode": 107178
+        }
+      ]
+    },
+    {
+      "level": "INFO",
+      "check": "historical_logs",
+      "detail": "過去のエラー・中断ログ。現在の失敗とは区別する",
+      "items": [
+        {
+          "path": "tenhou_data/experiments/high_dan_200/train_resume.log",
+          "nul_bytes": 69,
+          "error_lines": []
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/train.log",
+          "nul_bytes": 69,
+          "error_lines": []
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/eval_development_0_50.log",
+          "nul_bytes": 180,
+          "error_lines": []
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/eval_final_50_100.log",
+          "nul_bytes": 216,
+          "error_lines": []
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/eval_final_0_50.log",
+          "nul_bytes": 162,
+          "error_lines": []
+        }
+      ]
+    },
+    {
+      "level": "INFO",
+      "check": "quarantine",
+      "detail": "復旧履歴として隔離済みのファイル",
+      "files": [
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2015081701gm-00a9-0000-abbc3356.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2024052517gm-00a9-0000-2d1c430a.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2024060321gm-00a9-0000-dc29c8e4.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2015031122gm-00a9-0000-e12c5620.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2015090420gm-00a9-0000-b738edaf.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2023040617gm-00a9-0000-e00d3262.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2024060519gm-00a9-0000-548d44f3.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2024061122gm-00a9-0000-a6c21ad3.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2015050922gm-00a9-0000-6e0e98bc.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2015052922gm-00a9-0000-ee2f8fb8.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2024060417gm-00a9-0000-7d5a0764.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2024111100gm-00a9-0000-8cb42f11.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2024083012gm-00a9-0000-112e386a.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2015030102gm-00a9-0000-9ef30191.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2015021823gm-00a9-0000-9c450253.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2024102712gm-00a9-0000-ccbd4279.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2024111715gm-00a9-0000-430d49b8.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2015021521gm-00a9-0000-50ea71e8.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2015021500gm-00a9-0000-30b6fe63.json.invalid"
+      ]
+    }
+  ],
+  "cache_deletions": false,
+  "python": "3.12.7 (main, Sep 19 2026, 19:14:22) [GCC 15.2.0]",
+  "packages": {
+    "tensorflow": {
+      "distribution": "tensorflow-cpu",
+      "version": "2.21.0"
+    },
+    "numpy": {
+      "distribution": "numpy",
+      "version": "2.5.3"
+    },
+    "keras": {
+      "distribution": "keras",
+      "version": "3.15.1"
+    },
+    "mahjong": {
+      "distribution": "mahjong",
+      "version": "2.1.0"
+    }
+  }
+}

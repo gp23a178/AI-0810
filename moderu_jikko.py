@@ -195,11 +195,18 @@ def evaluate(args):
     print(format_evaluation(metrics),flush=True)
 
 
-def allocate_hands(scores, remaining, sizes):
-    """最小費用流で、枚数制約内かつ予測値に最も近い整数の手牌を求める。"""
+def allocate_hands(scores, remaining, sizes, *, marginal_gains=None):
+    """Constrained min-cost flow: squared error by default, or supplied diminishing gains."""
     import numpy as np
 
     player_count, tile_count = scores.shape
+    if marginal_gains is not None:
+        marginal_gains = np.asarray(marginal_gains, dtype=np.float64)
+        if (marginal_gains.shape != (player_count, tile_count, 4)
+                or not np.isfinite(marginal_gains).all()
+                or (marginal_gains < 0).any()
+                or (np.diff(marginal_gains, axis=-1) > 1e-12).any()):
+            raise ValueError('Marginal gains must be finite, nonnegative and nonincreasing')
     source = 0
     first_tile = 1 + player_count
     sink = first_tile + tile_count
@@ -215,10 +222,11 @@ def allocate_hands(scores, remaining, sizes):
     for seat, size in enumerate(sizes):
         add_edge(source, seat + 1, int(size), 0)
         for tile, cap in enumerate(remaining):
-            # n枚目を足したときの二乗誤差の増分。整数化して同点時の挙動を安定させる。
+            # Default: squared-error increments. Optional: negative expected-match gains.
             tile_edges[seat, tile] = [
                 add_edge(seat + 1, first_tile + tile, 1,
-                         round(10000 * (2 * n - 1 - 2 * scores[seat, tile])))
+                         round(10000 * (2 * n - 1 - 2 * scores[seat, tile]))
+                         if marginal_gains is None else -round(1_000_000_000 * marginal_gains[seat, tile, n - 1]))
                 for n in range(1, min(int(cap), int(size)) + 1)
             ]
     for tile, cap in enumerate(remaining):

@@ -1,0 +1,2723 @@
+{
+  "section": "inventory",
+  "complete": true,
+  "errors": 0,
+  "findings": [
+    {
+      "level": "PASS",
+      "check": "partial_files",
+      "detail": "未完了一時ファイル",
+      "paths": []
+    },
+    {
+      "level": "PASS",
+      "check": "empty_python",
+      "detail": "空のPythonソース",
+      "paths": []
+    },
+    {
+      "level": "PASS",
+      "check": "json",
+      "detail": "読めた正式JSON",
+      "files": 1051
+    },
+    {
+      "level": "INFO",
+      "check": "storage",
+      "detail": "ハードリンク重複を除く論理容量",
+      "bytes": 15764591042
+    },
+    {
+      "level": "INFO",
+      "check": "cache_inventory",
+      "detail": "再生成可能配列。削除せず、スクリプト依存関係を別途確認する",
+      "bytes": 13771041006,
+      "files": 521,
+      "items": [
+        {
+          "path": "tenhou_data/experiments/count_distribution_200/normalization.npz",
+          "bytes": 3630,
+          "inode": 107178
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/fixed_probabilities.npy",
+          "bytes": 851887808,
+          "inode": 109535
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/fixed_signals.npy",
+          "bytes": 2044530560,
+          "inode": 109536
+        },
+        {
+          "path": "tenhou_data/experiments/calibrated_max_overlap_200/fixed_inputs/probabilities.npy",
+          "bytes": 1751299328,
+          "inode": 108255
+        },
+        {
+          "path": "tenhou_data/experiments/calibrated_max_overlap_200/fixed_inputs/signals.npy",
+          "bytes": 2101559168,
+          "inode": 108256
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092604gm-00a9-0000-e65ea78a-8bfe0f46228c004c.npz",
+          "bytes": 6136584,
+          "inode": 105888
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2022011019gm-00e1-0000-0f12445e-0650fa3c6e7298dc.npz",
+          "bytes": 2388872,
+          "inode": 106936
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2015072604gm-00a9-0000-5503c7d0-94b5a33c4db95c9e.npz",
+          "bytes": 5917628,
+          "inode": 106992
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2019090114gm-00a9-0000-3b4aec1d-4736a25ba6fb4379.npz",
+          "bytes": 6243516,
+          "inode": 107034
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2022012720gm-00a9-0000-8523e8f9-802c180bb7664a9c.npz",
+          "bytes": 3534572,
+          "inode": 107061
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018012014gm-00a9-0000-249ffb23-fab950428b707327.npz",
+          "bytes": 3422548,
+          "inode": 107010
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2011011221gm-00a9-0000-1248431d-97aa8417e62ab373.npz",
+          "bytes": 6538852,
+          "inode": 106952
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2025031514gm-00a9-0000-179f60cd-d453c4623ab8b508.npz",
+          "bytes": 10388404,
+          "inode": 106929
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2019120722gm-00a9-0000-754eeb9b-e2705fde9482e4e5.npz",
+          "bytes": 7654000,
+          "inode": 107037
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2019091221gm-00a9-0000-f3d6770c-fbdc63a7151d05ec.npz",
+          "bytes": 7414676,
+          "inode": 107035
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021030116gm-00a9-0000-83317be5-c1a79251a827a18b.npz",
+          "bytes": 5831064,
+          "inode": 107050
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018092418gm-00a9-0000-d86b03c5-03945ba2e5d84798.npz",
+          "bytes": 4583524,
+          "inode": 107025
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024053014gm-00a9-0000-3c9f835d-1c43a27ff198f079.npz",
+          "bytes": 3610952,
+          "inode": 107076
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024070622gm-00a9-0000-44abbd78-4d35a522d1aa65da.npz",
+          "bytes": 6666152,
+          "inode": 107080
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018091500gm-00a9-0000-3d386ba3-4a1073637334aed5.npz",
+          "bytes": 4649720,
+          "inode": 106924
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016081800gm-00a9-0000-ac1c5a3d-e6c654671a575229.npz",
+          "bytes": 2658748,
+          "inode": 107005
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092622gm-00a9-0000-63ef9894-bc956b4854c605f5.npz",
+          "bytes": 8091912,
+          "inode": 106913
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016091519gm-00a9-0000-8eb7a8c2-3577281f22fd0452.npz",
+          "bytes": 5764868,
+          "inode": 107007
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2010110718gm-00a9-0000-9939c601-0642e117af47a848.npz",
+          "bytes": 6197688,
+          "inode": 106947
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092921gm-00a9-0000-92980b2f-7f4be53c82c986ee.npz",
+          "bytes": 5983824,
+          "inode": 106918
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018071501gm-00a9-0000-89e71708-f492fcde5bd025de.npz",
+          "bytes": 5607016,
+          "inode": 107020
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018090602gm-00a9-0000-0a12a97f-89593f655570c485.npz",
+          "bytes": 3590584,
+          "inode": 107024
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014010401gm-00a9-0000-a9fe258d-9ffc4f2e1114e913.npz",
+          "bytes": 5418612,
+          "inode": 106969
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2015080201gm-00a9-0000-25047299-19305936441df64b.npz",
+          "bytes": 11997476,
+          "inode": 106993
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2020010202gm-00a9-0000-5ba42d33-5e970b2d0cea224e.npz",
+          "bytes": 7048052,
+          "inode": 107040
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2010102021gm-00a9-0000-5a8b1344-d12a20465544c6eb.npz",
+          "bytes": 6594864,
+          "inode": 106944
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018051603gm-00a9-0000-cedfaa40-d3b28d63ee786be3.npz",
+          "bytes": 5204748,
+          "inode": 107013
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2015022823gm-00a9-0000-908b3675-f8ac0829b5e64764.npz",
+          "bytes": 4415488,
+          "inode": 106986
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2015082523gm-00a9-0000-1ccf12ca-e7d79b947f24df3d.npz",
+          "bytes": 5026528,
+          "inode": 106994
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2010120221gm-00a9-0000-ee3733ff-70e0e95001f3a548.npz",
+          "bytes": 6172228,
+          "inode": 106949
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2010122809gm-00a9-0000-f425a8eb-1144aab0ea2871aa.npz",
+          "bytes": 5545912,
+          "inode": 106951
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024070822gm-00a9-0000-d6b78f80-c582c934bf54206d.npz",
+          "bytes": 5469532,
+          "inode": 107081
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092401gm-00a9-0000-5ee30d29-6e27c0187a43a7e4.npz",
+          "bytes": 4542788,
+          "inode": 85989
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021060821gm-00a9-0000-727460db-6be9140d27e01c2a.npz",
+          "bytes": 4298372,
+          "inode": 107055
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024100108gm-00a9-0000-18242eac-66135f08f1bc6f01.npz",
+          "bytes": 6808728,
+          "inode": 107085
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092312gm-00a9-0000-bb1f4469-189565347cec6d27.npz",
+          "bytes": 3712792,
+          "inode": 85951
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014102721gm-00a9-0000-f9f081c4-157b911e07ce6111.npz",
+          "bytes": 8560376,
+          "inode": 106983
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2022012821gm-00a9-0000-263543f6-d862e1deee83e138.npz",
+          "bytes": 5255668,
+          "inode": 107062
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2017032722gm-00a9-0000-37d53c6f-9b93c684bc71dd23.npz",
+          "bytes": 6345356,
+          "inode": 107009
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018101810gm-00a9-0000-bbad3a8d-0c801a45e5f1fa23.npz",
+          "bytes": 4558064,
+          "inode": 107026
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014010218gm-00a9-0000-c6492e97-071e49597e3086bf.npz",
+          "bytes": 5255668,
+          "inode": 106968
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/shuffled_labels.npy",
+          "bytes": 87565088,
+          "inode": 107101
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2019120406gm-00a9-0000-91983a6c-f0c0d0875515dff2.npz",
+          "bytes": 4715916,
+          "inode": 107036
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092601gm-00a9-0000-0e2bdfe3-bc3cf4dfd6263d22.npz",
+          "bytes": 6564312,
+          "inode": 105880
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2025042523gm-00a9-0000-efa55768-6e72834cb3c4bd5a.npz",
+          "bytes": 6605048,
+          "inode": 107093
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2012112009gm-00a9-0000-78525cce-b8fdbbdf4d2fd46f.npz",
+          "bytes": 6029652,
+          "inode": 106962
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2011110910gm-00a9-0000-9983f3b7-e5471b504614a369.npz",
+          "bytes": 7394308,
+          "inode": 106957
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2025022213gm-00a9-0000-39078c82-7f57c198e40e3a0f.npz",
+          "bytes": 6549036,
+          "inode": 107092
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2026011101gm-00a9-0000-0abb7f45-e2fdec87cfd2c7ab.npz",
+          "bytes": 2567092,
+          "inode": 106930
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2010112122gm-00a9-0000-d8c0324f-1c3f76700557d3dc.npz",
+          "bytes": 5296404,
+          "inode": 106948
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024121921gm-00a9-0000-1730149a-e3eb8161c7354b96.npz",
+          "bytes": 5479716,
+          "inode": 107089
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2025080911gm-00a9-0000-8ccca2b1-5031daa5001a29b6.npz",
+          "bytes": 5337140,
+          "inode": 107096
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092422gm-00a9-0000-5045bd59-2873db7a0e6b140f.npz",
+          "bytes": 6676336,
+          "inode": 105878
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2011111712gm-00a9-0000-0c8c7e1d-2e249bfd969663e0.npz",
+          "bytes": 6681428,
+          "inode": 106958
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2025102722gm-00a9-0000-352520ab-122224d14ff4baa6.npz",
+          "bytes": 2062984,
+          "inode": 106933
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2019122417gm-00a9-0000-4ddf6fbe-2ddb5d75e069bc0b.npz",
+          "bytes": 7394308,
+          "inode": 107038
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016061701gm-00a9-0000-816bd8e3-49a8c89bd84bbba5.npz",
+          "bytes": 5123276,
+          "inode": 106999
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014091700gm-00a9-0000-f760f11d-d22a657071ab02dc.npz",
+          "bytes": 6681428,
+          "inode": 106981
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021030909gm-00a9-0000-db2676ff-585d4305cd57471a.npz",
+          "bytes": 4221992,
+          "inode": 107052
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2010102218gm-00a9-0000-d7d82e25-f989ef8c1170b3d0.npz",
+          "bytes": 4710824,
+          "inode": 106945
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092803gm-00a9-0000-ed289519-16775f4ce232b028.npz",
+          "bytes": 6941120,
+          "inode": 106915
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2025010808gm-00a9-0000-8875a35d-dd357d61e6f414a9.npz",
+          "bytes": 6533760,
+          "inode": 107090
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092311gm-00a9-0000-68c724bc-656ad3ffa5b1ddfd.npz",
+          "bytes": 6024560,
+          "inode": 85949
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/labels.npy",
+          "bytes": 87565088,
+          "inode": 85933
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018071720gm-00a9-0000-51b8b7ad-9d95c1ce5d2ed10a.npz",
+          "bytes": 6335172,
+          "inode": 107021
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2020053016gm-00a9-0000-be253733-e8fd781996704f8c.npz",
+          "bytes": 4461316,
+          "inode": 107044
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014030310gm-00a9-0000-4dfacea6-864fbb1167df4e79.npz",
+          "bytes": 3738252,
+          "inode": 106971
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014060601gm-00a9-0000-115a9787-8bc9f8fd85b24715.npz",
+          "bytes": 5866708,
+          "inode": 106975
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024110411gm-00a9-0000-c3a58eeb-6dd3829a18000276.npz",
+          "bytes": 3748436,
+          "inode": 107086
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2015062500gm-00a9-0000-7b735832-f0b40181fbcda427.npz",
+          "bytes": 4792296,
+          "inode": 106990
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2026021120gm-00a9-0000-e0ae6868-aa4e13100132cecb.npz",
+          "bytes": 5724132,
+          "inode": 107099
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2019041617gm-00a9-0000-019f9318-e21be8c723ff7fac.npz",
+          "bytes": 6233332,
+          "inode": 107031
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092709gm-00a9-0000-d1ea620e-b071d4af800f3139.npz",
+          "bytes": 8356696,
+          "inode": 106914
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016071923gm-00a9-0000-aa81f057-fc68984a4ae61f9b.npz",
+          "bytes": 5423704,
+          "inode": 107003
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/shuffled_features.npy",
+          "bytes": 1004421728,
+          "inode": 107100
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014032723gm-00a9-0000-6e257fe6-929281a19e1a62f2.npz",
+          "bytes": 4726100,
+          "inode": 106974
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014032000gm-00a9-0000-f36ba646-d48a4316909b4cae.npz",
+          "bytes": 4858492,
+          "inode": 106972
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2020123111gm-00a9-0000-e4fc3f4d-54a14b2f1be8b647.npz",
+          "bytes": 6976764,
+          "inode": 107047
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016100122gm-00a9-0000-eafa5e2a-1e117332cb829c75.npz",
+          "bytes": 6284252,
+          "inode": 106937
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016061221gm-00a9-0000-8430787c-24e12f9125f280ab.npz",
+          "bytes": 5352416,
+          "inode": 106998
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018062822gm-00a9-0000-eb4cce02-b21269f4e8cc732c.npz",
+          "bytes": 4858492,
+          "inode": 107017
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2012102020gm-00a9-0000-3972e9ed-d48d42440b709a23.npz",
+          "bytes": 4522420,
+          "inode": 106959
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024040820gm-00a9-0000-7474d5f7-a8d5590c40071efa.npz",
+          "bytes": 5464440,
+          "inode": 107072
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2012102323gm-00a9-0000-2cc39b57-029a7bb59ba55007.npz",
+          "bytes": 5418612,
+          "inode": 106960
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021011201gm-00a9-0000-67a85630-5ebee123cf7a2b01.npz",
+          "bytes": 4960332,
+          "inode": 107048
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024112219gm-00a9-0000-b22719cb-f96d9bdc3e39ca52.npz",
+          "bytes": 7399400,
+          "inode": 107087
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2020012421gm-00a9-0000-504a1169-1794cc91f67d64fb.npz",
+          "bytes": 7898416,
+          "inode": 107043
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018040114gm-00a9-0000-e7ee6b0a-ff051418c6e1006b.npz",
+          "bytes": 3580400,
+          "inode": 107011
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2022122313gm-00a9-0000-2dbb928f-8015a3a4820d254c.npz",
+          "bytes": 5225116,
+          "inode": 107070
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092300gm-00a9-0000-113ea275-b752bcfef391f915.npz",
+          "bytes": 5943088,
+          "inode": 85943
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018062722gm-00a9-0000-3c605105-f5e42b9269fe0166.npz",
+          "bytes": 6375908,
+          "inode": 107016
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/events.npy",
+          "bytes": 858608,
+          "inode": 85939
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2020012905gm-00a9-0000-6e392223-7611789da37d903f.npz",
+          "bytes": 6824004,
+          "inode": 106926
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2023051902gm-00a9-0000-5ce6f98d-a7939ba9d7d7bde7.npz",
+          "bytes": 4099784,
+          "inode": 107071
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016062101gm-00a9-0000-ba40978a-24b03e19d34c0921.npz",
+          "bytes": 4909412,
+          "inode": 107000
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018120521gm-00a9-0000-22e65c9e-1ed8dd572f50cdf8.npz",
+          "bytes": 5520452,
+          "inode": 107030
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014090602gm-00a9-0000-aea970df-a7c7f3f7357f6bed.npz",
+          "bytes": 6141676,
+          "inode": 106980
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014080722gm-00a9-0000-9d9164fe-0b74d451046b6944.npz",
+          "bytes": 4675180,
+          "inode": 106979
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2012103111gm-00a9-0000-07d7e68a-0eb255e1982015de.npz",
+          "bytes": 4252544,
+          "inode": 106961
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018102317gm-00a9-0000-c2131601-c54cfd2a5a1e3496.npz",
+          "bytes": 4919596,
+          "inode": 107027
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018082619gm-00a9-0000-37c1300c-1094f20aecadad4d.npz",
+          "bytes": 5917628,
+          "inode": 107023
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2015031221gm-00a9-0000-ab71e1c0-b03b2a576530c6a3.npz",
+          "bytes": 8198844,
+          "inode": 106987
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2025012314gm-00a9-0000-bde9cf26-e4285fb533425c9f.npz",
+          "bytes": 5739408,
+          "inode": 107091
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016071917gm-00a9-0000-ab22c333-15c8e1c59e45dd09.npz",
+          "bytes": 6396276,
+          "inode": 107002
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2022041309gm-00a9-0000-2a8f03fa-dc574ae9a0df5d36.npz",
+          "bytes": 5530636,
+          "inode": 107068
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024070113gm-00a9-0000-171e994d-d18fb9b44b466622.npz",
+          "bytes": 4904320,
+          "inode": 107079
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2013082518gm-00a9-0000-42e85eb0-39cfbc53debcec10.npz",
+          "bytes": 8270132,
+          "inode": 106965
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2020010823gm-00a9-0000-f8fcee20-8ec236c562c236c1.npz",
+          "bytes": 7312836,
+          "inode": 107041
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2022031221gm-00a9-0000-1d8edf8a-c84f462ad9df2eca.npz",
+          "bytes": 5831064,
+          "inode": 107066
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/features.npy",
+          "bytes": 1004421728,
+          "inode": 85931
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016121304gm-00a9-0000-43feb1fd-b02b6d8a870b1de0.npz",
+          "bytes": 6070388,
+          "inode": 106935
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018062420gm-00a9-0000-0aa9b61e-2a88ef49fa3f7e2f.npz",
+          "bytes": 3875736,
+          "inode": 107015
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092319gm-00a9-0000-7f682f78-081ef4dbfbaf9f5d.npz",
+          "bytes": 5006160,
+          "inode": 85979
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021081000gm-00a9-0000-0341ee7e-142c6fcc41df181e.npz",
+          "bytes": 5031620,
+          "inode": 107056
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2019081018gm-00a9-0000-629e2840-7a5d0aedf591dc29.npz",
+          "bytes": 6844372,
+          "inode": 107033
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2010100423gm-00a9-0000-16efbee2-fd823139ea1d800f.npz",
+          "bytes": 3901196,
+          "inode": 106943
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021012213gm-00a9-0000-32b21eb2-3f07f2f17fed10b5.npz",
+          "bytes": 6100940,
+          "inode": 107049
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2026021020gm-00a9-0000-fa0a9e21-e7eea1b3f6f89329.npz",
+          "bytes": 6080572,
+          "inode": 107098
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018102916gm-00a9-0000-d367a7a1-d9aba5cbad1dd3ed.npz",
+          "bytes": 3840092,
+          "inode": 107029
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092900gm-00a9-0000-0a9f601b-b9476cb50426c5e4.npz",
+          "bytes": 7104064,
+          "inode": 106916
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018053102gm-00a9-0000-60f188e2-4b4ab7d6d1dcd5cd.npz",
+          "bytes": 5454256,
+          "inode": 107014
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092922gm-00a9-0000-3de62e07-446969936bac62b8.npz",
+          "bytes": 4288188,
+          "inode": 106919
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2015010419gm-00a9-0000-16f0c7ab-c3269f4cf75f2bd6.npz",
+          "bytes": 4960332,
+          "inode": 106984
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2015060522gm-00a9-0000-2910ebd0-9f0ae2a04090cdef.npz",
+          "bytes": 4766836,
+          "inode": 106922
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018111004gm-00a9-0000-994b1749-2702a5fe8a2e4281.npz",
+          "bytes": 3147580,
+          "inode": 106925
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2010122400gm-00a9-0000-2a9914d2-237d13be7b975033.npz",
+          "bytes": 5230208,
+          "inode": 106950
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2019060800gm-00a9-0000-95f462ea-1842fc00aa3fa73f.npz",
+          "bytes": 4807572,
+          "inode": 107032
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2011091800gm-00a9-0000-b4221c0e-1271208e4daa9656.npz",
+          "bytes": 6197688,
+          "inode": 106955
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2025060315gm-00a9-0000-4999c3e4-864c2fdf10d4838f.npz",
+          "bytes": 7373940,
+          "inode": 106934
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092611gm-00a9-0000-cab9b940-cd533ba44f1a531f.npz",
+          "bytes": 6895292,
+          "inode": 106902
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2022020520gm-00a9-0000-d569f7bf-50bbad536a82d07b.npz",
+          "bytes": 4537696,
+          "inode": 107063
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018050602gm-00a9-0000-040c80ef-05ad249f94ce4aa9.npz",
+          "bytes": 4736284,
+          "inode": 107012
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2011022010gm-00a9-0000-17334a92-206fddfc6f6a78d6.npz",
+          "bytes": 6319896,
+          "inode": 85941
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2017021000gm-00a9-0000-05c8a0ac-15ba250fa2533980.npz",
+          "bytes": 6243516,
+          "inode": 107008
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2009101222gm-00a9-0000-f0e3f511-bbae6b463a10c650.npz",
+          "bytes": 6365724,
+          "inode": 106939
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021092521gm-00a9-0000-29dd1fbd-dd344080ce7c994a.npz",
+          "bytes": 6747624,
+          "inode": 107057
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2019122921gm-00a9-0000-91cc16c0-dd1334fd782b2f24.npz",
+          "bytes": 4059048,
+          "inode": 107039
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2015011600gm-00a9-0000-d5e899b1-d4586a08e610d284.npz",
+          "bytes": 3229052,
+          "inode": 106985
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2010082917gm-00a9-0000-603cb2f2-3dd587ba87e67aa3.npz",
+          "bytes": 6187504,
+          "inode": 106940
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014032505gm-00a9-0000-710389de-aae77a9be62a1258.npz",
+          "bytes": 5663028,
+          "inode": 106973
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2020011723gm-00a9-0000-d7ec4acf-c9cc3e4f4b2ec4be.npz",
+          "bytes": 4089600,
+          "inode": 107042
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018080511gm-00a9-0000-2e682079-55ba57d0b7ceabf9.npz",
+          "bytes": 8387248,
+          "inode": 107022
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014100414gm-00a9-0000-0ae4e579-f460546aba2b96bf.npz",
+          "bytes": 4812664,
+          "inode": 106920
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018070317gm-00a9-0000-8dfd2e4f-206ec867b1ef17f9.npz",
+          "bytes": 7730380,
+          "inode": 107019
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2026051522gm-00a9-0000-0925ded1-13b6a345b36102b4.npz",
+          "bytes": 4201624,
+          "inode": 106931
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016071712gm-00a9-0000-ed412f4f-2bb818eaa94aede1.npz",
+          "bytes": 5637568,
+          "inode": 107001
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024080114gm-00a9-0000-e8fff6aa-bf25dadca00f3242.npz",
+          "bytes": 4334016,
+          "inode": 107083
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016082221gm-00a9-0000-ebc65731-3c037787df7ce153.npz",
+          "bytes": 6335172,
+          "inode": 106923
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016030920gm-00a9-0000-6c471e95-4c78d67aef2c4221.npz",
+          "bytes": 5021436,
+          "inode": 106996
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2013010115gm-00a9-0000-ccde5cd2-b960aab05d6a2da5.npz",
+          "bytes": 4349292,
+          "inode": 106963
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2022021221gm-00a9-0000-ae986ad4-a473e09e4a922a64.npz",
+          "bytes": 4471500,
+          "inode": 107064
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2010110318gm-00a9-0000-98a73698-bcc1484bb31cc7a5.npz",
+          "bytes": 7027684,
+          "inode": 106946
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2015070502gm-00a9-0000-0f7bd0ec-543a73cff4c04cb3.npz",
+          "bytes": 5454256,
+          "inode": 106991
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021110718gm-00a9-0000-54609fdc-64aeb46600067cb8.npz",
+          "bytes": 6951304,
+          "inode": 107058
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2025050518gm-00a9-0000-cbb15267-50d1175eafd9a5fd.npz",
+          "bytes": 4155796,
+          "inode": 107094
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2010083020gm-00a9-0000-85f733f5-b6631d7fc67eb117.npz",
+          "bytes": 4990884,
+          "inode": 106941
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2020120701gm-00a9-0000-b3d0ca8e-ef73a50b4b1395e2.npz",
+          "bytes": 5051988,
+          "inode": 106927
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024060422gm-00a9-0000-a9ad3a67-7b5b199136263246.npz",
+          "bytes": 2317584,
+          "inode": 107077
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024061321gm-00a9-0000-dcf3e187-1938741072a65877.npz",
+          "bytes": 3707700,
+          "inode": 107078
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2020062801gm-00a9-0000-794bd4eb-51d982573c4ce6fd.npz",
+          "bytes": 4955240,
+          "inode": 107045
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2022030222gm-00a9-0000-d30b6bd8-9c3509c695c75da3.npz",
+          "bytes": 6060204,
+          "inode": 107065
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016082721gm-00a9-0000-74fab05a-29ea8fb6f05576e5.npz",
+          "bytes": 4593708,
+          "inode": 107006
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2013112420gm-00a9-0000-051bdd52-2765fe3b0ce180ba.npz",
+          "bytes": 6997132,
+          "inode": 106966
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014070822gm-00a9-0000-18b75f52-7ac6c947513c1791.npz",
+          "bytes": 4629352,
+          "inode": 106978
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092901gm-00a9-0000-da40f22d-de2178c2504f55ea.npz",
+          "bytes": 5357508,
+          "inode": 106917
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014060723gm-00a9-0000-e79543b2-0130071e0d91030d.npz",
+          "bytes": 6594864,
+          "inode": 106976
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2022040618gm-00a9-0000-59ce7bd6-f4b8f754a946f236.npz",
+          "bytes": 6319896,
+          "inode": 107067
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2015020121gm-00a9-0000-910807fa-997ec0d0c3d88763.npz",
+          "bytes": 5571372,
+          "inode": 106921
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024042510gm-00a9-0000-971301e8-00b414b22c540c84.npz",
+          "bytes": 6503208,
+          "inode": 107074
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024111321gm-00a9-0000-471ab9f3-9a057a59ba40e943.npz",
+          "bytes": 3514204,
+          "inode": 106938
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021122403gm-00a9-0000-66b608b6-4778da0672c79177.npz",
+          "bytes": 5189472,
+          "inode": 107059
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2020071901gm-00a9-0000-cb335997-7d2f1f40757d1391.npz",
+          "bytes": 3936840,
+          "inode": 107046
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016033020gm-00a9-0000-806d554d-939c0770b9c2a86b.npz",
+          "bytes": 4059048,
+          "inode": 106997
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2010091816gm-00a9-0000-f47f810c-d5a02f3367c3ed70.npz",
+          "bytes": 1548692,
+          "inode": 106942
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2025101723gm-00a9-0000-817c6362-fb39a2541d5db9a8.npz",
+          "bytes": 3911380,
+          "inode": 107097
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092602gm-00a9-0000-427385fe-7b6ce55cbae7b955.npz",
+          "bytes": 6355540,
+          "inode": 105883
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2020081220gm-00a9-0000-9ee6ab3b-6bfe251fd4b82f4c.npz",
+          "bytes": 1966236,
+          "inode": 106932
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024052220gm-00a9-0000-e1a4611f-21f583a6648a2d5f.npz",
+          "bytes": 2343044,
+          "inode": 107075
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018102403gm-00a9-0000-f6bba575-0e67e386440c0128.npz",
+          "bytes": 6605048,
+          "inode": 107028
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016020402gm-00a9-0000-8024be5f-8344d5522cdda4a2.npz",
+          "bytes": 4278004,
+          "inode": 106995
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2011100613gm-00a9-0000-d3983e9e-cd1bf9a92d1d2af9.npz",
+          "bytes": 4064140,
+          "inode": 106956
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2022111309gm-00a9-0000-1a37a412-fd13d5b4a42c4e5a.npz",
+          "bytes": 4379844,
+          "inode": 107069
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021032221gm-00a9-0000-f5412504-008a0e49c48f14bb.npz",
+          "bytes": 6268976,
+          "inode": 107054
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014030205gm-00a9-0000-6bb30edd-7a0a80c076654d16.npz",
+          "bytes": 5948180,
+          "inode": 106970
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2013120701gm-00a9-0000-40f4b60a-087569b38be356c6.npz",
+          "bytes": 4471500,
+          "inode": 106967
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092213gm-00a9-0000-fcc92aed-6e0afae27c6984aa.npz",
+          "bytes": 6477748,
+          "inode": 106982
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2011020504gm-00a9-0000-27c0af8b-93a7e765e58f4f41.npz",
+          "bytes": 6498116,
+          "inode": 106953
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021030217gm-00a9-0000-4e034543-1f0570660c06b88e.npz",
+          "bytes": 3565124,
+          "inode": 107051
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021031918gm-00a9-0000-a808bb73-eca7081092266d5d.npz",
+          "bytes": 4018312,
+          "inode": 107053
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2025051318gm-00a9-0000-94f53065-f018bd6799dd2815.npz",
+          "bytes": 4420580,
+          "inode": 107095
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024042418gm-00a9-0000-1864f94d-0202a16376acabe2.npz",
+          "bytes": 5494992,
+          "inode": 107073
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2015052822gm-00a9-0000-c9bdb883-efb3898122eba287.npz",
+          "bytes": 4354384,
+          "inode": 106989
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024080520gm-00a9-0000-77a12270-1497a553fa7d528c.npz",
+          "bytes": 4670088,
+          "inode": 107084
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2011021316gm-00a9-0000-1f21b9e8-e8f6f3e8e095ec49.npz",
+          "bytes": 4873768,
+          "inode": 106954
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024072715gm-00a9-0000-576c14da-75b0cdcd2d25484c.npz",
+          "bytes": 5744500,
+          "inode": 107082
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2013060912gm-00a9-0000-c70c35a4-cb7106eef0a4114a.npz",
+          "bytes": 4568248,
+          "inode": 106964
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092423gm-00a9-0000-04cb744f-05132dcccc941b59.npz",
+          "bytes": 5408428,
+          "inode": 105879
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021123117gm-00a9-0000-24f37601-a2fe0c32141b8dc8.npz",
+          "bytes": 7154984,
+          "inode": 107060
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014092313gm-00a9-0000-2123b756-08366aafd57c3bd6.npz",
+          "bytes": 7888232,
+          "inode": 85967
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2015050518gm-00a9-0000-a715736c-639ca26f27716a45.npz",
+          "bytes": 5281128,
+          "inode": 106988
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2018063022gm-00a9-0000-8562ec3f-cd7a501c3217fadd.npz",
+          "bytes": 4950148,
+          "inode": 107018
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2021120622gm-00a9-0000-af3a1897-c4787b35257ab811.npz",
+          "bytes": 5637568,
+          "inode": 106928
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2016072300gm-00a9-0000-e6ca549a-61bcc4d40fdad946.npz",
+          "bytes": 6304620,
+          "inode": 107004
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2014070519gm-00a9-0000-6d07b52e-8684f83a47ca596a.npz",
+          "bytes": 6493024,
+          "inode": 106977
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache/2024120510gm-00a9-0000-a895d39d-d568ae123b925d2a.npz",
+          "bytes": 4003036,
+          "inode": 107088
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2014092814gm-00a9-0000-44327560-ae81fb7173a13796.npz",
+          "bytes": 5250576,
+          "inode": 109408
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2013120120gm-00a9-0000-1ddfe229-3d97277336048196.npz",
+          "bytes": 4614076,
+          "inode": 109393
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2018022621gm-00a9-0000-0263e69d-d0501aa083c7e3b1.npz",
+          "bytes": 5454256,
+          "inode": 109417
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2025052603gm-00a9-0000-a361242a-71a3434c04396fad.npz",
+          "bytes": 3987760,
+          "inode": 109520
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2014012011gm-00a9-0000-0f9deb33-aa9395ca55ff1fb5.npz",
+          "bytes": 5831064,
+          "inode": 109396
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2011011720gm-00a9-0000-9c102615-18c23221ff3fc77a.npz",
+          "bytes": 2567092,
+          "inode": 109378
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2024060521gm-00a9-0000-5e614f67-643a27698f287523.npz",
+          "bytes": 6294436,
+          "inode": 109492
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2018063022gm-00a9-0000-d74b8571-8b4b369a6c9f7abf.npz",
+          "bytes": 5464440,
+          "inode": 109427
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2021072915gm-00a9-0000-4f29de66-ac4a820624e90c04.npz",
+          "bytes": 8718228,
+          "inode": 108757
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2018072720gm-00a9-0000-fd9289f1-0a91b26a77c65da5.npz",
+          "bytes": 8270132,
+          "inode": 109433
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2018051707gm-00e1-0000-370124b1-87d769aadee1e633.npz",
+          "bytes": 3295248,
+          "inode": 109421
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2010072413gm-00a9-0000-efc42c6c-500f444556c9ed5f.npz",
+          "bytes": 5016344,
+          "inode": 109372
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2025042112gm-00a9-0000-f13cc1b2-2a1c4764effaa7d2.npz",
+          "bytes": 5342232,
+          "inode": 109514
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2013082811gm-00a9-0000-bc1f137f-79154f304245eb43.npz",
+          "bytes": 7766024,
+          "inode": 109391
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2022041923gm-00a9-0000-06a75903-578d2ec20b4ddb5d.npz",
+          "bytes": 4848308,
+          "inode": 109481
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2024112219gm-00a9-0000-a35b1958-96d347e9b70d9238.npz",
+          "bytes": 8636756,
+          "inode": 109508
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2021111921gm-00a9-0000-2d56bb6f-2b82b2f849f9874e.npz",
+          "bytes": 7679460,
+          "inode": 109471
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2024061822gm-00a9-0000-44dba561-ef87ffbfc6304c1d.npz",
+          "bytes": 6620324,
+          "inode": 109497
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2014041200gm-00a9-0000-4527eb31-4dd7cfe2f4664cba.npz",
+          "bytes": 4130336,
+          "inode": 109399
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2021051810gm-00a9-0000-4053accd-5df3301f2b94f37c.npz",
+          "bytes": 4109968,
+          "inode": 109462
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2019121921gm-00a9-0000-32524f7f-83fc54be48266d4d.npz",
+          "bytes": 5006160,
+          "inode": 109447
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2021021311gm-00a9-0000-9ff9167d-c20e93b39e8026f4.npz",
+          "bytes": 6895292,
+          "inode": 109454
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2023071720gm-00a9-0000-791e2bb8-0a952a15fc7c8795.npz",
+          "bytes": 4242360,
+          "inode": 109489
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2012102800gm-00a9-0000-4116fcfb-15f917c828e6780e.npz",
+          "bytes": 6309712,
+          "inode": 109386
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2021031112gm-00a9-0000-1afd6f34-227c629ae7d7eba8.npz",
+          "bytes": 2658748,
+          "inode": 109458
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2026032520gm-00a9-0000-25fedf2c-7e77f36087adbe4f.npz",
+          "bytes": 5953272,
+          "inode": 109528
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2018112821gm-00a9-0000-b3141e2d-5de49474e2cbd025.npz",
+          "bytes": 5968548,
+          "inode": 109437
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2023050213gm-00a9-0000-8e370c1e-99001735f58ed97d.npz",
+          "bytes": 8209028,
+          "inode": 109487
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2018042719gm-00a9-0000-82d6c971-0ebbd32ee2d85418.npz",
+          "bytes": 6131492,
+          "inode": 109420
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2021101616gm-00a9-0000-5173d5d5-13e5f83d79c67112.npz",
+          "bytes": 4013220,
+          "inode": 109469
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2021012413gm-00a9-0000-6afbd5d2-3109b9d02b8bfa2c.npz",
+          "bytes": 3840092,
+          "inode": 109452
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2015061622gm-00a9-0000-09b7510f-de143de6d56e3b71.npz",
+          "bytes": 5057080,
+          "inode": 109412
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2024080414gm-00a9-0000-1e79d22b-0c33ae89db91ed58.npz",
+          "bytes": 5102908,
+          "inode": 109502
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/shuffled_labels.npy",
+          "bytes": 42594512,
+          "inode": 109531
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2024062515gm-00a9-0000-fa7bb24d-1dcdb2553c721a12.npz",
+          "bytes": 5398244,
+          "inode": 109499
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2022041919gm-00a9-0000-4e514ab5-ebc3b280150dbb6a.npz",
+          "bytes": 6386092,
+          "inode": 109479
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2020042923gm-00a9-0000-e08e673b-8e150cb052b2853e.npz",
+          "bytes": 4787204,
+          "inode": 109451
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2024082022gm-00a9-0000-9297bd72-a68b46583f75fc9d.npz",
+          "bytes": 5698672,
+          "inode": 109504
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2014020512gm-00a9-0000-b27bd603-c9c99b497bfb6449.npz",
+          "bytes": 4680272,
+          "inode": 109397
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2021031718gm-00a9-0000-2ba7ea8f-6b29ba1568a57720.npz",
+          "bytes": 5566280,
+          "inode": 109460
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2022041713gm-00a9-0000-028e3296-c93277a0d020ffae.npz",
+          "bytes": 3341076,
+          "inode": 109477
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2015022600gm-00a9-0000-5d3316f7-44085056e11ded58.npz",
+          "bytes": 4221992,
+          "inode": 109409
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2010100302gm-00a9-0000-49a8ae49-87e45cf121056c92.npz",
+          "bytes": 4552972,
+          "inode": 109374
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/labels.npy",
+          "bytes": 42594512,
+          "inode": 109370
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2015042500gm-00a9-0000-0f70f75d-9a876b8c331bd76c.npz",
+          "bytes": 4980700,
+          "inode": 109411
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2022040115gm-00a9-0000-687d913c-e59b66ce5e955c62.npz",
+          "bytes": 4227084,
+          "inode": 109475
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2013120821gm-00a9-0000-1699e18f-c16a3144e8cba189.npz",
+          "bytes": 3605860,
+          "inode": 109394
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2018062521gm-00a9-0000-335077ab-e34f522aeee23cfd.npz",
+          "bytes": 7547068,
+          "inode": 109425
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/shuffled_features.npy",
+          "bytes": 488582768,
+          "inode": 109530
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2014071123gm-00a9-0000-f007b1eb-2c3f06b958fa1411.npz",
+          "bytes": 4817756,
+          "inode": 109405
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2014061806gm-00a9-0000-ce7ff7da-a6b8774dba2def80.npz",
+          "bytes": 6370816,
+          "inode": 109402
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2014063021gm-00a9-0000-363e9e59-1ab89300707b416b.npz",
+          "bytes": 5082540,
+          "inode": 109403
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/events.npy",
+          "bytes": 417720,
+          "inode": 109371
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2013092903gm-00a9-0000-cfffdd88-5b9c98009442c01f.npz",
+          "bytes": 3778988,
+          "inode": 109395
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2013092821gm-00a9-0000-c772180a-86904c72459afd5d.npz",
+          "bytes": 6223148,
+          "inode": 109384
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2011102702gm-00a9-0000-94ca9b9c-28ee1eded037dca4.npz",
+          "bytes": 5097816,
+          "inode": 109387
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2020011920gm-00a9-0000-b5b25de5-0204d04b9db7bcef.npz",
+          "bytes": 5382968,
+          "inode": 109449
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2014091717gm-00a9-0000-34225631-264daecf7f5268af.npz",
+          "bytes": 3351260,
+          "inode": 109407
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2011021618gm-00a9-0000-4ebd7408-e76bfe55940e747d.npz",
+          "bytes": 5535728,
+          "inode": 109381
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2016071819gm-00a9-0000-95007a15-ee814cb7ad77d81a.npz",
+          "bytes": 6981856,
+          "inode": 109415
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2022080517gm-00a9-0000-1c67b1a9-dc2831874849cb3f.npz",
+          "bytes": 5204748,
+          "inode": 109483
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/features.npy",
+          "bytes": 488582768,
+          "inode": 109369
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2018062500gm-00a9-0000-9d690345-91a5dcb39acaec07.npz",
+          "bytes": 4344200,
+          "inode": 109424
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2014080302gm-00a9-0000-f7c99b5a-5652a9740c19f6a2.npz",
+          "bytes": 3992852,
+          "inode": 109406
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2010102023gm-00a9-0000-d30f2599-2b9a997b5b71124f.npz",
+          "bytes": 5540820,
+          "inode": 109375
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2024101317gm-00a9-0000-c513cdb2-5a7f8031bc04d753.npz",
+          "bytes": 4293280,
+          "inode": 109506
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2025082917gm-00a9-0000-fa37c693-d781e687ba33f64b.npz",
+          "bytes": 3152672,
+          "inode": 109523
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2011090808gm-00a9-0000-afb316c6-ec3f46e671c1bb9f.npz",
+          "bytes": 5041804,
+          "inode": 109382
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2013040719gm-00a9-0000-ed48f1d2-4a755cebb4c12e7c.npz",
+          "bytes": 5601924,
+          "inode": 109383
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2018033108gm-00a9-0000-c0ffc911-ba2e806a07854af8.npz",
+          "bytes": 6034744,
+          "inode": 109418
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2022111219gm-00a9-0000-6b014d4e-1b57b119725d4a01.npz",
+          "bytes": 6437012,
+          "inode": 109485
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2011013123gm-00a9-0000-1b8baf87-829b89196bcbd301.npz",
+          "bytes": 3259604,
+          "inode": 109151
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2014070214gm-00a9-0000-4666f1cd-fde955d676cfe027.npz",
+          "bytes": 4165980,
+          "inode": 109404
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2019052721gm-00a9-0000-4a16e31c-925f4067bbe0f5b7.npz",
+          "bytes": 4176164,
+          "inode": 109439
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2014061120gm-00a9-0000-800daeeb-3c8071be2e5afa91.npz",
+          "bytes": 5841248,
+          "inode": 109400
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2019120522gm-00a9-0000-5d51607d-122efb5b101545f6.npz",
+          "bytes": 4186348,
+          "inode": 109445
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2021030812gm-00a9-0000-3c3fc44d-321d31f54ed45ca0.npz",
+          "bytes": 4878860,
+          "inode": 109456
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2024061310gm-00a9-0000-35f4c15a-80a278d981d84d03.npz",
+          "bytes": 3218868,
+          "inode": 109494
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2021112619gm-00a9-0000-32749a77-231a8a7f9419bae3.npz",
+          "bytes": 5596832,
+          "inode": 109473
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2010082005gm-00a9-0000-25bef346-5f3ccabad547036a.npz",
+          "bytes": 4909412,
+          "inode": 109373
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2010112715gm-00a9-0000-185b2575-0d3ffe99d817ee9c.npz",
+          "bytes": 4211808,
+          "inode": 109376
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2011111915gm-00a9-0000-38f2bc7e-9b751fc2b7dd3402.npz",
+          "bytes": 5097816,
+          "inode": 109385
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2015071402gm-00a9-0000-c846a180-68c64d69bd27a886.npz",
+          "bytes": 4476592,
+          "inode": 109413
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2013121501gm-00a9-0000-0e6946fe-3cef661fffc6e7e3.npz",
+          "bytes": 7170260,
+          "inode": 109390
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2016070923gm-00a9-0000-ee81f37c-1361bad5fabe6ac3.npz",
+          "bytes": 5642660,
+          "inode": 109414
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2025012319gm-00a9-0000-20bd510f-c7e293b529f248b9.npz",
+          "bytes": 6533760,
+          "inode": 109511
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2019082720gm-00a9-0000-cb1d1d72-345bde26d8d7680f.npz",
+          "bytes": 7394308,
+          "inode": 109444
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2010120423gm-00a9-0000-cc0db4cc-358d6691e760480d.npz",
+          "bytes": 3972484,
+          "inode": 109377
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2012110601gm-00a9-0000-25d105c2-700d03a13e73fc71.npz",
+          "bytes": 4675180,
+          "inode": 109388
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2025021318gm-00a9-0000-0ebf352f-be56cbe941175581.npz",
+          "bytes": 4990884,
+          "inode": 109512
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2018102319gm-00a9-0000-13ccddcc-a9166c7a0f1da91f.npz",
+          "bytes": 5158920,
+          "inode": 109435
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2013012600gm-00ab-0000-64ea9d6b-4ea90c3fb3e35450.npz",
+          "bytes": 7165168,
+          "inode": 109389
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2025050814gm-00a9-0000-0d8a5f84-c8bea6461e131891.npz",
+          "bytes": 7073512,
+          "inode": 109516
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2017032022gm-00a9-0000-ed1b33f0-939df3e02771c800.npz",
+          "bytes": 7124432,
+          "inode": 109416
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2014022402gm-00a9-0000-95c17944-b4f255452afb7e33.npz",
+          "bytes": 5500084,
+          "inode": 109398
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2019081100gm-00a9-0000-992216cb-a43aa66001faf47a.npz",
+          "bytes": 5413520,
+          "inode": 109441
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2018040810gm-00a9-0000-576694d3-8764db59bb306b7a.npz",
+          "bytes": 5642660,
+          "inode": 109419
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2018062013gm-00a9-0000-a1a0a1f2-59e03fd0a0a8cc2c.npz",
+          "bytes": 4028496,
+          "inode": 109423
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2021061510gm-00a9-0000-e1357ad4-65d724ff43890cd7.npz",
+          "bytes": 6599956,
+          "inode": 109464
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2013122217gm-00e1-0000-4f9600d2-64eb6b0187a0fc91.npz",
+          "bytes": 5087632,
+          "inode": 109392
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2014061306gm-00a9-0000-fee3822b-cae56130aaea494a.npz",
+          "bytes": 4955240,
+          "inode": 109401
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2025052406gm-00a9-0000-d8cf2184-86b89162f7a944fb.npz",
+          "bytes": 5581556,
+          "inode": 109518
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2026012219gm-00a9-0000-07e0d2b2-3b6ae88415d8b0bd.npz",
+          "bytes": 7119340,
+          "inode": 109526
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2015041800gm-00a9-0000-51c2c75e-c26be739fd1d6ce5.npz",
+          "bytes": 4685364,
+          "inode": 109410
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache/2025072823gm-00a9-0000-ba5c62bc-44bdce9327d345dc.npz",
+          "bytes": 5586648,
+          "inode": 109522
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014102612gm-00a9-0000-9c881561-cc326c6e67be57a0.npz",
+          "bytes": 5062172,
+          "inode": 109753
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2013082000gm-00a9-0000-1ce21e4e-b3a6aedf8a5061ff.npz",
+          "bytes": 5719040,
+          "inode": 109736
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2018090702gm-00a9-0000-da486714-5589813949296440.npz",
+          "bytes": 1956052,
+          "inode": 109775
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2020112420gm-00a9-0000-6f759886-a129278ff6667ee4.npz",
+          "bytes": 2689300,
+          "inode": 109729
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014070300gm-00a9-0000-de0d352c-2bfcd3b2fdd4d119.npz",
+          "bytes": 9166324,
+          "inode": 109746
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2025080610gm-00a9-0000-2358b2f3-4742d6be4ef801d1.npz",
+          "bytes": 5836156,
+          "inode": 109818
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2018052323gm-00a9-0000-9abc60d4-b8592395f55711ea.npz",
+          "bytes": 4710824,
+          "inode": 109771
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2025030613gm-00a9-0000-40747ce0-a40162343881a7d0.npz",
+          "bytes": 5413520,
+          "inode": 109813
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2024102712gm-00a9-0000-ccbd4279-8647344fb06ede26.npz",
+          "bytes": 4374752,
+          "inode": 109807
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2019041820gm-00a9-0000-c32efa7e-90c74a47c23ee528.npz",
+          "bytes": 6493024,
+          "inode": 109780
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2016073120gm-00a9-0000-d4f2b57d-b88cc940cd96e138.npz",
+          "bytes": 5912536,
+          "inode": 109766
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2019112901gm-00a9-0000-8300786e-7448d20fb5aff1ad.npz",
+          "bytes": 7139708,
+          "inode": 109787
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2018102901gm-00a9-0000-07cb40bc-2a38318dee4c00f6.npz",
+          "bytes": 4685364,
+          "inode": 109776
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2021092518gm-00a9-0000-c2d52deb-dadd2a9393a2b580.npz",
+          "bytes": 3417456,
+          "inode": 109795
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014052300gm-00e9-0000-23321d5b-c95d773cbb609715.npz",
+          "bytes": 6146768,
+          "inode": 109740
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2022041022gm-00a9-0000-5e8a6335-b5a42226386c2c12.npz",
+          "bytes": 5051988,
+          "inode": 109801
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2010072121gm-00a9-0000-0876be8b-6ea6e0e47610d722.npz",
+          "bytes": 4995976,
+          "inode": 109719
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2011021214gm-00a9-0000-2189f80c-bcb621bb605bdd62.npz",
+          "bytes": 5729224,
+          "inode": 109725
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2018111217gm-00a9-0000-fd924e56-d6c2a0995dfd4bf2.npz",
+          "bytes": 5128368,
+          "inode": 109778
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2018090411gm-00a9-0000-f9504a17-dfd3e8f897de8ca9.npz",
+          "bytes": 5540820,
+          "inode": 109774
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2012102800gm-00a9-0000-5e2d2c62-f18c8322b9ba2477.npz",
+          "bytes": 5968548,
+          "inode": 109732
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2013101511gm-00a9-0000-18ca2033-cfbd4156a9f3db96.npz",
+          "bytes": 5342232,
+          "inode": 109737
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2025011810gm-00a9-0000-bb265d0e-c7ccff48da80ffde.npz",
+          "bytes": 7424860,
+          "inode": 109811
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014091500gm-00a9-0000-556bd4f7-efd0e33e00b8627a.npz",
+          "bytes": 5607016,
+          "inode": 109749
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2012051901gm-00a9-0000-50efbfe9-84ccdb96e9f2dd03.npz",
+          "bytes": 5164012,
+          "inode": 109730
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2022031111gm-00a9-0000-4a36e436-dc278ced89e30363.npz",
+          "bytes": 3692424,
+          "inode": 109800
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2020112514gm-00a9-0000-89ff2f88-3d4cdcb197ca3613.npz",
+          "bytes": 4252544,
+          "inode": 109792
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2025071221gm-00a9-0000-030b635d-412e477fa08cfbee.npz",
+          "bytes": 3290156,
+          "inode": 109817
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2020031323gm-00a9-0000-ebc74e70-3833b1690f7721a8.npz",
+          "bytes": 7796576,
+          "inode": 109789
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2019041821gm-00a9-0000-7f74153e-be7ccc8921293ea2.npz",
+          "bytes": 7190628,
+          "inode": 109781
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2015081614gm-00a9-0000-bc3a23eb-49c1cf42b049d471.npz",
+          "bytes": 5276036,
+          "inode": 109764
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014072519gm-00e1-0000-aca75832-625fdd4d8da015a8.npz",
+          "bytes": 2892980,
+          "inode": 109747
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2015021521gm-00a9-0000-50ea71e8-cde4732796a8378e.npz",
+          "bytes": 9207060,
+          "inode": 109757
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2010122801gm-00a9-0000-46e5c752-76ae25dfc61304f0.npz",
+          "bytes": 4359476,
+          "inode": 109724
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2025032613gm-00a9-0000-7be9a6e5-a0d609de9161fb38.npz",
+          "bytes": 6650876,
+          "inode": 109814
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2009101514gm-00e1-0000-38942596-649c6300b813cee6.npz",
+          "bytes": 2516172,
+          "inode": 109718
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2018052513gm-00e1-0000-1e5da0cf-079bac599fc75364.npz",
+          "bytes": 2567092,
+          "inode": 109772
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2015021500gm-00a9-0000-30b6fe63-a87c3fe3f139f41e.npz",
+          "bytes": 7725288,
+          "inode": 109756
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2018121118gm-00a9-0000-3a867c26-97c6188cb4408129.npz",
+          "bytes": 3814632,
+          "inode": 109779
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2012052709gm-00a9-0000-7218bd0e-0e63420276d832bb.npz",
+          "bytes": 4028496,
+          "inode": 109731
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/labels.npy",
+          "bytes": 42603488,
+          "inode": 109716
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014021717gm-00a9-0000-6b16bf60-bd62ee292a88b520.npz",
+          "bytes": 6467564,
+          "inode": 109738
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2013012020gm-00a9-0000-ce8f1a3f-d28667e53b4eba74.npz",
+          "bytes": 6406460,
+          "inode": 109734
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2024042822gm-00a9-0000-00558f73-ce2831be73329299.npz",
+          "bytes": 4537696,
+          "inode": 109804
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014100119gm-00a9-0000-4a2b28f4-6959dfdc86a4be9c.npz",
+          "bytes": 5494992,
+          "inode": 109750
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014102501gm-00a9-0000-b2da1861-93e517d50a75e099.npz",
+          "bytes": 3621136,
+          "inode": 109752
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2019112311gm-00e1-0000-e61e5f4c-2077d682aca7a461.npz",
+          "bytes": 3875736,
+          "inode": 109786
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014022713gm-00a9-0000-cecac85e-e50971479564d80f.npz",
+          "bytes": 3672056,
+          "inode": 109739
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2022041310gm-00a9-0000-1df893c5-5cc96e095af1cf83.npz",
+          "bytes": 8570560,
+          "inode": 109802
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2016090406gm-00a9-0000-59029ac8-ab1c7b50a584bebe.npz",
+          "bytes": 3371628,
+          "inode": 109767
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014061400gm-00a9-0000-c09a8b7d-4462a19e5f071088.npz",
+          "bytes": 6498116,
+          "inode": 109743
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/events.npy",
+          "bytes": 417808,
+          "inode": 109717
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2024111715gm-00a9-0000-430d49b8-3548254d0dab9398.npz",
+          "bytes": 4181256,
+          "inode": 109809
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2011121017gm-00a9-0000-778b8c01-3d6bcabbfb44d99f.npz",
+          "bytes": 4985792,
+          "inode": 109705
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2015041622gm-00a9-0000-7ef90c26-266e517f65715233.npz",
+          "bytes": 5148736,
+          "inode": 109761
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2021112315gm-00a9-0000-bc85f9c9-80eefc1b3aac9fb7.npz",
+          "bytes": 3305432,
+          "inode": 109797
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2015030102gm-00a9-0000-9ef30191-819ed8870947de10.npz",
+          "bytes": 2358320,
+          "inode": 109759
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2019081823gm-00a9-0000-071c7815-0df801d1069c0f8e.npz",
+          "bytes": 6421736,
+          "inode": 109783
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2010112909gm-00a9-0000-789aa581-aecc8c7a6282dcc0.npz",
+          "bytes": 7399400,
+          "inode": 109723
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2019090703gm-00a9-0000-c4846d80-095e39bdf5681cea.npz",
+          "bytes": 7170260,
+          "inode": 109785
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014060802gm-00a9-0000-b7ac40ad-9de40d0e846ce316.npz",
+          "bytes": 6421736,
+          "inode": 109742
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014090709gm-00a9-0000-605608d9-990138ba086225e5.npz",
+          "bytes": 4746468,
+          "inode": 109748
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/features.npy",
+          "bytes": 488685728,
+          "inode": 109715
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2024083012gm-00a9-0000-112e386a-53072dfe702d04b8.npz",
+          "bytes": 4084508,
+          "inode": 109806
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2017020919gm-00a9-0000-14efe720-7b9d7995906e813c.npz",
+          "bytes": 6335172,
+          "inode": 109768
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2022090308gm-00a9-0000-773d89f2-7fd4692cad423c50.npz",
+          "bytes": 5367692,
+          "inode": 109803
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2025061620gm-00a9-0000-f3a51057-365f7967353f1480.npz",
+          "bytes": 4053956,
+          "inode": 109816
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2022022416gm-00a9-0000-a21e3203-c24163160d76eefe.npz",
+          "bytes": 5276036,
+          "inode": 109799
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2026010518gm-00a9-0000-a7ee99f0-41f1f1bc6b241955.npz",
+          "bytes": 3707700,
+          "inode": 109819
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2011101523gm-00a9-0000-78374cce-e3213307d8c3c095.npz",
+          "bytes": 5270944,
+          "inode": 109727
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2012110114gm-00a9-0000-0162626e-7f696cc8bcd73134.npz",
+          "bytes": 3952116,
+          "inode": 109733
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2025011917gm-00a9-0000-f507aadb-9d8a8487eada2f51.npz",
+          "bytes": 6717072,
+          "inode": 109812
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2015032401gm-00a9-0000-306c080b-6d0d55dfb8f5e555.npz",
+          "bytes": 4624260,
+          "inode": 109760
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2021030219gm-00a9-0000-0c829847-8cae908e21a92309.npz",
+          "bytes": 4374752,
+          "inode": 109794
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014062411gm-00a9-0000-1eadd429-8d424f09e0aba4d7.npz",
+          "bytes": 5881984,
+          "inode": 109744
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2021102616gm-00a9-0000-90025867-c4544a9505b1d2bb.npz",
+          "bytes": 5306588,
+          "inode": 109796
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2010112719gm-00a9-0000-b5f0efd8-e1703d6fd3f13c21.npz",
+          "bytes": 3167948,
+          "inode": 109722
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2021112722gm-00a9-0000-9b613c6b-d9c2b70e460089bb.npz",
+          "bytes": 5286220,
+          "inode": 109798
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2016061320gm-00a9-0000-81a0f68a-bb681a74a1a27784.npz",
+          "bytes": 5795420,
+          "inode": 109765
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014101323gm-00a9-0000-dfca7a26-bbe0f7cb6366d43d.npz",
+          "bytes": 6340264,
+          "inode": 109751
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2010082604gm-00a9-0000-904005e7-8e79b827f3159b63.npz",
+          "bytes": 4843216,
+          "inode": 109720
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2019042200gm-00a9-0000-b71c873b-5c3663e329a47651.npz",
+          "bytes": 6706888,
+          "inode": 109782
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2017103120gm-00a9-0000-f7752c17-5c5f652e777fdadd.npz",
+          "bytes": 7470688,
+          "inode": 109770
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2020121709gm-00a9-0000-e691c2be-c554cc702d0cd142.npz",
+          "bytes": 5108000,
+          "inode": 109793
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014112421gm-00a9-0000-451cdeb9-55e198fb87bd1485.npz",
+          "bytes": 4069232,
+          "inode": 109755
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2018062719gm-00a9-0000-e67b5048-8e5ca7ec85c0bcc1.npz",
+          "bytes": 6090756,
+          "inode": 109773
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014112300gm-00a9-0000-57a102a9-d59cbada04ea1ac2.npz",
+          "bytes": 6579588,
+          "inode": 109754
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2013050422gm-00a9-0000-e3c061ee-1effc588869acc8c.npz",
+          "bytes": 3835000,
+          "inode": 109735
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2011092615gm-00a9-0000-f68bfad8-1e7f538510224d89.npz",
+          "bytes": 6992040,
+          "inode": 109726
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2024111100gm-00a9-0000-8cb42f11-2e2347022533cd01.npz",
+          "bytes": 4858492,
+          "inode": 109808
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2015080415gm-00a9-0000-61e2608a-10d38c25f0991f5e.npz",
+          "bytes": 2210652,
+          "inode": 109763
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2024060417gm-00a9-0000-7d5a0764-f1c61b2572b1bce2.npz",
+          "bytes": 7638724,
+          "inode": 109805
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2024120210gm-00a9-0000-cc884d9a-1e379b003d728581.npz",
+          "bytes": 5062172,
+          "inode": 109810
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2015021823gm-00a9-0000-9c450253-62f9a48f16871572.npz",
+          "bytes": 4924688,
+          "inode": 109758
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2025051317gm-00a9-0000-fbb17058-3314bb6397e440c6.npz",
+          "bytes": 6299528,
+          "inode": 109815
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014053004gm-00a9-0000-7bf46ca1-1caa366a31598b72.npz",
+          "bytes": 6762900,
+          "inode": 109741
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2015072618gm-00a9-0000-1e27f180-bc2b43711a00d953.npz",
+          "bytes": 3351260,
+          "inode": 109762
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2019090311gm-00a9-0000-87a4bf75-8ab36e8406ccc9c7.npz",
+          "bytes": 7272100,
+          "inode": 109784
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2018110720gm-00a9-0000-8a387b54-4cd84523f33b5d57.npz",
+          "bytes": 7740564,
+          "inode": 109777
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2017032721gm-00a9-0000-bff962f9-d60e8a9a66440a02.npz",
+          "bytes": 5846340,
+          "inode": 109769
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2010102420gm-00a9-0000-1c955535-ee6c23d9404c9c3b.npz",
+          "bytes": 4914504,
+          "inode": 109721
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2019121314gm-00a9-0000-d86b07b2-00f46b7aa82dd0b0.npz",
+          "bytes": 7862772,
+          "inode": 109788
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache/2014062922gm-00a9-0000-c0f571b8-b68c14850f35df01.npz",
+          "bytes": 5204748,
+          "inode": 109745
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2017010805gm-00a9-0000-e2e4b4f9-1b668997cf3dcad7.npz",
+          "bytes": 5235300,
+          "inode": 109527
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2018091701gm-00a9-0000-16dd9a49-1ee51bf7b63062c7.npz",
+          "bytes": 3412364,
+          "inode": 109543
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2019090818gm-00a9-0000-4e66135f-160598f3307e1135.npz",
+          "bytes": 5937996,
+          "inode": 109550
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2024101422gm-00a9-0000-64a123c0-4cb2a95800119512.npz",
+          "bytes": 4486776,
+          "inode": 109581
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2021111102gm-00a9-0000-8d577f24-6db1be09ad473585.npz",
+          "bytes": 2806416,
+          "inode": 109562
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2013040619gm-00a9-0000-25d08c8d-f9526c7afbcd7535.npz",
+          "bytes": 3310524,
+          "inode": 109467
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2011120122gm-00a9-0000-d302d1ba-c6e8f3ef98a05574.npz",
+          "bytes": 4899228,
+          "inode": 109459
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2015030222gm-00a9-0000-b84c2054-2542dd64c80baf05.npz",
+          "bytes": 6696704,
+          "inode": 109500
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2020121211gm-00a9-0000-ba760daf-e1cacce7c5ec18cd.npz",
+          "bytes": 4914504,
+          "inode": 109557
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2010121221gm-00a9-0000-955f1324-e7e3b4c6cee7a027.npz",
+          "bytes": 4349292,
+          "inode": 109443
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2018051603gm-00e1-0000-11a2d911-9fa975b46162f4b5.npz",
+          "bytes": 1940776,
+          "inode": 109539
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2015090420gm-00a9-0000-b738edaf-e36d45e0ba3c3398.npz",
+          "bytes": 7893324,
+          "inode": 109513
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2014110123gm-00a9-0000-5f3c453a-54f9f4262829d2a0.npz",
+          "bytes": 5087632,
+          "inode": 109498
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2013080305gm-00a9-0000-4f5cc2f5-183d1d25c65f7420.npz",
+          "bytes": 5836156,
+          "inode": 109472
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2022040319gm-00a9-0000-dc88bacc-ac62ebf21b3ae4d0.npz",
+          "bytes": 5800512,
+          "inode": 109565
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2022110813gm-00a9-0000-a58efd79-a5ccf1de8bf41f90.npz",
+          "bytes": 5841248,
+          "inode": 109571
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2020012301gm-00a9-0000-ab5d3ded-c3b1037205876b59.npz",
+          "bytes": 5846340,
+          "inode": 109554
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2024060519gm-00a9-0000-548d44f3-299df064844ba401.npz",
+          "bytes": 4675180,
+          "inode": 109575
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2017041122gm-00a9-0000-c23e4e50-5a6865b9fe89a13e.npz",
+          "bytes": 6223148,
+          "inode": 109532
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2013052515gm-00e1-0000-e3b8b336-7fca669d643ff3b8.npz",
+          "bytes": 3351260,
+          "inode": 109468
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2025032113gm-00a9-0000-7020b506-e5a1957bbd9471fa.npz",
+          "bytes": 4685364,
+          "inode": 109583
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2019090315gm-00a9-0000-52a1a48f-2d2877394c57c22d.npz",
+          "bytes": 6946212,
+          "inode": 109549
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2014070708gm-00a9-0000-314d67f5-f010f4ae48a3b592.npz",
+          "bytes": 6212964,
+          "inode": 109488
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2017091419gm-00a9-0000-ea9f3991-5d01551c880611ac.npz",
+          "bytes": 4043772,
+          "inode": 109533
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2010112413gm-00a9-0000-7e4a3af5-db24a9932c2fdb30.npz",
+          "bytes": 3427640,
+          "inode": 109440
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2021102915gm-00a9-0000-67463d33-48d2ba5a60d984d8.npz",
+          "bytes": 5138552,
+          "inode": 109561
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2018050514gm-00a9-0000-1917e899-96a3303cd72a5716.npz",
+          "bytes": 2928624,
+          "inode": 109538
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2025082720gm-00a9-0000-750c4be1-5bfe31a3e91fe9f7.npz",
+          "bytes": 6574496,
+          "inode": 109584
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2010110722gm-00a9-0000-e7d538e7-5024a1fdae04d8cc.npz",
+          "bytes": 5856524,
+          "inode": 109438
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2019091521gm-00a9-0000-cbc2d86b-df116e1ff470498e.npz",
+          "bytes": 5535728,
+          "inode": 109551
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2012110417gm-00a9-0000-a0cf3e39-ae2c478e84c7264e.npz",
+          "bytes": 4451132,
+          "inode": 109461
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2010100522gm-00a9-0000-abb6b2ca-7e0313847e7636ad.npz",
+          "bytes": 6416644,
+          "inode": 109434
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2018101603gm-00a9-0000-2ee5e77e-2f7c56712d038f9a.npz",
+          "bytes": 3682240,
+          "inode": 109545
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2023040617gm-00a9-0000-e00d3262-7f85853a12487904.npz",
+          "bytes": 7098972,
+          "inode": 109572
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2014013122gm-00a9-0000-2d19329c-c92220258e10c6d0.npz",
+          "bytes": 3809540,
+          "inode": 109480
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2014070906gm-00a9-0000-c184d77c-f90a077b7419ca5e.npz",
+          "bytes": 6401368,
+          "inode": 109490
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2022050323gm-00a9-0000-e3525bf6-80903c94a535f4b3.npz",
+          "bytes": 6457380,
+          "inode": 109567
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2011112110gm-00a9-0000-37150867-2db61211b8ca4b47.npz",
+          "bytes": 4761744,
+          "inode": 109457
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2014082410gm-00a9-0000-1b0ff9ec-e4d9adbbc79e5085.npz",
+          "bytes": 5484808,
+          "inode": 109495
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2010112523gm-00a9-0000-9aae2a52-e863281de57c304d.npz",
+          "bytes": 6070388,
+          "inode": 109442
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2014022201gm-00a9-0000-346666dd-0a22b53b3f91d0d9.npz",
+          "bytes": 6452288,
+          "inode": 109484
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2022082420gm-00a9-0000-5c826385-c2fdef6e56b8c91a.npz",
+          "bytes": 10683740,
+          "inode": 109568
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2018101213gm-00a9-0000-e30816ff-7f04fa34510454f3.npz",
+          "bytes": 6818912,
+          "inode": 109544
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/labels.npy",
+          "bytes": 43505984,
+          "inode": 109430
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2014021622gm-00a9-0000-63926cec-4c21734ee64d5c23.npz",
+          "bytes": 8254856,
+          "inode": 109482
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2011092422gm-00a9-0000-1d19c420-08d54b820addc178.npz",
+          "bytes": 6920752,
+          "inode": 109455
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2022031414gm-00a9-0000-57bf4c8c-4e22a667a976f2ed.npz",
+          "bytes": 3407272,
+          "inode": 109564
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2024071422gm-00a9-0000-06adecd2-a6e5844a83087db2.npz",
+          "bytes": 5494992,
+          "inode": 109578
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2016061323gm-00a9-0000-314a23d0-f597f36f3ce7597a.npz",
+          "bytes": 6813820,
+          "inode": 109517
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2016070821gm-00a9-0000-2f62a61a-375da977812a232a.npz",
+          "bytes": 8809884,
+          "inode": 109521
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2015052922gm-00a9-0000-ee2f8fb8-c88521efdf52bcf6.npz",
+          "bytes": 7541976,
+          "inode": 109509
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2013120819gm-00a9-0000-f9b4d3b0-c5a326c8fb3167f2.npz",
+          "bytes": 5790328,
+          "inode": 109474
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/events.npy",
+          "bytes": 426656,
+          "inode": 109431
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2021091020gm-00a9-0000-6047c07b-62174b399e8e8a54.npz",
+          "bytes": 8611296,
+          "inode": 109560
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2016041223gm-00a9-0000-71c5c779-465e343a99e0a610.npz",
+          "bytes": 5744500,
+          "inode": 109515
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2025102623gm-00a9-0000-eeb96463-6bca0dba546c6824.npz",
+          "bytes": 7017500,
+          "inode": 109586
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2014042304gm-00a9-0000-8b0cb292-bade40c53d9b3eb0.npz",
+          "bytes": 4715916,
+          "inode": 109486
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2021011617gm-00a9-0000-4cf6f405-c11d6b3a69b38841.npz",
+          "bytes": 5301496,
+          "inode": 109558
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2014090715gm-00a9-0000-45f23b36-e92a7ee9e1d5e4fd.npz",
+          "bytes": 2882796,
+          "inode": 109496
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/features.npy",
+          "bytes": 499037888,
+          "inode": 109429
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2010102122gm-00a9-0000-cee7d395-e656c7a33d514d4e.npz",
+          "bytes": 3692424,
+          "inode": 109436
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2018110917gm-00a9-0000-bfe288b2-0188cefee43e2e8c.npz",
+          "bytes": 4221992,
+          "inode": 109546
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2024052517gm-00a9-0000-2d1c430a-1ece0add2f8b4b8d.npz",
+          "bytes": 4649720,
+          "inode": 109573
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2021112921gm-00e1-0000-8a6c3261-9138228c5621598b.npz",
+          "bytes": 6437012,
+          "inode": 109563
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2016100622gm-00a9-0000-bccf956d-92a9e5c79100d234.npz",
+          "bytes": 4140520,
+          "inode": 109525
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2019012219gm-00a9-0000-4a562d79-c40859d68e502bb4.npz",
+          "bytes": 4868676,
+          "inode": 109547
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2016070309gm-00a9-0000-4c2c5663-007dc72d31cd9de8.npz",
+          "bytes": 5673212,
+          "inode": 109519
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2026012414gm-00a9-0000-6fc49959-65570c30ca4c6662.npz",
+          "bytes": 5092724,
+          "inode": 109587
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2022082718gm-00a9-0000-2f8ef5b5-5255915515c8b68f.npz",
+          "bytes": 4125244,
+          "inode": 109569
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2015081701gm-00a9-0000-abbc3356-69a8624e24699fff.npz",
+          "bytes": 4369660,
+          "inode": 109510
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2011010909gm-00a9-0000-4b792917-ad76e0a57ae193da.npz",
+          "bytes": 6640692,
+          "inode": 109448
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2024060321gm-00a9-0000-dc29c8e4-79668515960190bb.npz",
+          "bytes": 5785236,
+          "inode": 109574
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2015030712gm-00a9-0000-94ffc34e-c4eeee5a10c6a9f2.npz",
+          "bytes": 4771928,
+          "inode": 109503
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2021021215gm-00a9-0000-77a1bab7-7cc7c8a0c08a7558.npz",
+          "bytes": 7129524,
+          "inode": 109559
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2010082401gm-00a9-0000-ab141e55-04e3424434173f78.npz",
+          "bytes": 5489900,
+          "inode": 109432
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2022091407gm-00a9-0000-a7032e45-d934bff4c2a72ff1.npz",
+          "bytes": 6549036,
+          "inode": 109570
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2015050922gm-00a9-0000-6e0e98bc-d6c01e71178e79a5.npz",
+          "bytes": 4822848,
+          "inode": 109507
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2018081606gm-00a9-0000-fe5e7c4f-0a4fec627544a565.npz",
+          "bytes": 3952116,
+          "inode": 109541
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2020010512gm-00a9-0000-7e5ca659-6322e36353c3aaa1.npz",
+          "bytes": 4390028,
+          "inode": 109552
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2019050521gm-00a9-0000-3c47db25-52319cf9b4ca2fdb.npz",
+          "bytes": 4751560,
+          "inode": 109548
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2011010500gm-00a9-0000-aba24806-7d4d8d5505f00643.npz",
+          "bytes": 8040992,
+          "inode": 109446
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2018022301gm-00a9-0000-6b6d558f-ac304658e84f2889.npz",
+          "bytes": 6482840,
+          "inode": 109537
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2011011502gm-00a9-0000-b35e9f52-48b617b1caf19dcb.npz",
+          "bytes": 7231364,
+          "inode": 109450
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2012112909gm-00a9-0000-a36adcf2-f2197e8e0547ef28.npz",
+          "bytes": 7221180,
+          "inode": 109463
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2013061201gm-00a9-0000-c27e9e92-fe7f98a277857c23.npz",
+          "bytes": 3743344,
+          "inode": 109470
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2020042822gm-00a9-0000-686d0f67-2a49cfb5c25190da.npz",
+          "bytes": 5846340,
+          "inode": 109556
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2014082400gm-00a9-0000-cb9d4ca5-e7b3b56c1f83acfc.npz",
+          "bytes": 1935684,
+          "inode": 109491
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2015031122gm-00a9-0000-e12c5620-f058cb65d75f5a0b.npz",
+          "bytes": 5841248,
+          "inode": 109505
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2016072221gm-00a9-0000-5c8dba14-ac5c42d8ff6516b0.npz",
+          "bytes": 5556096,
+          "inode": 109524
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2024061122gm-00a9-0000-a6c21ad3-7a8c37402f1bfe78.npz",
+          "bytes": 4186348,
+          "inode": 109577
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2014011217gm-00a9-0000-afad81b5-a04eebee18bfb6dc.npz",
+          "bytes": 3860460,
+          "inode": 109478
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2025090121gm-00a9-0000-1959d482-4cc07857a117218d.npz",
+          "bytes": 5703764,
+          "inode": 109585
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2018060500gm-00a9-0000-f14fc74c-a344a00e796d7355.npz",
+          "bytes": 4975608,
+          "inode": 109540
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2024110416gm-00a9-0000-997e251f-1d4ebed4bed96d8c.npz",
+          "bytes": 4990884,
+          "inode": 109582
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2018083020gm-00a9-0000-73f9686c-93ad31a05aeb0b37.npz",
+          "bytes": 5306588,
+          "inode": 109542
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2011020503gm-00a9-0000-ef56802a-6ed15002747bdbcc.npz",
+          "bytes": 6324988,
+          "inode": 109453
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2012122417gm-00a9-0000-acfb3dd8-365ced894b908530.npz",
+          "bytes": 8560376,
+          "inode": 109465
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2020012112gm-00a9-0000-3f5820f8-31c40759c6e9d9c3.npz",
+          "bytes": 4675180,
+          "inode": 109553
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2020031307gm-00a9-0000-6ded39c3-0c6faba8b2b56459.npz",
+          "bytes": 4848308,
+          "inode": 109555
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2026040221gm-00a9-0000-7bd523bf-1e6377e5f64360f9.npz",
+          "bytes": 4293280,
+          "inode": 109588
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2024081122gm-00a9-0000-327a1007-85a19462f4c4f565.npz",
+          "bytes": 4624260,
+          "inode": 109579
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2014010217gm-00a9-0000-b64235d1-8b977c136b0f4e20.npz",
+          "bytes": 7562344,
+          "inode": 109476
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache/2022041512gm-00a9-0000-b14edec9-7dba6ded1ed4f41d.npz",
+          "bytes": 3885920,
+          "inode": 109566
+        }
+      ]
+    },
+    {
+      "level": "INFO",
+      "check": "historical_logs",
+      "detail": "過去のエラー・中断ログ。現在の失敗とは区別する",
+      "items": [
+        {
+          "path": "tenhou_data/experiments/high_dan_200/train_resume.log",
+          "nul_bytes": 69,
+          "error_lines": []
+        },
+        {
+          "path": "tenhou_data/experiments/high_dan_200/train.log",
+          "nul_bytes": 69,
+          "error_lines": []
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/eval_development_0_50.log",
+          "nul_bytes": 180,
+          "error_lines": []
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/eval_final_50_100.log",
+          "nul_bytes": 216,
+          "error_lines": []
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/eval_final_0_50.log",
+          "nul_bytes": 162,
+          "error_lines": []
+        }
+      ]
+    },
+    {
+      "level": "INFO",
+      "check": "quarantine",
+      "detail": "復旧履歴として隔離済みのファイル",
+      "files": [
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2015081701gm-00a9-0000-abbc3356.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2024052517gm-00a9-0000-2d1c430a.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2024060321gm-00a9-0000-dc29c8e4.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2015031122gm-00a9-0000-e12c5620.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2015090420gm-00a9-0000-b738edaf.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2023040617gm-00a9-0000-e00d3262.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2024060519gm-00a9-0000-548d44f3.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2024061122gm-00a9-0000-a6c21ad3.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2015050922gm-00a9-0000-6e0e98bc.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/final/2015052922gm-00a9-0000-ee2f8fb8.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2024060417gm-00a9-0000-7d5a0764.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2024111100gm-00a9-0000-8cb42f11.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2024083012gm-00a9-0000-112e386a.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2015030102gm-00a9-0000-9ef30191.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2015021823gm-00a9-0000-9c450253.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2024102712gm-00a9-0000-ccbd4279.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2024111715gm-00a9-0000-430d49b8.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2015021521gm-00a9-0000-50ea71e8.json.invalid",
+        "tenhou_data/experiments/context_calibration_base200_cal100/wsl_restart_recovery/development/2015021500gm-00a9-0000-30b6fe63.json.invalid"
+      ]
+    }
+  ],
+  "cache_deletions": false,
+  "python": "3.12.7 (main, Sep 19 2026, 19:14:22) [GCC 15.2.0]",
+  "packages": {
+    "tensorflow": {
+      "distribution": "tensorflow-cpu",
+      "version": "2.21.0"
+    },
+    "numpy": {
+      "distribution": "numpy",
+      "version": "2.5.3"
+    },
+    "keras": {
+      "distribution": "keras",
+      "version": "3.15.1"
+    },
+    "mahjong": {
+      "distribution": "mahjong",
+      "version": "2.1.0"
+    }
+  }
+}

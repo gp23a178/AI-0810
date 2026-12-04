@@ -1,0 +1,81 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796207268.545052    3054 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796207268.987397    3054 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796207271.377627    3054 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+legacy_256: 128/256 cases
+legacy_256: 256/256 cases
+stratified_1024: 128/1024 cases
+stratified_1024: 256/1024 cases
+stratified_1024: 384/1024 cases
+stratified_1024: 512/1024 cases
+stratified_1024: 640/1024 cases
+stratified_1024: 768/1024 cases
+stratified_1024: 896/1024 cases
+stratified_1024: 1024/1024 cases
+学習済み分布モデル＋一致枚数の期待値を最大化する配分の比較
+
+新モデル: pifw_count_distribution_max_overlap_200
+親モデル: pifw_count_distribution_0to4_200
+学習済みKerasとSavedModelの全ファイルが親モデルとSHA-256一致。再学習・確率校正・閾値調整は行っていない。
+主比較は同じ補正前のP(0)..P(4)と期待枚数を固定し、配分の目的関数のみを変更。
+旧配分は期待枚数との二乗誤差を最小化。新配分は各k枚目の価値P(T>=k)の合計を最大化。
+人数ごとの伏せ牌枚数・同種牌の全員合計残り枚数の制約を保持。費用は確率×10億で整数化。
+新しい保存モデルの既定推論は補正前の分布を使用。既存の平均値への線形補正を分布へ流用していない。
+補正ありモデルは参考値であり、これらとの比較差には補正の有無も含まれる。
+入力390特徴量、学習200対局・214620局面・2575440行・12epoch・seed42は親モデルのまま。
+評価は共通の未学習8対局・9308局面。表示閾値は期待枚数0.35を維持。
+MAE/MSE/期待枚数0.5による保有F1は予測分布が固定なので主比較では不変。配分結果の精度を比較する。
+
+全評価局面の期待枚数指標（主比較の旧・新で共通）:
+{
+  "model_mae": 0.4468369781970978,
+  "model_mse": 0.34808892011642456,
+  "expected_total_per_opponent": 12.378750801086426,
+  "actual_total_per_opponent": 12.384803394929094,
+  "feasible_negative_mean_expected": 0.34102559089660645,
+  "presence": {
+    "threshold_expected_count": 0.5,
+    "precision": 0.4900088396761887,
+    "recall": 0.4207365402057475,
+    "f1": 0.4527382261380638,
+    "false_positives": 482317,
+    "false_negatives": 638028
+  }
+}
+
+従来と同一の256観測（seed42）
+方式 / 平均一致枚数 / 表示的中率 / 平均表示枚数 / 2枚以上の予想件数 / 2枚以上の的中件数
+分布モデル・補正前・旧配分（主比較の対照） / 5.666666667 / 0.467597101 / 12.035156 / 15 / 4
+分布モデル・補正前・一致枚数最大化（新） / 5.738281250 / 0.472880805 / 12.027344 / 52 / 23
+分布モデル・補正あり・旧配分（参考） / 5.811197917 / 0.479455041 / 11.946615 / 20 / 8
+MSEモデル・補正あり・旧配分（参考） / 5.829427083 / 0.480187752 / 11.928385 / 9 / 1
+
+追加の1024観測（各対局128観測、seed4242）
+方式 / 平均一致枚数 / 表示的中率 / 平均表示枚数 / 2枚以上の予想件数 / 2枚以上の的中件数
+分布モデル・補正前・旧配分（主比較の対照） / 5.577473958 / 0.450066085 / 12.314453 / 22 / 15
+分布モデル・補正前・一致枚数最大化（新） / 5.622395833 / 0.453871608 / 12.296549 / 89 / 44
+分布モデル・補正あり・旧配分（参考） / 5.718424479 / 0.462803529 / 12.212565 / 27 / 16
+MSEモデル・補正あり・旧配分（参考） / 5.744466146 / 0.464455103 / 12.216797 / 11 / 2
+
+1024観測の対局別平均一致枚数: 対局ID / 旧配分 / 新配分
+2011020613gm-00a9-0000-3774f8d1 / 5.791666666666667 / 5.885416666666667
+2011120822gm-00a9-0000-d9e166ec / 5.640625 / 5.776041666666667
+2014021221gm-00a9-0000-23324af3 / 5.6875 / 5.7421875
+2014092702gm-00a9-0000-b9482be0 / 5.856770833333333 / 5.875
+2015042022gm-00a9-0000-e28a3f54 / 5.5078125 / 5.5390625
+2021032711gm-00a9-0000-78b3c374 / 5.440104166666667 / 5.481770833333333
+2022050811gm-00a9-0000-0972fc19 / 5.559895833333333 / 5.575520833333333
+2024120321gm-00a9-0000-7b9af3aa / 5.135416666666667 / 5.104166666666667
+対局別改善: 7/8、同点0/8。
+1024観測の対局単位bootstrap参考95%区間（新−旧）: [0.01334635416666663, 0.07910156250000011]
+モデル内の期待一致枚数が減らないことを全1280比較ケースで確認。これは真の的中枚数の保証とは異なる。
+追加1024観測も同じ8対局由来であり、新しい独立テスト対局ではない。旧256観測との重複もあり得る。
+評価8対局を繰り返し使っているため、安定性や汎化の最終確認には新規対局が必要。
+GUI/engineの変更・既定モデルの切り替えは行っていない。
+
+再実行:
+python tenhou_data/experiments/max_overlap_200/make_model.py
+python tenhou_data/experiments/max_overlap_200/compare.py
+標準評価CLIでも新保存モデルのallocation_strategyを使用するよう対応。

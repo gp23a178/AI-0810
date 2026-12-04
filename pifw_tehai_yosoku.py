@@ -250,6 +250,18 @@ class HandPredictor:
         adjusted = expected + signals @ self.discard_pattern['coefficients']
         return np.clip(adjusted, 0, x[:, -35:-1]).astype(np.float32)
 
+    def allocate_features(self, rows, strategy='joint', seed=None):
+        """Honor the saved model's default integer-allocation policy."""
+        import numpy as np
+        x = np.asarray(rows, dtype=np.float32)
+        remaining = x[0, -35:-1].astype(int).tolist()
+        sizes = x[:, -1].astype(int).tolist()
+        if strategy == 'joint' and self.manifest.get('allocation_strategy') == 'max_expected_overlap':
+            from pifw_overlap_allocation import allocate_max_expected_overlap
+            probabilities = self.serving(features=x)['count_probabilities'].numpy()
+            return allocate_max_expected_overlap(probabilities, remaining, sizes)
+        return assign_hands(self.predict_features(x), remaining, sizes, strategy, seed)
+
     def predict(self, observation, strategy='joint', seed=None):
         import numpy as np
 
@@ -263,10 +275,19 @@ class HandPredictor:
                   'opponents': [{'seat': seat, 'concealed_size': size, 'expected_counts': row.tolist()}
                                 for seat, size, row in zip(seats, sizes, expected)]}
         if strategy != 'none':
-            hands, unknown = assign_hands(expected, remaining, sizes, strategy, seed)
+            allocation = strategy
+            if strategy == 'joint' and self.manifest.get('allocation_strategy') == 'max_expected_overlap':
+                from pifw_overlap_allocation import allocate_max_expected_overlap
+                probabilities = self.serving(features=np.asarray(rows, dtype=np.float32))['count_probabilities'].numpy()
+                hands, unknown = allocate_max_expected_overlap(probabilities, remaining, sizes)
+                for player, probability in zip(result['opponents'], probabilities):
+                    player['count_probabilities'] = probability.tolist()
+                allocation = 'max_expected_overlap'
+            else:
+                hands, unknown = assign_hands(expected, remaining, sizes, strategy, seed)
             for player, hand in zip(result['opponents'], hands):
                 player['assigned_counts'] = hand.tolist()
-            result.update(allocation=strategy, unassigned_counts=unknown.tolist())
+            result.update(allocation=allocation, unassigned_counts=unknown.tolist())
         return result
 
 

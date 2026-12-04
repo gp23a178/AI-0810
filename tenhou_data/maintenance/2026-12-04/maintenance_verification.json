@@ -1,0 +1,245 @@
+{
+  "completed_at_jst": "2026-12-04T14:36:30.224757+09:00",
+  "complete": true,
+  "logical_bytes_removed": 13774104011,
+  "d_drive_free_bytes": 7952355328,
+  "physical_volume_free_before_plan": 7952355328,
+  "note": "Logical deletion bytes and physical host free space are different measurements; do not equate them.",
+  "protected_model_files": 80,
+  "protected_models_unchanged": true,
+  "remaining_models": [
+    "pifw_count_distribution_0to4_200",
+    "pifw_count_distribution_calibrated_max_overlap_200",
+    "pifw_count_distribution_context_calibrated_max_overlap_base200_cal100",
+    "pifw_count_distribution_max_overlap_200",
+    "pifw_count_distribution_six_signal_calibrated_max_overlap_base200_cal100",
+    "pifw_hard_negative_achievement_day",
+    "pifw_mse_achievement_day",
+    "pifw_mse_high_dan_200",
+    "pifw_weighted_negative_achievement_day"
+  ],
+  "retired_models": [
+    {
+      "name": "pifw_mse_discard_order_tedashi_tsumogiri_39",
+      "record": "tenhou_data/maintenance/2026-12-04/retired_models/pifw_mse_discard_order_tedashi_tsumogiri_39/record.json",
+      "scores": {
+        "tenhou_data/experiments/discard_order_39/comparison.json": {
+          "saved_as": "pifw_mse_discard_order_tedashi_tsumogiri_39",
+          "loss": "mse",
+          "train_games": 39,
+          "achievement_day_train_games": 7,
+          "model_mae": 0.43914473056793213,
+          "uniform_expected_mae": 0.4686168996977198,
+          "allocation_cases": 256,
+          "mean_matched_tiles_per_opponent": {
+            "uniform": 3.9635416666666665,
+            "proportional": 5.446614583333333,
+            "joint": 5.3671875
+          },
+          "display": {
+            "threshold": 0.35,
+            "hits": 4041,
+            "shown": 9141,
+            "precision": 0.4420741713160486
+          },
+          "model_mse": 0.3739785850048065,
+          "expected_total_per_opponent": 11.736233711242676,
+          "actual_total_per_opponent": 12.384803394929094,
+          "feasible_negative_mean_expected": 0.3172690272331238,
+          "presence": {
+            "threshold_expected_count": 0.5,
+            "precision": 0.4614720306190183,
+            "recall": 0.37743985865865537,
+            "f1": 0.41524727504276276,
+            "false_positives": 485148,
+            "false_negatives": 685717
+          },
+          "by_event": {
+            "initial": {
+              "positions": 89,
+              "model_mae": 0.5100529193878174,
+              "uniform_expected_mae": 0.5041931674124798
+            },
+            "draw": {
+              "positions": 4398,
+              "model_mae": 0.44245103001594543,
+              "uniform_expected_mae": 0.47154137790711637
+            },
+            "discard": {
+              "positions": 4527,
+              "model_mae": 0.43539005517959595,
+              "uniform_expected_mae": 0.4656033334847875
+            },
+            "meld": {
+              "positions": 164,
+              "model_mae": 0.4231047034263611,
+              "uniform_expected_mae": 0.4534522772389399
+            },
+            "riichi": {
+              "positions": 125,
+              "model_mae": 0.43246737122535706,
+              "uniform_expected_mae": 0.47335471520939154
+            },
+            "dora": {
+              "positions": 5,
+              "model_mae": 0.36130088567733765,
+              "uniform_expected_mae": 0.37042537943483167
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "pifw_mse_high_dan_78",
+      "record": "tenhou_data/maintenance/2026-12-04/retired_models/pifw_mse_high_dan_78/record.json",
+      "scores": {
+        "tenhou_data/experiments/high_dan_200/comparison.json": {
+          "saved_as": "pifw_mse_high_dan_78",
+          "loss": "mse",
+          "train_games": 78,
+          "achievement_day_train_games": 7,
+          "model_mae": 0.43819659948349,
+          "uniform_expected_mae": 0.4686168996977198,
+          "allocation_cases": 256,
+          "mean_matched_tiles_per_opponent": {
+            "uniform": 3.9635416666666665,
+            "proportional": 5.446614583333333,
+            "joint": 5.76953125
+          },
+          "display": {
+            "threshold": 0.35,
+            "hits": 4361,
+            "shown": 9150,
+            "precision": 0.4766120218579235
+          },
+          "model_mse": 0.3464447855949402,
+          "expected_total_per_opponent": 11.794453620910645,
+          "actual_total_per_opponent": 12.384803394929094,
+          "feasible_negative_mean_expected": 0.3214031755924225,
+          "presence": {
+            "threshold_expected_count": 0.5,
+            "precision": 0.5071869290958602,
+            "recall": 0.40076372263032173,
+            "f1": 0.4477382584338898,
+            "false_positives": 428910,
+            "false_negatives": 660027
+          },
+          "by_game_mae": {
+            "2011020613gm-00a9-0000-3774f8d1": 0.43583980202674866,
+            "2011120822gm-00a9-0000-d9e166ec": 0.436373770236969,
+            "2014021221gm-00a9-0000-23324af3": 0.43363144993782043,
+            "2014092702gm-00a9-0000-b9482be0": 0.4333205819129944,
+            "2015042022gm-00a9-0000-e28a3f54": 0.4471328854560852,
+            "2021032711gm-00a9-0000-78b3c374": 0.43921205401420593,
+            "2022050811gm-00a9-0000-0972fc19": 0.4374736547470093,
+            "2024120321gm-00a9-0000-7b9af3aa": 0.4661252498626709
+          },
+          "by_event": {
+            "initial": {
+              "positions": 89,
+              "model_mae": 0.5061925053596497,
+              "uniform_expected_mae": 0.5041931674124798
+            },
+            "draw": {
+              "positions": 4398,
+              "model_mae": 0.44155770540237427,
+              "uniform_expected_mae": 0.47154137790711637
+            },
+            "discard": {
+              "positions": 4527,
+              "model_mae": 0.43445271253585815,
+              "uniform_expected_mae": 0.4656033334847875
+            },
+            "meld": {
+              "positions": 164,
+              "model_mae": 0.42228445410728455,
+              "uniform_expected_mae": 0.4534522772389399
+            },
+            "riichi": {
+              "positions": 125,
+              "model_mae": 0.4319095015525818,
+              "uniform_expected_mae": 0.47335471520939154
+            },
+            "dora": {
+              "positions": 5,
+              "model_mae": 0.3403151035308838,
+              "uniform_expected_mae": 0.37042537943483167
+            }
+          }
+        }
+      }
+    }
+  ],
+  "audits": {
+    "archives": {
+      "report": "tenhou_data/audits/2026-12-04/archives.json",
+      "errors": 0
+    },
+    "csv": {
+      "report": "tenhou_data/audits/2026-12-04/csv.json",
+      "errors": 0
+    },
+    "caches": {
+      "report": "tenhou_data/audits/2026-12-04/caches.json",
+      "errors": 0
+    },
+    "fixed_values": {
+      "report": "tenhou_data/audits/2026-12-04/fixed_values.json",
+      "errors": 0
+    },
+    "fixed": {
+      "report": "tenhou_data/audits/2026-12-04/fixed.json",
+      "errors": 0
+    },
+    "inventory": {
+      "report": "tenhou_data/maintenance/2026-12-04/audit_after_cleanup/inventory.json",
+      "errors": 0
+    },
+    "models": {
+      "report": "tenhou_data/maintenance/2026-12-04/audit_after_cleanup/models.json",
+      "errors": 0
+    },
+    "provenance": {
+      "report": "tenhou_data/maintenance/2026-12-04/audit_after_cleanup/provenance.json",
+      "errors": 0
+    },
+    "evaluations": {
+      "report": "tenhou_data/maintenance/2026-12-04/audit_after_cleanup/evaluations.json",
+      "errors": 0
+    }
+  },
+  "tests_passed": 22,
+  "resume_checks": {
+    "checks": [
+      {
+        "check": "completed_context",
+        "returncode": 0
+      },
+      {
+        "check": "completed_distribution",
+        "returncode": 0
+      },
+      {
+        "check": "completed_calibration",
+        "returncode": 0
+      },
+      {
+        "check": "retired_78_comparison",
+        "returncode": 0
+      },
+      {
+        "check": "retired_sequence_comparison",
+        "returncode": 0
+      },
+      {
+        "check": "context_verification",
+        "returncode": 0
+      }
+    ],
+    "archived_comparison_results_unchanged": true
+  },
+  "gui_and_engine_default_unchanged": true,
+  "default_model": "pifw_mse_achievement_day",
+  "cache_space_reserve_bytes": 2147483648,
+  "fixed_cache_recomputation": "512-row recomputation was not completed before intentional removal; full sequential value scan completed before removal. Inference and SavedModel/Keras checks passed after removal."
+}

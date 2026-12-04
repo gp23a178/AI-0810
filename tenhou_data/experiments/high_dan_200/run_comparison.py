@@ -12,6 +12,8 @@ OUT=Path(__file__).resolve().parent
 NAMES=['pifw_mse_achievement_day','pifw_mse_high_dan_78','pifw_mse_high_dan_200']
 sys.path.insert(0,str(ROOT))
 from pifw_tehai_yosoku import model_path
+from pifw_maintenance_records import archived_comparison
+if archived_comparison(NAMES,OUT):sys.exit(0)
 manifests=[json.loads((model_path(n)/'model.json').read_text()) for n in NAMES]
 assert set(manifests[0]['train_game_ids']) < set(manifests[1]['train_game_ids']) < set(manifests[2]['train_game_ids'])
 assert [len(m['train_game_ids']) for m in manifests]==[39,78,200]

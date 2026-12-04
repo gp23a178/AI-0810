@@ -21,6 +21,10 @@ NAME='pifw_count_distribution_0to4_200'
 OUT=Path(__file__).resolve().parent
 CACHE=ROOT/'tenhou_data/experiments/high_dan_200/converted_extra/feature_cache'
 TARGET=ROOT/'tenhou_data/models/200_games'/NAME
+from pifw_maintenance_records import completed_model
+if completed_model(TARGET):
+    print('Completed model already exists; no cache regeneration required:',TARGET,flush=True)
+    sys.exit(0)
 base=json.loads((model_path(BASE_NAME)/'model.json').read_text())
 stamp=json.loads((CACHE/'dataset_complete.json').read_text())
 shuffle=json.loads((CACHE/'shuffle_complete.json').read_text())

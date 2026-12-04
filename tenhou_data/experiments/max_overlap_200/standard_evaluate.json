@@ -1,0 +1,44 @@
+{
+  "model_mae": 0.4468369781970978,
+  "uniform_expected_mae": 0.4686168996977198,
+  "allocation_cases": 256,
+  "mean_matched_tiles_per_opponent": {
+    "uniform": 3.9635416666666665,
+    "proportional": 5.446614583333333,
+    "joint": 5.73828125
+  },
+  "by_event": {
+    "initial": {
+      "positions": 89,
+      "model_mae": 0.5054865479469299,
+      "uniform_expected_mae": 0.5041931674124798
+    },
+    "draw": {
+      "positions": 4398,
+      "model_mae": 0.45008713006973267,
+      "uniform_expected_mae": 0.47154137790711637
+    },
+    "discard": {
+      "positions": 4527,
+      "model_mae": 0.44331201910972595,
+      "uniform_expected_mae": 0.4656033334847875
+    },
+    "meld": {
+      "positions": 164,
+      "model_mae": 0.4306070804595947,
+      "uniform_expected_mae": 0.4534522772389399
+    },
+    "riichi": {
+      "positions": 125,
+      "model_mae": 0.4438057541847229,
+      "uniform_expected_mae": 0.47335471520939154
+    },
+    "dora": {
+      "positions": 5,
+      "model_mae": 0.3437131345272064,
+      "uniform_expected_mae": 0.37042537943483167
+    }
+  },
+  "test_games": 8,
+  "test_positions": 9308
+}

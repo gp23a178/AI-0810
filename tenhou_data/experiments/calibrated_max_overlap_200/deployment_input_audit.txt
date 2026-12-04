@@ -1,0 +1,30 @@
+導入先の公開情報とモデル入力の確認（コードの読み取りのみ）
+
+Windows起動用GUI: D:/home/gp23a178/pifw_gui
+主な確認箇所: Assets/mahjong/MahjongPredictionPanel.cs
+・Capture()はobservationにown_hand、rivers、meld_tiles、meld_counts、concealed_sizes、riichi、dora_indicatorsを送る。
+・public_context.discard_historyには、観測した河の牌を席別の順序付き配列として送る。手出し/ツモ切りの符号付き配列ではない。
+・Exchange()の起動コマンドは ~/WSL/venv/bin/python -B ~/WSL/AI-0810/pifw_live.py。--name指定なし。
+・予測リクエスト条件はassistEnabledかつlocalDecision（自分の着手受付中）が中心。全他家着手ごとの連続予測ではない。
+
+Python: pifw_live.py
+・既定モデル名はpifw_tehai_yosoku.DEFAULT_MODEL_NAME=pifw_mse_achievement_day（39対局MSE）。
+・live_result()はrequest['observation']をHandPredictor.predict()へ渡す。
+・public_context.discard_historyは危険度/フリテン文脈とPublicTrend.update()等に使われる。
+
+Python: pifw_tehai_yosoku.py
+・現行既定と今回の研究モデルはfeature_profile='counts'、390特徴量。
+・encode_observation()はriversを牌種別枚数へ変換し、モデルへ入力する。捨て牌の順番そのものをcountsモデルへは渡さない。
+・打牌傾向補正も同種/近傍/色/進行度などから計算し、手出し/ツモ切りの区別を入力していない。
+・研究用discard_sequenceモデルが要求するobservation.discard_history（正=手出し、負=ツモ切り）と、GUIが送るpublic_context.discard_historyは位置・意味が異なる。そのままモデル名だけを切り替えても履歴対応にはならない。
+
+WSL engine: ~/gp23a178/pifw_engine/src/source/peculiar/terminal_predictions.py
+・端末向け予測もDEFAULT_MODELを使用。研究モデルへの切り替えは実施していない。
+
+結論
+・捨て牌の種類と枚数、副露、立直等を利用した手牌予測: 対応している。
+・捨てた順番・手出し/ツモ切りを時系列として学習した手牌予測: 現行導入先では未対応。
+・履歴の一部を危険度等に利用: 対応している。
+・今回の全5クラス補正モデルもcounts入力であり、打牌順序を学習するモデルへ変えたわけではない。
+・新しい研究モデルは保存とオフライン比較のみ。GUI/engine・既定モデルは変更していない。
+・今回はUnity実対局や音声等の実行検証は行っていない。

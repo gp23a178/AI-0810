@@ -9,3 +9,12 @@ mochikaeri/
 .keras/
 __pycache__/
 feature_cache/
+
+# Regenerable experimental inputs; retain models, scripts and formal results.
+calibration_cache/
+final_feature_cache/
+development_feature_cache/
+fixed_inputs/
+tenhou_data/experiments/**/fixed_probabilities.npy
+tenhou_data/experiments/**/fixed_signals.npy
+tenhou_data/experiments/**/fixed_inputs_complete.json

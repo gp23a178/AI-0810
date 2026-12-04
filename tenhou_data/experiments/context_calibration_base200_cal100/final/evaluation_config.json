@@ -1,0 +1,63 @@
+{
+  "role": "final",
+  "model_hashes": {
+    "tenhou_data/models/300_games/pifw_count_distribution_context_calibrated_max_overlap_base200_cal100/model.json": "763d81dc709466811d6d73a36ac0afb7a169d67a4a1daacae3723f2046980618",
+    "tenhou_data/models/300_games/pifw_count_distribution_context_calibrated_max_overlap_base200_cal100/saved_model/fingerprint.pb": "c27db87ebe22f152130f68773adfd54ebbdbaa01896b15ff6bc602b8c93c6fd4",
+    "tenhou_data/models/300_games/pifw_count_distribution_context_calibrated_max_overlap_base200_cal100/saved_model/saved_model.pb": "4b52e48d757d504b4f70543f3fe3e7a65ad907fcdfa21503d86e6d3736f53325",
+    "tenhou_data/models/300_games/pifw_count_distribution_context_calibrated_max_overlap_base200_cal100/saved_model/variables/variables.data-00000-of-00001": "f42318e8a5ef949a97db260ac64f84ec0b8dbdf4f3342cb3b9f092ebf2141d3c",
+    "tenhou_data/models/300_games/pifw_count_distribution_context_calibrated_max_overlap_base200_cal100/saved_model/variables/variables.index": "ba38ce118b0f52f1868defb85679adf09de0576e0f12969b60ee4c8c953a9b41",
+    "tenhou_data/models/300_games/pifw_count_distribution_context_calibrated_max_overlap_base200_cal100/tehai_yosoku.keras": "a00224e065fa71205ab4ac24f859ad6fde0ec4576a5cf12318ababdfbcdd8781",
+    "tenhou_data/models/300_games/pifw_count_distribution_six_signal_calibrated_max_overlap_base200_cal100/model.json": "f71265ade9da62cc24a1a0a0eb25caf363b8b695f103b3efd8e0ec716e402028",
+    "tenhou_data/models/300_games/pifw_count_distribution_six_signal_calibrated_max_overlap_base200_cal100/saved_model/fingerprint.pb": "1efd0ecd70f02bc68935ab141e7a68972910f4f0e48a5ba8ba9d4ec756c22d19",
+    "tenhou_data/models/300_games/pifw_count_distribution_six_signal_calibrated_max_overlap_base200_cal100/saved_model/saved_model.pb": "85ccc8b14e868fc5aa13fb11243d08ade06769a0ca7c51d8f97800c40b781bed",
+    "tenhou_data/models/300_games/pifw_count_distribution_six_signal_calibrated_max_overlap_base200_cal100/saved_model/variables/variables.data-00000-of-00001": "81aaa35c7710baba7c9a737b974ed08c45e8849d847a3f74a56848c4cb9fe778",
+    "tenhou_data/models/300_games/pifw_count_distribution_six_signal_calibrated_max_overlap_base200_cal100/saved_model/variables/variables.index": "6fdfbcb9d858637283d19e175973f03b6c2ca1fc7fb423d3ecabafbf2e43e622",
+    "tenhou_data/models/300_games/pifw_count_distribution_six_signal_calibrated_max_overlap_base200_cal100/tehai_yosoku.keras": "7d84d286b3bc9e2b7c085e7d8ea990916aa24bf6351796416dabccb06cdbe2d2"
+  },
+  "evaluator_sha256": "b5d282ff29f929d97b7ed531ba4854f86f024d6f8a1e2933ecb62b4d9035a140",
+  "metric_helper_sha256": "96f29dd0aa99db0a896a07365be3e9c275cc1572b811ec6654c7d098942d1cff",
+  "preprocessing_sha256": "b5ba9a4196358135fff153ddd0d45d0eaa01bae4858ae6abf57954b3e673c03d",
+  "selection_sha256": "a0bbcb1a63c37e76fa28a4f04a0a392f27bd352f2906a4a2addcd45839a33949",
+  "cases_per_game": 128,
+  "case_seed": 4242,
+  "thresholds": [
+    0.35,
+    0.5
+  ],
+  "policies": {
+    "mse39": [
+      "mse39",
+      "squared"
+    ],
+    "mse200": [
+      "mse200",
+      "squared"
+    ],
+    "ce_mean_corrected": [
+      "ce_corrected",
+      "squared"
+    ],
+    "raw_overlap": [
+      "raw",
+      "overlap"
+    ],
+    "previous_cal_overlap": [
+      "previous",
+      "overlap"
+    ],
+    "six_independent_overlap": [
+      "six",
+      "overlap"
+    ],
+    "context_overlap": [
+      "context",
+      "overlap"
+    ],
+    "context_squared": [
+      "context",
+      "squared"
+    ]
+  },
+  "baseline_cache_sha256": "97879fff9f3ebf803ded506472659ea96560b9b217bf33f78fe1ec0c7583c2fe",
+  "hash": "97a754c46a1e28012856d11e7ca544bb5d2a6d7caa935581a122913d5fe87f5a"
+}

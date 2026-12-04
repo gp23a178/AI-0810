@@ -1,0 +1,38 @@
+{
+  "section": "fixed_values",
+  "complete": true,
+  "errors": 0,
+  "findings": [
+    {
+      "level": "PASS",
+      "check": "fixed_values",
+      "detail": "固定入力4配列を全行順次読み込み、有限値・確率正規化を確認",
+      "files": [
+        "tenhou_data/experiments/calibrated_max_overlap_200/fixed_inputs/probabilities.npy",
+        "tenhou_data/experiments/calibrated_max_overlap_200/fixed_inputs/signals.npy",
+        "tenhou_data/experiments/context_calibration_base200_cal100/fixed_probabilities.npy",
+        "tenhou_data/experiments/context_calibration_base200_cal100/fixed_signals.npy"
+      ]
+    }
+  ],
+  "cache_deletions": false,
+  "python": "3.12.7 (main, Sep 19 2026, 19:14:22) [GCC 15.2.0]",
+  "packages": {
+    "tensorflow": {
+      "distribution": "tensorflow-cpu",
+      "version": "2.21.0"
+    },
+    "numpy": {
+      "distribution": "numpy",
+      "version": "2.5.3"
+    },
+    "keras": {
+      "distribution": "keras",
+      "version": "3.15.1"
+    },
+    "mahjong": {
+      "distribution": "mahjong",
+      "version": "2.1.0"
+    }
+  }
+}

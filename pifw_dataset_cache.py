@@ -6,6 +6,7 @@ import mmap
 import os
 from pathlib import Path
 import numpy as np
+from pifw_maintenance_records import require_free_space
 
 
 def cached_dataset(paths, ids, profile, schema, directory):
@@ -28,6 +29,7 @@ def cached_dataset(paths, ids, profile, schema, directory):
         if saved==cache_stamp:
             print('Reusing complete disk-backed training arrays',flush=True)
             return tuple(np.load(directory/name,mmap_mode='r') for name in ('features.npy','labels.npy','events.npy'))
+    require_free_space(directory,total*(3*width+3*34+1)*2)
     x=np.lib.format.open_memmap(directory/'features.npy',mode='w+',dtype=np.uint8,shape=(total,3,width))
     y=np.lib.format.open_memmap(directory/'labels.npy',mode='w+',dtype=np.uint8,shape=(total,3,34))
     e=np.lib.format.open_memmap(directory/'events.npy',mode='w+',dtype=np.uint8,shape=(total,))
@@ -70,6 +72,7 @@ def shuffled_cases(x,y,order,directory):
     shuffle_stamp={'order_hash':order_hash,'shape':list(x.shape),'dataset_hash':dataset_hash}
     if marker.exists() and json.loads(marker.read_text())==shuffle_stamp:
         return np.load(directory/'shuffled_features.npy',mmap_mode='r'),np.load(directory/'shuffled_labels.npy',mmap_mode='r')
+    require_free_space(directory,x.nbytes+y.nbytes)
     sx=np.lib.format.open_memmap(directory/'shuffled_features.npy',mode='w+',dtype=x.dtype,shape=x.shape)
     sy=np.lib.format.open_memmap(directory/'shuffled_labels.npy',mode='w+',dtype=y.dtype,shape=y.shape)
     for start in range(0,len(order),2048):

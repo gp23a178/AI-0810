@@ -1,0 +1,20 @@
+{
+  "selection_sha256": "a0bbcb1a63c37e76fa28a4f04a0a392f27bd352f2906a4a2addcd45839a33949",
+  "fixed_inputs": {
+    "rows": 1252776,
+    "base_hash": "b56ba848458fa262aa071bdd2bf8c5bfec04b82173f4bb27ce58b9ea682b77ae",
+    "dataset_hash": "ef41cbf5b194e257e64ed98ac43c8757af22f6a75ca961ec97a86be9cd054deb",
+    "context_code_hash": "636a7d04940f932275dcd9855ab54ff4283802b4e91563bb1f77506b0ad9b361"
+  },
+  "epochs": 12,
+  "seed": 42,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "regularization": 1e-05,
+  "loss": "sparse_categorical_crossentropy",
+  "pair_loss": "sum of two independent head losses",
+  "cached_loss_excludes_frozen_constant_regularization": true,
+  "conditional_parameters": 196,
+  "control_parameters": 28,
+  "hash": "6a7bdea660375d32135f442577c8cb5460ce0f20c3cbef88f6ab5962885b92c1"
+}

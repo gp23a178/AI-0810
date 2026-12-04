@@ -1,0 +1,7 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796362498.567014    4618 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796362499.683388    4618 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+{"section": "fixed", "complete": true, "errors": 0, "cache_deletions": false, "python": "3.12.7 (main, Sep 19 2026, 19:14:22) [GCC 15.2.0]", "packages": {"tensorflow": {"distribution": "tensorflow-cpu", "version": "2.21.0"}, "numpy": {"distribution": "numpy", "version": "2.5.3"}, "keras": {"distribution": "keras", "version": "3.15.1"}, "mahjong": {"distribution": "mahjong", "version": "2.1.0"}}}
+INFO fixed_cache_absent tenhou_data/experiments/calibrated_max_overlap_200/fixed_inputs は未作成・削除済み。推論には不要、再学習時に生成する。 
+INFO fixed_cache_absent tenhou_data/experiments/context_calibration_base200_cal100 は未作成・削除済み。推論には不要、再学習時に生成する。 

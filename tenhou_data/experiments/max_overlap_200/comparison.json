@@ -1,0 +1,282 @@
+{
+  "source_model": "pifw_count_distribution_0to4_200",
+  "new_model": "pifw_count_distribution_max_overlap_200",
+  "test_games": 8,
+  "test_positions": 9308,
+  "training_games": 200,
+  "retrained": false,
+  "point_metrics": {
+    "ce_raw_squared_error": {
+      "model_mae": 0.4468369781970978,
+      "model_mse": 0.34808892011642456,
+      "expected_total_per_opponent": 12.378750801086426,
+      "actual_total_per_opponent": 12.384803394929094,
+      "feasible_negative_mean_expected": 0.34102559089660645,
+      "presence": {
+        "threshold_expected_count": 0.5,
+        "precision": 0.4900088396761887,
+        "recall": 0.4207365402057475,
+        "f1": 0.4527382261380638,
+        "false_positives": 482317,
+        "false_negatives": 638028
+      }
+    },
+    "ce_raw_max_overlap": {
+      "model_mae": 0.4468369781970978,
+      "model_mse": 0.34808892011642456,
+      "expected_total_per_opponent": 12.378750801086426,
+      "actual_total_per_opponent": 12.384803394929094,
+      "feasible_negative_mean_expected": 0.34102559089660645,
+      "presence": {
+        "threshold_expected_count": 0.5,
+        "precision": 0.4900088396761887,
+        "recall": 0.4207365402057475,
+        "f1": 0.4527382261380638,
+        "false_positives": 482317,
+        "false_negatives": 638028
+      }
+    },
+    "ce_corrected_squared_error": {
+      "model_mae": 0.42937132716178894,
+      "model_mse": 0.34458741545677185,
+      "expected_total_per_opponent": 11.575363159179688,
+      "actual_total_per_opponent": 12.384803394929094,
+      "feasible_negative_mean_expected": 0.30962204933166504,
+      "presence": {
+        "threshold_expected_count": 0.5,
+        "precision": 0.5067243098561982,
+        "recall": 0.4207610534142814,
+        "f1": 0.4597589629962516,
+        "false_positives": 451146,
+        "false_negatives": 638001
+      }
+    },
+    "mse_corrected_squared_error": {
+      "model_mae": 0.4354358911514282,
+      "model_mse": 0.34574273228645325,
+      "expected_total_per_opponent": 11.71190357208252,
+      "actual_total_per_opponent": 12.384803394929094,
+      "feasible_negative_mean_expected": 0.3174687325954437,
+      "presence": {
+        "threshold_expected_count": 0.5,
+        "precision": 0.5112877951861683,
+        "recall": 0.40465769120075684,
+        "f1": 0.45176605336042996,
+        "false_positives": 426029,
+        "false_negatives": 655738
+      }
+    }
+  },
+  "legacy_256": {
+    "models": {
+      "ce_raw_squared_error": {
+        "cases": 256,
+        "mean_matched_tiles_per_opponent": 5.666666666666667,
+        "display_precision": 0.4675971005084929,
+        "display_mean_tiles_per_opponent": 12.03515625,
+        "display_hits": 4322,
+        "display_shown": 9243,
+        "pair_actual": 1650,
+        "pair_predicted": 15,
+        "pair_hits": 4,
+        "pair_precision": 0.26666666666666666,
+        "pair_recall": 0.0024242424242424242,
+        "assigned_presence_f1": 0.5153490577219391,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.764705882352941,
+          "2011120822gm-00a9-0000-d9e166ec": 5.766666666666667,
+          "2014021221gm-00a9-0000-23324af3": 5.5772357723577235,
+          "2014092702gm-00a9-0000-b9482be0": 5.961240310077519,
+          "2015042022gm-00a9-0000-e28a3f54": 5.4222222222222225,
+          "2021032711gm-00a9-0000-78b3c374": 5.587719298245614,
+          "2022050811gm-00a9-0000-0972fc19": 5.542857142857143,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.533333333333333
+        },
+        "model_expected_matched_per_opponent": 5.632882155729554
+      },
+      "ce_raw_max_overlap": {
+        "cases": 256,
+        "mean_matched_tiles_per_opponent": 5.73828125,
+        "display_precision": 0.472880805456317,
+        "display_mean_tiles_per_opponent": 12.02734375,
+        "display_hits": 4368,
+        "display_shown": 9237,
+        "pair_actual": 1650,
+        "pair_predicted": 52,
+        "pair_hits": 23,
+        "pair_precision": 0.4423076923076923,
+        "pair_recall": 0.013939393939393939,
+        "assigned_presence_f1": 0.5207578547247135,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.8431372549019605,
+          "2011120822gm-00a9-0000-d9e166ec": 5.833333333333333,
+          "2014021221gm-00a9-0000-23324af3": 5.666666666666667,
+          "2014092702gm-00a9-0000-b9482be0": 5.976744186046512,
+          "2015042022gm-00a9-0000-e28a3f54": 5.533333333333333,
+          "2021032711gm-00a9-0000-78b3c374": 5.649122807017544,
+          "2022050811gm-00a9-0000-0972fc19": 5.619047619047619,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.733333333333333
+        },
+        "model_expected_matched_per_opponent": 5.659005535585901
+      },
+      "ce_corrected_squared_error": {
+        "cases": 256,
+        "mean_matched_tiles_per_opponent": 5.811197916666667,
+        "display_precision": 0.4794550408719346,
+        "display_mean_tiles_per_opponent": 11.946614583333334,
+        "display_hits": 4399,
+        "display_shown": 9175,
+        "pair_actual": 1650,
+        "pair_predicted": 20,
+        "pair_hits": 8,
+        "pair_precision": 0.4,
+        "pair_recall": 0.0048484848484848485,
+        "assigned_presence_f1": 0.5281878001067046,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.911764705882353,
+          "2011120822gm-00a9-0000-d9e166ec": 5.877777777777778,
+          "2014021221gm-00a9-0000-23324af3": 5.804878048780488,
+          "2014092702gm-00a9-0000-b9482be0": 6.0852713178294575,
+          "2015042022gm-00a9-0000-e28a3f54": 5.711111111111111,
+          "2021032711gm-00a9-0000-78b3c374": 5.552631578947368,
+          "2022050811gm-00a9-0000-0972fc19": 5.666666666666667,
+          "2024120321gm-00a9-0000-7b9af3aa": 6.0
+        }
+      },
+      "mse_corrected_squared_error": {
+        "cases": 256,
+        "mean_matched_tiles_per_opponent": 5.829427083333333,
+        "display_precision": 0.48018775242877415,
+        "display_mean_tiles_per_opponent": 11.928385416666666,
+        "display_hits": 4399,
+        "display_shown": 9161,
+        "pair_actual": 1650,
+        "pair_predicted": 9,
+        "pair_hits": 1,
+        "pair_precision": 0.1111111111111111,
+        "pair_recall": 0.0006060606060606061,
+        "assigned_presence_f1": 0.5303317535545023,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.892156862745098,
+          "2011120822gm-00a9-0000-d9e166ec": 5.7555555555555555,
+          "2014021221gm-00a9-0000-23324af3": 5.8861788617886175,
+          "2014092702gm-00a9-0000-b9482be0": 6.108527131782946,
+          "2015042022gm-00a9-0000-e28a3f54": 5.8,
+          "2021032711gm-00a9-0000-78b3c374": 5.508771929824562,
+          "2022050811gm-00a9-0000-0972fc19": 5.819047619047619,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.666666666666667
+        }
+      }
+    },
+    "model_utility_nondecrease_checks": 256
+  },
+  "stratified_1024": {
+    "models": {
+      "ce_raw_squared_error": {
+        "cases": 1024,
+        "mean_matched_tiles_per_opponent": 5.577473958333333,
+        "display_precision": 0.4500660851176315,
+        "display_mean_tiles_per_opponent": 12.314453125,
+        "display_hits": 17026,
+        "display_shown": 37830,
+        "pair_actual": 6935,
+        "pair_predicted": 22,
+        "pair_hits": 15,
+        "pair_precision": 0.6818181818181818,
+        "pair_recall": 0.0021629416005767843,
+        "assigned_presence_f1": 0.49957685236524935,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.791666666666667,
+          "2011120822gm-00a9-0000-d9e166ec": 5.640625,
+          "2014021221gm-00a9-0000-23324af3": 5.6875,
+          "2014092702gm-00a9-0000-b9482be0": 5.856770833333333,
+          "2015042022gm-00a9-0000-e28a3f54": 5.5078125,
+          "2021032711gm-00a9-0000-78b3c374": 5.440104166666667,
+          "2022050811gm-00a9-0000-0972fc19": 5.559895833333333,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.135416666666667
+        },
+        "model_expected_matched_per_opponent": 5.628414965232602
+      },
+      "ce_raw_max_overlap": {
+        "cases": 1024,
+        "mean_matched_tiles_per_opponent": 5.622395833333333,
+        "display_precision": 0.45387160820648575,
+        "display_mean_tiles_per_opponent": 12.296549479166666,
+        "display_hits": 17145,
+        "display_shown": 37775,
+        "pair_actual": 6935,
+        "pair_predicted": 89,
+        "pair_hits": 44,
+        "pair_precision": 0.4943820224719101,
+        "pair_recall": 0.006344628695025234,
+        "assigned_presence_f1": 0.5032497407510187,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.885416666666667,
+          "2011120822gm-00a9-0000-d9e166ec": 5.776041666666667,
+          "2014021221gm-00a9-0000-23324af3": 5.7421875,
+          "2014092702gm-00a9-0000-b9482be0": 5.875,
+          "2015042022gm-00a9-0000-e28a3f54": 5.5390625,
+          "2021032711gm-00a9-0000-78b3c374": 5.481770833333333,
+          "2022050811gm-00a9-0000-0972fc19": 5.575520833333333,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.104166666666667
+        },
+        "model_expected_matched_per_opponent": 5.65504721587581
+      },
+      "ce_corrected_squared_error": {
+        "cases": 1024,
+        "mean_matched_tiles_per_opponent": 5.718424479166667,
+        "display_precision": 0.46280352906682304,
+        "display_mean_tiles_per_opponent": 12.212565104166666,
+        "display_hits": 17363,
+        "display_shown": 37517,
+        "pair_actual": 6935,
+        "pair_predicted": 27,
+        "pair_hits": 16,
+        "pair_precision": 0.5925925925925926,
+        "pair_recall": 0.0023071377072819035,
+        "assigned_presence_f1": 0.5122211034744415,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.989583333333333,
+          "2011120822gm-00a9-0000-d9e166ec": 5.846354166666667,
+          "2014021221gm-00a9-0000-23324af3": 5.838541666666667,
+          "2014092702gm-00a9-0000-b9482be0": 5.950520833333333,
+          "2015042022gm-00a9-0000-e28a3f54": 5.651041666666667,
+          "2021032711gm-00a9-0000-78b3c374": 5.497395833333333,
+          "2022050811gm-00a9-0000-0972fc19": 5.65625,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.317708333333333
+        }
+      },
+      "mse_corrected_squared_error": {
+        "cases": 1024,
+        "mean_matched_tiles_per_opponent": 5.744466145833333,
+        "display_precision": 0.464455102584599,
+        "display_mean_tiles_per_opponent": 12.216796875,
+        "display_hits": 17431,
+        "display_shown": 37530,
+        "pair_actual": 6935,
+        "pair_predicted": 11,
+        "pair_hits": 2,
+        "pair_precision": 0.18181818181818182,
+        "pair_recall": 0.00028839221341023794,
+        "assigned_presence_f1": 0.51484426289299,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.96875,
+          "2011120822gm-00a9-0000-d9e166ec": 5.802083333333333,
+          "2014021221gm-00a9-0000-23324af3": 5.8671875,
+          "2014092702gm-00a9-0000-b9482be0": 6.049479166666667,
+          "2015042022gm-00a9-0000-e28a3f54": 5.713541666666667,
+          "2021032711gm-00a9-0000-78b3c374": 5.6171875,
+          "2022050811gm-00a9-0000-0972fc19": 5.630208333333333,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.307291666666667
+        }
+      }
+    },
+    "model_utility_nondecrease_checks": 1024
+  },
+  "stratified_game_bootstrap_delta_95pct": [
+    0.01334635416666663,
+    0.07910156250000011
+  ],
+  "stratified_games_improved": 7,
+  "stratified_games_tied": 0
+}

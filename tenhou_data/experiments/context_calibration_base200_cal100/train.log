@@ -1,0 +1,46 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796256612.960773   11316 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796256616.744342   11316 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Frozen base200; independent calibration100; paired heads28/196 parameters; target rows 1252776
+/home/p-user/WSL/venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/12
+Saved completed epoch 1
+9788/9788 - 106s - 11ms/step - context_count_accuracy: 0.7104 - context_loss: 0.6839 - context_nll: 0.6839 - control_count_accuracy: 0.7100 - control_loss: 0.6870 - control_nll: 0.6870 - loss: 1.3715
+Epoch 2/12
+Saved completed epoch 2
+9788/9788 - 101s - 10ms/step - context_count_accuracy: 0.7105 - context_loss: 0.6829 - context_nll: 0.6829 - control_count_accuracy: 0.7101 - control_loss: 0.6861 - control_nll: 0.6861 - loss: 1.3699
+Epoch 3/12
+Saved completed epoch 3
+9788/9788 - 146s - 15ms/step - context_count_accuracy: 0.7105 - context_loss: 0.6828 - context_nll: 0.6828 - control_count_accuracy: 0.7101 - control_loss: 0.6861 - control_nll: 0.6861 - loss: 1.3698
+Epoch 4/12
+Saved completed epoch 4
+9788/9788 - 146s - 15ms/step - context_count_accuracy: 0.7105 - context_loss: 0.6828 - context_nll: 0.6828 - control_count_accuracy: 0.7101 - control_loss: 0.6861 - control_nll: 0.6861 - loss: 1.3698
+Epoch 5/12
+Saved completed epoch 5
+9788/9788 - 143s - 15ms/step - context_count_accuracy: 0.7105 - context_loss: 0.6828 - context_nll: 0.6828 - control_count_accuracy: 0.7101 - control_loss: 0.6861 - control_nll: 0.6861 - loss: 1.3698
+Epoch 6/12
+Saved completed epoch 6
+9788/9788 - 111s - 11ms/step - context_count_accuracy: 0.7105 - context_loss: 0.6828 - context_nll: 0.6828 - control_count_accuracy: 0.7101 - control_loss: 0.6861 - control_nll: 0.6861 - loss: 1.3698
+Epoch 7/12
+Saved completed epoch 7
+9788/9788 - 120s - 12ms/step - context_count_accuracy: 0.7105 - context_loss: 0.6828 - context_nll: 0.6828 - control_count_accuracy: 0.7101 - control_loss: 0.6861 - control_nll: 0.6861 - loss: 1.3698
+Epoch 8/12
+Saved completed epoch 8
+9788/9788 - 111s - 11ms/step - context_count_accuracy: 0.7105 - context_loss: 0.6828 - context_nll: 0.6828 - control_count_accuracy: 0.7101 - control_loss: 0.6861 - control_nll: 0.6861 - loss: 1.3698
+Epoch 9/12
+Saved completed epoch 9
+9788/9788 - 86s - 9ms/step - context_count_accuracy: 0.7105 - context_loss: 0.6828 - context_nll: 0.6828 - control_count_accuracy: 0.7101 - control_loss: 0.6861 - control_nll: 0.6861 - loss: 1.3698
+Epoch 10/12
+Saved completed epoch 10
+9788/9788 - 78s - 8ms/step - context_count_accuracy: 0.7105 - context_loss: 0.6828 - context_nll: 0.6828 - control_count_accuracy: 0.7101 - control_loss: 0.6861 - control_nll: 0.6861 - loss: 1.3698
+Epoch 11/12
+Saved completed epoch 11
+9788/9788 - 78s - 8ms/step - context_count_accuracy: 0.7105 - context_loss: 0.6828 - context_nll: 0.6828 - control_count_accuracy: 0.7101 - control_loss: 0.6861 - control_nll: 0.6861 - loss: 1.3698
+Epoch 12/12
+Saved completed epoch 12
+9788/9788 - 79s - 8ms/step - context_count_accuracy: 0.7105 - context_loss: 0.6828 - context_nll: 0.6828 - control_count_accuracy: 0.7101 - control_loss: 0.6861 - control_nll: 0.6861 - loss: 1.3698
+Exported: /home/p-user/WSL/AI-0810/tenhou_data/models/300_games/pifw_count_distribution_six_signal_calibrated_max_overlap_base200_cal100
+Exported: /home/p-user/WSL/AI-0810/tenhou_data/models/300_games/pifw_count_distribution_context_calibrated_max_overlap_base200_cal100
+Both models completed

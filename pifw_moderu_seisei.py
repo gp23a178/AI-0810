@@ -194,7 +194,7 @@ def count_metrics(predictions, labels, remaining):
     }
 
 
-def evaluate(predict, features, labels, seed, events=None, *, detailed=False, game_lengths=None):
+def evaluate(predict, features, labels, seed, events=None, *, detailed=False, game_lengths=None, joint_allocator=None):
     import numpy as np
 
     x = features.reshape(-1, features.shape[-1])
@@ -211,8 +211,11 @@ def evaluate(predict, features, labels, seed, events=None, *, detailed=False, ga
     for strategy in ('uniform', 'proportional', 'joint'):
         total = 0
         for i in indices:
-            hands, _ = assign_hands(predictions[i], remaining[i].astype(int).tolist(),
-                                    sizes[i].astype(int).tolist(), strategy, seed + i)
+            if strategy == 'joint' and joint_allocator is not None:
+                hands, _ = joint_allocator(features[i], seed=seed + i)
+            else:
+                hands, _ = assign_hands(predictions[i], remaining[i].astype(int).tolist(),
+                                        sizes[i].astype(int).tolist(), strategy, seed + i)
             total += int(np.minimum(hands, labels[i]).sum())
             if strategy == 'joint':
                 shown = np.where(predictions[i] >= DISPLAY_THRESHOLD, hands, 0)
@@ -596,7 +599,8 @@ def evaluate_saved(args, output):
     paths, _, _ = select_csvs(args.input_dir, 'L', manifest['seed'])
     x, y, events = load_dataset(paths, test_ids, predictor.profile, predictor.schema)
     metrics = evaluate(predictor.predict_features, x, y, manifest['seed'],
-                       events if predictor.schema == SCHEMA else None)
+                       events if predictor.schema == SCHEMA else None,
+                       joint_allocator=predictor.allocate_features if manifest.get('allocation_strategy') == 'max_expected_overlap' else None)
     metrics.update(test_games=len(manifest['test_game_ids']),
                    test_positions=len(x) // manifest.get('observers_per_position', 1))
     print(json.dumps(metrics, ensure_ascii=False, indent=2))
@@ -646,7 +650,7 @@ def demo_saved(args):
     expected = predictor.predict_features(rows)
     remaining = rows[0, -35:-1].tolist()
     sizes = rows[:, -1].tolist()
-    assigned, _ = assign_hands(expected, remaining, sizes, 'joint')
+    assigned, _ = predictor.allocate_features(rows)
     shown = [displayed_tile_counts(hand, values) for hand, values in zip(assigned, expected)]
     event = EVENT_NAMES[int(events[offset])]
     print(f'モデル {args.name} ／ 未学習対局 {game_id} ／ 局面 {index}（{event}）')
@@ -697,9 +701,12 @@ def compare_saved(args):
         if not np.array_equal(labels, model_labels) or not np.array_equal(events, model_events):
             raise ValueError('Comparison positions or labels differ')
         metrics = evaluate(predictor.predict_features, model_features, labels, first['seed'],
-                           events if schema == SCHEMA else None, detailed=True, game_lengths=game_lengths)
+                           events if schema == SCHEMA else None, detailed=True, game_lengths=game_lengths,
+                           joint_allocator=predictor.allocate_features if manifest.get('allocation_strategy') == 'max_expected_overlap' else None)
         result[name] = {
             'saved_as': path.name, 'loss': manifest.get('loss', 'mse'),
+            'allocation_strategy': manifest.get('allocation_strategy', 'squared_error'),
+            'discard_correction_active': manifest.get('discard_pattern') is not None,
             'train_games': len(manifest['train_game_ids']),
             'achievement_day_train_games': len(manifest.get('achievement_day_train_game_ids', [])),
             **metrics,

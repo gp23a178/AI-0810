@@ -1,0 +1,41 @@
+{
+  "selection_hash": "3d673b164de7780350f3ff9c942e81e9291812196f9a8e2dd282277013abda1b",
+  "evaluator_hash": "96f29dd0aa99db0a896a07365be3e9c275cc1572b811ec6654c7d098942d1cff",
+  "cases_per_game": 128,
+  "case_seed": 4242,
+  "policies": {
+    "deployed_mse39": [
+      "mse39",
+      "squared"
+    ],
+    "mse200": [
+      "mse200",
+      "squared"
+    ],
+    "ce_mean_corrected": [
+      "ce_corrected",
+      "squared"
+    ],
+    "ce_raw_squared": [
+      "ce_raw",
+      "squared"
+    ],
+    "ce_raw_overlap": [
+      "ce_raw",
+      "overlap"
+    ],
+    "cal_squared": [
+      "calibrated",
+      "squared"
+    ],
+    "cal_overlap": [
+      "calibrated",
+      "overlap"
+    ]
+  },
+  "thresholds": [
+    0.35,
+    0.5
+  ],
+  "hash": "b635cf021e640278d97f9c3ba00313246ecf4ec2afd1b0894aeafa3869cd881e"
+}

@@ -1,0 +1,81 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796217526.621713   33364 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796217529.375226   33364 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Frozen base NN; trainable five-class correction parameters: 28
+Training games 200, positions 214620 rows 2575440 features 390
+Epoch 1/12
+Saved completed epoch 1
+20121/20121 - 156s - 8ms/step - count_accuracy: 0.7090 - loss: 0.6856
+Epoch 2/12
+Saved completed epoch 2
+20121/20121 - 152s - 8ms/step - count_accuracy: 0.7090 - loss: 0.6853
+Epoch 3/12
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796217979.394044   34847 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796217982.960997   34847 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+/home/p-user/WSL/venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+Resuming completed epoch 2
+Frozen base NN; trainable five-class correction parameters: 28
+Training games 200, positions 214620 rows 2575440 features 390
+Cached fixed calibration inputs: 2048/2575440
+Cached fixed calibration inputs: 133120/2575440
+Cached fixed calibration inputs: 264192/2575440
+Cached fixed calibration inputs: 395264/2575440
+Cached fixed calibration inputs: 526336/2575440
+Cached fixed calibration inputs: 657408/2575440
+Cached fixed calibration inputs: 788480/2575440
+Cached fixed calibration inputs: 919552/2575440
+Cached fixed calibration inputs: 1050624/2575440
+Cached fixed calibration inputs: 1181696/2575440
+Cached fixed calibration inputs: 1312768/2575440
+Cached fixed calibration inputs: 1443840/2575440
+Cached fixed calibration inputs: 1574912/2575440
+Cached fixed calibration inputs: 1705984/2575440
+Cached fixed calibration inputs: 1837056/2575440
+Cached fixed calibration inputs: 1968128/2575440
+Cached fixed calibration inputs: 2099200/2575440
+Cached fixed calibration inputs: 2230272/2575440
+Cached fixed calibration inputs: 2361344/2575440
+Cached fixed calibration inputs: 2492416/2575440
+Epoch 3/12
+Saved completed epoch 3
+20121/20121 - 98s - 5ms/step - count_accuracy: 0.7093 - loss: 0.6832
+Epoch 4/12
+Saved completed epoch 4
+20121/20121 - 92s - 5ms/step - count_accuracy: 0.7093 - loss: 0.6832
+Epoch 5/12
+Saved completed epoch 5
+20121/20121 - 94s - 5ms/step - count_accuracy: 0.7093 - loss: 0.6833
+Epoch 6/12
+Saved completed epoch 6
+20121/20121 - 97s - 5ms/step - count_accuracy: 0.7093 - loss: 0.6832
+Epoch 7/12
+Saved completed epoch 7
+20121/20121 - 93s - 5ms/step - count_accuracy: 0.7093 - loss: 0.6833
+Epoch 8/12
+Saved completed epoch 8
+20121/20121 - 98s - 5ms/step - count_accuracy: 0.7093 - loss: 0.6833
+Epoch 9/12
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796253619.785435    1464 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796253626.044644    1464 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Resuming completed epoch 8
+Frozen base NN; trainable five-class correction parameters: 28
+Training games 200, positions 214620 rows 2575440 features 390
+Epoch 9/12
+Saved completed epoch 9
+20121/20121 - 113s - 6ms/step - count_accuracy: 0.7093 - loss: 0.6832
+Epoch 10/12
+Saved completed epoch 10
+20121/20121 - 104s - 5ms/step - count_accuracy: 0.7093 - loss: 0.6832
+Epoch 11/12
+Saved completed epoch 11
+20121/20121 - 99s - 5ms/step - count_accuracy: 0.7093 - loss: 0.6833
+Epoch 12/12
+Saved completed epoch 12
+20121/20121 - 110s - 5ms/step - count_accuracy: 0.7093 - loss: 0.6832
+Completed five-class calibrated overlap model: /home/p-user/WSL/AI-0810/tenhou_data/models/200_games/pifw_count_distribution_calibrated_max_overlap_200

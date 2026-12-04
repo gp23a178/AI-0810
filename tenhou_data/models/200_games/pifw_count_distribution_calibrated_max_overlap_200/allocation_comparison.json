@@ -1,0 +1,1647 @@
+{
+  "source_model": "pifw_count_distribution_0to4_200",
+  "new_model": "pifw_count_distribution_calibrated_max_overlap_200",
+  "test_games": 8,
+  "test_positions": 9308,
+  "training_games": 200,
+  "retrained_base_network": false,
+  "calibration_trainable_parameters": 28,
+  "point_metrics": {
+    "ce_raw_squared_error": {
+      "model_mae": 0.4468369781970978,
+      "model_mse": 0.34808892011642456,
+      "expected_total_per_opponent": 12.378750801086426,
+      "actual_total_per_opponent": 12.384803394929094,
+      "feasible_negative_mean_expected": 0.34102559089660645,
+      "presence": {
+        "threshold_expected_count": 0.5,
+        "precision": 0.4900088396761887,
+        "recall": 0.4207365402057475,
+        "f1": 0.4527382261380638,
+        "false_positives": 482317,
+        "false_negatives": 638028
+      }
+    },
+    "ce_raw_max_overlap": {
+      "model_mae": 0.4468369781970978,
+      "model_mse": 0.34808892011642456,
+      "expected_total_per_opponent": 12.378750801086426,
+      "actual_total_per_opponent": 12.384803394929094,
+      "feasible_negative_mean_expected": 0.34102559089660645,
+      "presence": {
+        "threshold_expected_count": 0.5,
+        "precision": 0.4900088396761887,
+        "recall": 0.4207365402057475,
+        "f1": 0.4527382261380638,
+        "false_positives": 482317,
+        "false_negatives": 638028
+      }
+    },
+    "ce_calibrated_max_overlap": {
+      "model_mae": 0.437278687953949,
+      "model_mse": 0.34378889203071594,
+      "expected_total_per_opponent": 12.31564712524414,
+      "actual_total_per_opponent": 12.384803394929094,
+      "feasible_negative_mean_expected": 0.33219730854034424,
+      "presence": {
+        "threshold_expected_count": 0.5,
+        "precision": 0.4898571984199442,
+        "recall": 0.490547434420358,
+        "f1": 0.49020207344611755,
+        "false_positives": 562687,
+        "false_negatives": 561135
+      }
+    },
+    "ce_calibrated_squared_error": {
+      "model_mae": 0.437278687953949,
+      "model_mse": 0.34378889203071594,
+      "expected_total_per_opponent": 12.31564712524414,
+      "actual_total_per_opponent": 12.384803394929094,
+      "feasible_negative_mean_expected": 0.33219730854034424,
+      "presence": {
+        "threshold_expected_count": 0.5,
+        "precision": 0.4898571984199442,
+        "recall": 0.490547434420358,
+        "f1": 0.49020207344611755,
+        "false_positives": 562687,
+        "false_negatives": 561135
+      }
+    },
+    "ce_corrected_squared_error": {
+      "model_mae": 0.42937132716178894,
+      "model_mse": 0.34458741545677185,
+      "expected_total_per_opponent": 11.575363159179688,
+      "actual_total_per_opponent": 12.384803394929094,
+      "feasible_negative_mean_expected": 0.30962204933166504,
+      "presence": {
+        "threshold_expected_count": 0.5,
+        "precision": 0.5067243098561982,
+        "recall": 0.4207610534142814,
+        "f1": 0.4597589629962516,
+        "false_positives": 451146,
+        "false_negatives": 638001
+      }
+    },
+    "mse_corrected_squared_error": {
+      "model_mae": 0.4354358911514282,
+      "model_mse": 0.34574273228645325,
+      "expected_total_per_opponent": 11.71190357208252,
+      "actual_total_per_opponent": 12.384803394929094,
+      "feasible_negative_mean_expected": 0.3174687325954437,
+      "presence": {
+        "threshold_expected_count": 0.5,
+        "precision": 0.5112877951861683,
+        "recall": 0.40465769120075684,
+        "f1": 0.45176605336042996,
+        "false_positives": 426029,
+        "false_negatives": 655738
+      }
+    }
+  },
+  "native_probability_metrics": {
+    "uncalibrated": {
+      "confusion_matrix": [
+        [
+          2648490,
+          46952,
+          768,
+          7,
+          0
+        ],
+        [
+          804277,
+          49474,
+          332,
+          14,
+          0
+        ],
+        [
+          192771,
+          20722,
+          428,
+          9,
+          0
+        ],
+        [
+          27448,
+          4675,
+          181,
+          0,
+          0
+        ],
+        [
+          700,
+          416,
+          0,
+          0,
+          0
+        ]
+      ],
+      "accuracy": 0.7105399529816224,
+      "macro_f1": 0.18737590766675913,
+      "per_count": [
+        {
+          "count": 0,
+          "actual": 2696217,
+          "predicted": 3673686,
+          "correct": 2648490,
+          "precision": 0.720935322180502,
+          "recall": 0.9822985316092882,
+          "f1": 0.8315636831518471
+        },
+        {
+          "count": 1,
+          "actual": 854097,
+          "predicted": 122239,
+          "correct": 49474,
+          "precision": 0.4047317141010643,
+          "recall": 0.05792550494850116,
+          "f1": 0.10134625784565968
+        },
+        {
+          "count": 2,
+          "actual": 213930,
+          "predicted": 1709,
+          "correct": 428,
+          "precision": 0.25043885313048564,
+          "recall": 0.0020006544196699855,
+          "f1": 0.00396959733628889
+        },
+        {
+          "count": 3,
+          "actual": 32304,
+          "predicted": 30,
+          "correct": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "count": 4,
+          "actual": 1116,
+          "predicted": 0,
+          "correct": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "nll": 0.6941967606544495,
+      "brier": 0.3981796205043793
+    },
+    "calibrated": {
+      "confusion_matrix": [
+        [
+          2635105,
+          60099,
+          1001,
+          12,
+          0
+        ],
+        [
+          783703,
+          69844,
+          524,
+          26,
+          0
+        ],
+        [
+          189578,
+          23800,
+          531,
+          21,
+          0
+        ],
+        [
+          27596,
+          4458,
+          250,
+          0,
+          0
+        ],
+        [
+          883,
+          209,
+          17,
+          7,
+          0
+        ]
+      ],
+      "accuracy": 0.7124063634908196,
+      "macro_f1": 0.19500897252508148,
+      "per_count": [
+        {
+          "count": 0,
+          "actual": 2696217,
+          "predicted": 3636865,
+          "correct": 2635105,
+          "precision": 0.7245539771204045,
+          "recall": 0.9773341685776775,
+          "f1": 0.8321714451194537
+        },
+        {
+          "count": 1,
+          "actual": 854097,
+          "predicted": 158410,
+          "correct": 69844,
+          "precision": 0.4409065084274983,
+          "recall": 0.08177525503543509,
+          "f1": 0.1379625029752881
+        },
+        {
+          "count": 2,
+          "actual": 213930,
+          "predicted": 2323,
+          "correct": 531,
+          "precision": 0.22858372793801118,
+          "recall": 0.002482120319730753,
+          "f1": 0.0049109145306654705
+        },
+        {
+          "count": 3,
+          "actual": 32304,
+          "predicted": 66,
+          "correct": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "count": 4,
+          "actual": 1116,
+          "predicted": 0,
+          "correct": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "nll": 0.6859412789344788,
+      "brier": 0.39337101578712463
+    }
+  },
+  "legacy_256": {
+    "models": {
+      "ce_raw_squared_error": {
+        "cases": 256,
+        "mean_matched_tiles_per_opponent": 5.666666666666667,
+        "display_precision": 0.4675971005084929,
+        "display_mean_tiles_per_opponent": 12.03515625,
+        "display_hits": 4322,
+        "display_shown": 9243,
+        "pair_actual": 1650,
+        "pair_predicted": 15,
+        "pair_hits": 4,
+        "pair_precision": 0.26666666666666666,
+        "pair_recall": 0.0024242424242424242,
+        "assigned_presence_f1": 0.5153490577219391,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.764705882352941,
+          "2011120822gm-00a9-0000-d9e166ec": 5.766666666666667,
+          "2014021221gm-00a9-0000-23324af3": 5.5772357723577235,
+          "2014092702gm-00a9-0000-b9482be0": 5.961240310077519,
+          "2015042022gm-00a9-0000-e28a3f54": 5.4222222222222225,
+          "2021032711gm-00a9-0000-78b3c374": 5.587719298245614,
+          "2022050811gm-00a9-0000-0972fc19": 5.542857142857143,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.533333333333333
+        },
+        "exact_count_metrics": {
+          "confusion_matrix": [
+            [
+              13586,
+              5009,
+              9,
+              0,
+              0
+            ],
+            [
+              2658,
+              3198,
+              2,
+              0,
+              0
+            ],
+            [
+              447,
+              983,
+              2,
+              0,
+              0
+            ],
+            [
+              55,
+              156,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              0
+            ]
+          ],
+          "accuracy": 0.6428462009803921,
+          "macro_f1": 0.23839222073470867,
+          "per_count": [
+            {
+              "count": 0,
+              "actual": 18604,
+              "predicted": 16746,
+              "correct": 13586,
+              "precision": 0.8112982204705601,
+              "recall": 0.7302730595570845,
+              "f1": 0.7686562942008487
+            },
+            {
+              "count": 1,
+              "actual": 5858,
+              "predicted": 9351,
+              "correct": 3198,
+              "precision": 0.3419955085017645,
+              "recall": 0.5459201092523045,
+              "f1": 0.420540469458873
+            },
+            {
+              "count": 2,
+              "actual": 1432,
+              "predicted": 15,
+              "correct": 2,
+              "precision": 0.13333333333333333,
+              "recall": 0.0013966480446927375,
+              "f1": 0.0027643400138216995
+            },
+            {
+              "count": 3,
+              "actual": 213,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "count": 4,
+              "actual": 5,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        },
+        "model_expected_matched_per_opponent": 5.632882155729554
+      },
+      "ce_raw_max_overlap": {
+        "cases": 256,
+        "mean_matched_tiles_per_opponent": 5.73828125,
+        "display_precision": 0.472880805456317,
+        "display_mean_tiles_per_opponent": 12.02734375,
+        "display_hits": 4368,
+        "display_shown": 9237,
+        "pair_actual": 1650,
+        "pair_predicted": 52,
+        "pair_hits": 23,
+        "pair_precision": 0.4423076923076923,
+        "pair_recall": 0.013939393939393939,
+        "assigned_presence_f1": 0.5207578547247135,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.8431372549019605,
+          "2011120822gm-00a9-0000-d9e166ec": 5.833333333333333,
+          "2014021221gm-00a9-0000-23324af3": 5.666666666666667,
+          "2014092702gm-00a9-0000-b9482be0": 5.976744186046512,
+          "2015042022gm-00a9-0000-e28a3f54": 5.533333333333333,
+          "2021032711gm-00a9-0000-78b3c374": 5.649122807017544,
+          "2022050811gm-00a9-0000-0972fc19": 5.619047619047619,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.733333333333333
+        },
+        "exact_count_metrics": {
+          "confusion_matrix": [
+            [
+              13659,
+              4926,
+              19,
+              0,
+              0
+            ],
+            [
+              2582,
+              3266,
+              10,
+              0,
+              0
+            ],
+            [
+              471,
+              948,
+              13,
+              0,
+              0
+            ],
+            [
+              70,
+              133,
+              10,
+              0,
+              0
+            ],
+            [
+              1,
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "accuracy": 0.6486672794117647,
+          "macro_f1": 0.24421621012542447,
+          "per_count": [
+            {
+              "count": 0,
+              "actual": 18604,
+              "predicted": 16783,
+              "correct": 13659,
+              "precision": 0.8138592623488053,
+              "recall": 0.7341969468931413,
+              "f1": 0.7719784101506203
+            },
+            {
+              "count": 1,
+              "actual": 5858,
+              "predicted": 9277,
+              "correct": 3266,
+              "precision": 0.35205346555998707,
+              "recall": 0.5575281666097645,
+              "f1": 0.43158242484307896
+            },
+            {
+              "count": 2,
+              "actual": 1432,
+              "predicted": 52,
+              "correct": 13,
+              "precision": 0.25,
+              "recall": 0.009078212290502794,
+              "f1": 0.01752021563342318
+            },
+            {
+              "count": 3,
+              "actual": 213,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "count": 4,
+              "actual": 5,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        },
+        "model_expected_matched_per_opponent": 5.659005535585901
+      },
+      "ce_calibrated_max_overlap": {
+        "cases": 256,
+        "mean_matched_tiles_per_opponent": 5.842447916666667,
+        "display_precision": 0.48312397596941564,
+        "display_mean_tiles_per_opponent": 11.920572916666666,
+        "display_hits": 4423,
+        "display_shown": 9155,
+        "pair_actual": 1650,
+        "pair_predicted": 120,
+        "pair_hits": 42,
+        "pair_precision": 0.35,
+        "pair_recall": 0.025454545454545455,
+        "assigned_presence_f1": 0.5301449102510585,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.813725490196078,
+          "2011120822gm-00a9-0000-d9e166ec": 5.933333333333334,
+          "2014021221gm-00a9-0000-23324af3": 5.9105691056910565,
+          "2014092702gm-00a9-0000-b9482be0": 6.038759689922481,
+          "2015042022gm-00a9-0000-e28a3f54": 5.833333333333333,
+          "2021032711gm-00a9-0000-78b3c374": 5.578947368421052,
+          "2022050811gm-00a9-0000-0972fc19": 5.733333333333333,
+          "2024120321gm-00a9-0000-7b9af3aa": 6.066666666666666
+        },
+        "exact_count_metrics": {
+          "confusion_matrix": [
+            [
+              13788,
+              4778,
+              38,
+              0,
+              0
+            ],
+            [
+              2526,
+              3292,
+              40,
+              0,
+              0
+            ],
+            [
+              465,
+              939,
+              28,
+              0,
+              0
+            ],
+            [
+              72,
+              127,
+              14,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              0
+            ]
+          ],
+          "accuracy": 0.6551776960784313,
+          "macro_f1": 0.25056394312962527,
+          "per_count": [
+            {
+              "count": 0,
+              "actual": 18604,
+              "predicted": 16851,
+              "correct": 13788,
+              "precision": 0.8182303720847427,
+              "recall": 0.7411309395828855,
+              "f1": 0.7777746439148217
+            },
+            {
+              "count": 1,
+              "actual": 5858,
+              "predicted": 9141,
+              "correct": 3292,
+              "precision": 0.36013565255442515,
+              "recall": 0.5619665414817344,
+              "f1": 0.4389625975065005
+            },
+            {
+              "count": 2,
+              "actual": 1432,
+              "predicted": 120,
+              "correct": 28,
+              "precision": 0.23333333333333334,
+              "recall": 0.019553072625698324,
+              "f1": 0.03608247422680413
+            },
+            {
+              "count": 3,
+              "actual": 213,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "count": 4,
+              "actual": 5,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        }
+      },
+      "ce_calibrated_squared_error": {
+        "cases": 256,
+        "mean_matched_tiles_per_opponent": 5.809895833333333,
+        "display_precision": 0.4801920768307323,
+        "display_mean_tiles_per_opponent": 11.930989583333334,
+        "display_hits": 4400,
+        "display_shown": 9163,
+        "pair_actual": 1650,
+        "pair_predicted": 23,
+        "pair_hits": 6,
+        "pair_precision": 0.2608695652173913,
+        "pair_recall": 0.0036363636363636364,
+        "assigned_presence_f1": 0.528400332028934,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.823529411764706,
+          "2011120822gm-00a9-0000-d9e166ec": 5.822222222222222,
+          "2014021221gm-00a9-0000-23324af3": 5.845528455284553,
+          "2014092702gm-00a9-0000-b9482be0": 6.062015503875969,
+          "2015042022gm-00a9-0000-e28a3f54": 5.788888888888889,
+          "2021032711gm-00a9-0000-78b3c374": 5.517543859649122,
+          "2022050811gm-00a9-0000-0972fc19": 5.714285714285714,
+          "2024120321gm-00a9-0000-7b9af3aa": 6.2
+        },
+        "exact_count_metrics": {
+          "confusion_matrix": [
+            [
+              13702,
+              4890,
+              12,
+              0,
+              0
+            ],
+            [
+              2567,
+              3286,
+              5,
+              0,
+              0
+            ],
+            [
+              421,
+              1007,
+              4,
+              0,
+              0
+            ],
+            [
+              64,
+              147,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              0
+            ]
+          ],
+          "accuracy": 0.6507352941176471,
+          "macro_f1": 0.24262194978751675,
+          "per_count": [
+            {
+              "count": 0,
+              "actual": 18604,
+              "predicted": 16754,
+              "correct": 13702,
+              "precision": 0.8178345469738569,
+              "recall": 0.7365082777897226,
+              "f1": 0.7750438373211155
+            },
+            {
+              "count": 1,
+              "actual": 5858,
+              "predicted": 9335,
+              "correct": 3286,
+              "precision": 0.3520085698982325,
+              "recall": 0.5609423011266644,
+              "f1": 0.4325676298295268
+            },
+            {
+              "count": 2,
+              "actual": 1432,
+              "predicted": 23,
+              "correct": 4,
+              "precision": 0.17391304347826086,
+              "recall": 0.002793296089385475,
+              "f1": 0.005498281786941581
+            },
+            {
+              "count": 3,
+              "actual": 213,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "count": 4,
+              "actual": 5,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        }
+      },
+      "ce_corrected_squared_error": {
+        "cases": 256,
+        "mean_matched_tiles_per_opponent": 5.811197916666667,
+        "display_precision": 0.4794550408719346,
+        "display_mean_tiles_per_opponent": 11.946614583333334,
+        "display_hits": 4399,
+        "display_shown": 9175,
+        "pair_actual": 1650,
+        "pair_predicted": 20,
+        "pair_hits": 8,
+        "pair_precision": 0.4,
+        "pair_recall": 0.0048484848484848485,
+        "assigned_presence_f1": 0.5281878001067046,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.911764705882353,
+          "2011120822gm-00a9-0000-d9e166ec": 5.877777777777778,
+          "2014021221gm-00a9-0000-23324af3": 5.804878048780488,
+          "2014092702gm-00a9-0000-b9482be0": 6.0852713178294575,
+          "2015042022gm-00a9-0000-e28a3f54": 5.711111111111111,
+          "2021032711gm-00a9-0000-78b3c374": 5.552631578947368,
+          "2022050811gm-00a9-0000-0972fc19": 5.666666666666667,
+          "2024120321gm-00a9-0000-7b9af3aa": 6.0
+        },
+        "exact_count_metrics": {
+          "confusion_matrix": [
+            [
+              13698,
+              4897,
+              9,
+              0,
+              0
+            ],
+            [
+              2568,
+              3287,
+              3,
+              0,
+              0
+            ],
+            [
+              425,
+              1003,
+              4,
+              0,
+              0
+            ],
+            [
+              60,
+              149,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              0
+            ]
+          ],
+          "accuracy": 0.6506204044117647,
+          "macro_f1": 0.24258428479098754,
+          "per_count": [
+            {
+              "count": 0,
+              "actual": 18604,
+              "predicted": 16751,
+              "correct": 13698,
+              "precision": 0.8177422243448152,
+              "recall": 0.7362932702644592,
+              "f1": 0.7748833262621977
+            },
+            {
+              "count": 1,
+              "actual": 5858,
+              "predicted": 9341,
+              "correct": 3287,
+              "precision": 0.3518895193234129,
+              "recall": 0.5611130078525094,
+              "f1": 0.43252845581946175
+            },
+            {
+              "count": 2,
+              "actual": 1432,
+              "predicted": 20,
+              "correct": 4,
+              "precision": 0.2,
+              "recall": 0.002793296089385475,
+              "f1": 0.005509641873278237
+            },
+            {
+              "count": 3,
+              "actual": 213,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "count": 4,
+              "actual": 5,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        }
+      },
+      "mse_corrected_squared_error": {
+        "cases": 256,
+        "mean_matched_tiles_per_opponent": 5.829427083333333,
+        "display_precision": 0.48018775242877415,
+        "display_mean_tiles_per_opponent": 11.928385416666666,
+        "display_hits": 4399,
+        "display_shown": 9161,
+        "pair_actual": 1650,
+        "pair_predicted": 9,
+        "pair_hits": 1,
+        "pair_precision": 0.1111111111111111,
+        "pair_recall": 0.0006060606060606061,
+        "assigned_presence_f1": 0.5303317535545023,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.892156862745098,
+          "2011120822gm-00a9-0000-d9e166ec": 5.7555555555555555,
+          "2014021221gm-00a9-0000-23324af3": 5.8861788617886175,
+          "2014092702gm-00a9-0000-b9482be0": 6.108527131782946,
+          "2015042022gm-00a9-0000-e28a3f54": 5.8,
+          "2021032711gm-00a9-0000-78b3c374": 5.508771929824562,
+          "2022050811gm-00a9-0000-0972fc19": 5.819047619047619,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.666666666666667
+        },
+        "exact_count_metrics": {
+          "confusion_matrix": [
+            [
+              13708,
+              4889,
+              7,
+              0,
+              0
+            ],
+            [
+              2536,
+              3321,
+              1,
+              0,
+              0
+            ],
+            [
+              430,
+              1001,
+              1,
+              0,
+              0
+            ],
+            [
+              66,
+              147,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              0
+            ]
+          ],
+          "accuracy": 0.6521905637254902,
+          "macro_f1": 0.24268981723502087,
+          "per_count": [
+            {
+              "count": 0,
+              "actual": 18604,
+              "predicted": 16740,
+              "correct": 13708,
+              "precision": 0.8188769414575866,
+              "recall": 0.7368307890776177,
+              "f1": 0.775690357627886
+            },
+            {
+              "count": 1,
+              "actual": 5858,
+              "predicted": 9363,
+              "correct": 3321,
+              "precision": 0.3546940083306632,
+              "recall": 0.5669170365312394,
+              "f1": 0.43637080349517116
+            },
+            {
+              "count": 2,
+              "actual": 1432,
+              "predicted": 9,
+              "correct": 1,
+              "precision": 0.1111111111111111,
+              "recall": 0.0006983240223463687,
+              "f1": 0.0013879250520471894
+            },
+            {
+              "count": 3,
+              "actual": 213,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "count": 4,
+              "actual": 5,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "model_utility_nondecrease_checks": 256
+  },
+  "stratified_1024": {
+    "models": {
+      "ce_raw_squared_error": {
+        "cases": 1024,
+        "mean_matched_tiles_per_opponent": 5.577473958333333,
+        "display_precision": 0.4500660851176315,
+        "display_mean_tiles_per_opponent": 12.314453125,
+        "display_hits": 17026,
+        "display_shown": 37830,
+        "pair_actual": 6935,
+        "pair_predicted": 22,
+        "pair_hits": 15,
+        "pair_precision": 0.6818181818181818,
+        "pair_recall": 0.0021629416005767843,
+        "assigned_presence_f1": 0.49957685236524935,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.791666666666667,
+          "2011120822gm-00a9-0000-d9e166ec": 5.640625,
+          "2014021221gm-00a9-0000-23324af3": 5.6875,
+          "2014092702gm-00a9-0000-b9482be0": 5.856770833333333,
+          "2015042022gm-00a9-0000-e28a3f54": 5.5078125,
+          "2021032711gm-00a9-0000-78b3c374": 5.440104166666667,
+          "2022050811gm-00a9-0000-0972fc19": 5.559895833333333,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.135416666666667
+        },
+        "exact_count_metrics": {
+          "confusion_matrix": [
+            [
+              53033,
+              21071,
+              6,
+              0,
+              0
+            ],
+            [
+              10948,
+              12454,
+              1,
+              0,
+              0
+            ],
+            [
+              2036,
+              3976,
+              12,
+              0,
+              0
+            ],
+            [
+              231,
+              643,
+              3,
+              0,
+              0
+            ],
+            [
+              4,
+              30,
+              0,
+              0,
+              0
+            ]
+          ],
+          "accuracy": 0.6270967371323529,
+          "macro_f1": 0.23282632227883698,
+          "per_count": [
+            {
+              "count": 0,
+              "actual": 74110,
+              "predicted": 66252,
+              "correct": 53033,
+              "precision": 0.8004739479562881,
+              "recall": 0.7155984347591419,
+              "f1": 0.7556603639161598
+            },
+            {
+              "count": 1,
+              "actual": 23403,
+              "predicted": 38174,
+              "correct": 12454,
+              "precision": 0.32624299261277306,
+              "recall": 0.532153997350767,
+              "f1": 0.404501680822385
+            },
+            {
+              "count": 2,
+              "actual": 6024,
+              "predicted": 22,
+              "correct": 12,
+              "precision": 0.5454545454545454,
+              "recall": 0.00199203187250996,
+              "f1": 0.0039695666556400925
+            },
+            {
+              "count": 3,
+              "actual": 877,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "count": 4,
+              "actual": 34,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        },
+        "model_expected_matched_per_opponent": 5.628414965232602
+      },
+      "ce_raw_max_overlap": {
+        "cases": 1024,
+        "mean_matched_tiles_per_opponent": 5.622395833333333,
+        "display_precision": 0.45387160820648575,
+        "display_mean_tiles_per_opponent": 12.296549479166666,
+        "display_hits": 17145,
+        "display_shown": 37775,
+        "pair_actual": 6935,
+        "pair_predicted": 89,
+        "pair_hits": 44,
+        "pair_precision": 0.4943820224719101,
+        "pair_recall": 0.006344628695025234,
+        "assigned_presence_f1": 0.5032497407510187,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.885416666666667,
+          "2011120822gm-00a9-0000-d9e166ec": 5.776041666666667,
+          "2014021221gm-00a9-0000-23324af3": 5.7421875,
+          "2014092702gm-00a9-0000-b9482be0": 5.875,
+          "2015042022gm-00a9-0000-e28a3f54": 5.5390625,
+          "2021032711gm-00a9-0000-78b3c374": 5.481770833333333,
+          "2022050811gm-00a9-0000-0972fc19": 5.575520833333333,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.104166666666667
+        },
+        "exact_count_metrics": {
+          "confusion_matrix": [
+            [
+              53209,
+              20874,
+              27,
+              0,
+              0
+            ],
+            [
+              10633,
+              12752,
+              18,
+              0,
+              0
+            ],
+            [
+              2190,
+              3797,
+              37,
+              0,
+              0
+            ],
+            [
+              284,
+              589,
+              4,
+              0,
+              0
+            ],
+            [
+              3,
+              28,
+              3,
+              0,
+              0
+            ]
+          ],
+          "accuracy": 0.6318742340686274,
+          "macro_f1": 0.2369991368292832,
+          "per_count": [
+            {
+              "count": 0,
+              "actual": 74110,
+              "predicted": 66319,
+              "correct": 53209,
+              "precision": 0.8023190940756043,
+              "recall": 0.7179732829577655,
+              "f1": 0.7578064359925656
+            },
+            {
+              "count": 1,
+              "actual": 23403,
+              "predicted": 38040,
+              "correct": 12752,
+              "precision": 0.3352260778128286,
+              "recall": 0.5448874075973166,
+              "f1": 0.4150838988981658
+            },
+            {
+              "count": 2,
+              "actual": 6024,
+              "predicted": 89,
+              "correct": 37,
+              "precision": 0.4157303370786517,
+              "recall": 0.006142098273572377,
+              "f1": 0.012105349255684607
+            },
+            {
+              "count": 3,
+              "actual": 877,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "count": 4,
+              "actual": 34,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        },
+        "model_expected_matched_per_opponent": 5.65504721587581
+      },
+      "ce_calibrated_max_overlap": {
+        "cases": 1024,
+        "mean_matched_tiles_per_opponent": 5.782877604166667,
+        "display_precision": 0.46705276361792414,
+        "display_mean_tiles_per_opponent": 12.196940104166666,
+        "display_hits": 17500,
+        "display_shown": 37469,
+        "pair_actual": 6935,
+        "pair_predicted": 273,
+        "pair_hits": 121,
+        "pair_precision": 0.4432234432234432,
+        "pair_recall": 0.017447728911319394,
+        "assigned_presence_f1": 0.5167904163554619,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 6.010416666666667,
+          "2011120822gm-00a9-0000-d9e166ec": 5.885416666666667,
+          "2014021221gm-00a9-0000-23324af3": 5.854166666666667,
+          "2014092702gm-00a9-0000-b9482be0": 6.106770833333333,
+          "2015042022gm-00a9-0000-e28a3f54": 5.747395833333333,
+          "2021032711gm-00a9-0000-78b3c374": 5.575520833333333,
+          "2022050811gm-00a9-0000-0972fc19": 5.705729166666667,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.377604166666667
+        },
+        "exact_count_metrics": {
+          "confusion_matrix": [
+            [
+              53809,
+              20220,
+              81,
+              0,
+              0
+            ],
+            [
+              10378,
+              12954,
+              71,
+              0,
+              0
+            ],
+            [
+              2047,
+              3884,
+              93,
+              0,
+              0
+            ],
+            [
+              267,
+              588,
+              22,
+              0,
+              0
+            ],
+            [
+              2,
+              26,
+              6,
+              0,
+              0
+            ]
+          ],
+          "accuracy": 0.6400888480392157,
+          "macro_f1": 0.24381729898087615,
+          "per_count": [
+            {
+              "count": 0,
+              "actual": 74110,
+              "predicted": 66503,
+              "correct": 53809,
+              "precision": 0.8091213930198637,
+              "recall": 0.7260693563621643,
+              "f1": 0.7653488653253966
+            },
+            {
+              "count": 1,
+              "actual": 23403,
+              "predicted": 37672,
+              "correct": 12954,
+              "precision": 0.34386281588447654,
+              "recall": 0.5535187796436354,
+              "f1": 0.4241997544003275
+            },
+            {
+              "count": 2,
+              "actual": 6024,
+              "predicted": 273,
+              "correct": 93,
+              "precision": 0.34065934065934067,
+              "recall": 0.015438247011952191,
+              "f1": 0.029537875178656508
+            },
+            {
+              "count": 3,
+              "actual": 877,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "count": 4,
+              "actual": 34,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        }
+      },
+      "ce_calibrated_squared_error": {
+        "cases": 1024,
+        "mean_matched_tiles_per_opponent": 5.740885416666667,
+        "display_precision": 0.4639982945158024,
+        "display_mean_tiles_per_opponent": 12.215494791666666,
+        "display_hits": 17412,
+        "display_shown": 37526,
+        "pair_actual": 6935,
+        "pair_predicted": 39,
+        "pair_hits": 21,
+        "pair_precision": 0.5384615384615384,
+        "pair_recall": 0.0030281182408074983,
+        "assigned_presence_f1": 0.5141789628851234,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 6.005208333333333,
+          "2011120822gm-00a9-0000-d9e166ec": 5.8203125,
+          "2014021221gm-00a9-0000-23324af3": 5.890625,
+          "2014092702gm-00a9-0000-b9482be0": 6.020833333333333,
+          "2015042022gm-00a9-0000-e28a3f54": 5.6640625,
+          "2021032711gm-00a9-0000-78b3c374": 5.5390625,
+          "2022050811gm-00a9-0000-0972fc19": 5.604166666666667,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.3828125
+        },
+        "exact_count_metrics": {
+          "confusion_matrix": [
+            [
+              53546,
+              20551,
+              13,
+              0,
+              0
+            ],
+            [
+              10628,
+              12770,
+              5,
+              0,
+              0
+            ],
+            [
+              1874,
+              4132,
+              18,
+              0,
+              0
+            ],
+            [
+              218,
+              656,
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              31,
+              0,
+              0,
+              0
+            ]
+          ],
+          "accuracy": 0.6350911458333334,
+          "macro_f1": 0.23676193743661197,
+          "per_count": [
+            {
+              "count": 0,
+              "actual": 74110,
+              "predicted": 66269,
+              "correct": 53546,
+              "precision": 0.8080097783277249,
+              "recall": 0.7225205775199028,
+              "f1": 0.762877638393207
+            },
+            {
+              "count": 1,
+              "actual": 23403,
+              "predicted": 38140,
+              "correct": 12770,
+              "precision": 0.33481908757210277,
+              "recall": 0.5456565397598598,
+              "f1": 0.4149943941634304
+            },
+            {
+              "count": 2,
+              "actual": 6024,
+              "predicted": 39,
+              "correct": 18,
+              "precision": 0.46153846153846156,
+              "recall": 0.00298804780876494,
+              "f1": 0.005937654626422563
+            },
+            {
+              "count": 3,
+              "actual": 877,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "count": 4,
+              "actual": 34,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        }
+      },
+      "ce_corrected_squared_error": {
+        "cases": 1024,
+        "mean_matched_tiles_per_opponent": 5.718424479166667,
+        "display_precision": 0.46280352906682304,
+        "display_mean_tiles_per_opponent": 12.212565104166666,
+        "display_hits": 17363,
+        "display_shown": 37517,
+        "pair_actual": 6935,
+        "pair_predicted": 27,
+        "pair_hits": 16,
+        "pair_precision": 0.5925925925925926,
+        "pair_recall": 0.0023071377072819035,
+        "assigned_presence_f1": 0.5122211034744415,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.989583333333333,
+          "2011120822gm-00a9-0000-d9e166ec": 5.846354166666667,
+          "2014021221gm-00a9-0000-23324af3": 5.838541666666667,
+          "2014092702gm-00a9-0000-b9482be0": 5.950520833333333,
+          "2015042022gm-00a9-0000-e28a3f54": 5.651041666666667,
+          "2021032711gm-00a9-0000-78b3c374": 5.497395833333333,
+          "2022050811gm-00a9-0000-0972fc19": 5.65625,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.317708333333333
+        },
+        "exact_count_metrics": {
+          "confusion_matrix": [
+            [
+              53470,
+              20631,
+              9,
+              0,
+              0
+            ],
+            [
+              10661,
+              12740,
+              2,
+              0,
+              0
+            ],
+            [
+              1898,
+              4112,
+              14,
+              0,
+              0
+            ],
+            [
+              225,
+              650,
+              2,
+              0,
+              0
+            ],
+            [
+              3,
+              31,
+              0,
+              0,
+              0
+            ]
+          ],
+          "accuracy": 0.6340379901960784,
+          "macro_f1": 0.23606907779560954,
+          "per_count": [
+            {
+              "count": 0,
+              "actual": 74110,
+              "predicted": 66257,
+              "correct": 53470,
+              "precision": 0.8070090707396954,
+              "recall": 0.721495074888679,
+              "f1": 0.7618599813346442
+            },
+            {
+              "count": 1,
+              "actual": 23403,
+              "predicted": 38164,
+              "correct": 12740,
+              "precision": 0.3338224504768892,
+              "recall": 0.5443746528222877,
+              "f1": 0.4138580733184985
+            },
+            {
+              "count": 2,
+              "actual": 6024,
+              "predicted": 27,
+              "correct": 14,
+              "precision": 0.5185185185185185,
+              "recall": 0.0023240371845949536,
+              "f1": 0.004627334324904975
+            },
+            {
+              "count": 3,
+              "actual": 877,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "count": 4,
+              "actual": 34,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        }
+      },
+      "mse_corrected_squared_error": {
+        "cases": 1024,
+        "mean_matched_tiles_per_opponent": 5.744466145833333,
+        "display_precision": 0.464455102584599,
+        "display_mean_tiles_per_opponent": 12.216796875,
+        "display_hits": 17431,
+        "display_shown": 37530,
+        "pair_actual": 6935,
+        "pair_predicted": 11,
+        "pair_hits": 2,
+        "pair_precision": 0.18181818181818182,
+        "pair_recall": 0.00028839221341023794,
+        "assigned_presence_f1": 0.51484426289299,
+        "by_game_matched": {
+          "2011020613gm-00a9-0000-3774f8d1": 5.96875,
+          "2011120822gm-00a9-0000-d9e166ec": 5.802083333333333,
+          "2014021221gm-00a9-0000-23324af3": 5.8671875,
+          "2014092702gm-00a9-0000-b9482be0": 6.049479166666667,
+          "2015042022gm-00a9-0000-e28a3f54": 5.713541666666667,
+          "2021032711gm-00a9-0000-78b3c374": 5.6171875,
+          "2022050811gm-00a9-0000-0972fc19": 5.630208333333333,
+          "2024120321gm-00a9-0000-7b9af3aa": 5.307291666666667
+        },
+        "exact_count_metrics": {
+          "confusion_matrix": [
+            [
+              53548,
+              20558,
+              4,
+              0,
+              0
+            ],
+            [
+              10486,
+              12912,
+              5,
+              0,
+              0
+            ],
+            [
+              1969,
+              4053,
+              2,
+              0,
+              0
+            ],
+            [
+              236,
+              641,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              32,
+              0,
+              0,
+              0
+            ]
+          ],
+          "accuracy": 0.6363166360294118,
+          "macro_f1": 0.23658974350375,
+          "per_count": [
+            {
+              "count": 0,
+              "actual": 74110,
+              "predicted": 66241,
+              "correct": 53548,
+              "precision": 0.8083815159795293,
+              "recall": 0.7225475644312508,
+              "f1": 0.7630583323239593
+            },
+            {
+              "count": 1,
+              "actual": 23403,
+              "predicted": 38196,
+              "correct": 12912,
+              "precision": 0.3380458686773484,
+              "recall": 0.5517241379310345,
+              "f1": 0.4192275848633907
+            },
+            {
+              "count": 2,
+              "actual": 6024,
+              "predicted": 11,
+              "correct": 2,
+              "precision": 0.18181818181818182,
+              "recall": 0.00033200531208499334,
+              "f1": 0.0006628003314001657
+            },
+            {
+              "count": 3,
+              "actual": 877,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "count": 4,
+              "actual": 34,
+              "predicted": 0,
+              "correct": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "model_utility_nondecrease_checks": 1024
+  },
+  "stratified_game_bootstrap_delta_95pct": [
+    0.12010904947916669,
+    0.2060546875
+  ],
+  "stratified_games_improved": 8,
+  "stratified_games_tied": 0
+}

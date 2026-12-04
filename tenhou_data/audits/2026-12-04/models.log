@@ -1,0 +1,21 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796345350.347754    1389 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796345353.201564    1389 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Model checked pifw_count_distribution_0to4_200
+Model checked pifw_count_distribution_calibrated_max_overlap_200
+Model checked pifw_count_distribution_max_overlap_200
+Model checked pifw_mse_high_dan_200
+Model checked pifw_count_distribution_context_calibrated_max_overlap_base200_cal100
+Model checked pifw_count_distribution_six_signal_calibrated_max_overlap_base200_cal100
+/home/p-user/WSL/venv/lib/python3.12/site-packages/keras/src/models/functional.py:259: UserWarning: The structure of `inputs` doesn't match the expected structure.
+Expected: ['features']
+Received: inputs=Tensor(shape=(3, 390))
+  warnings.warn(msg)
+Model checked pifw_hard_negative_achievement_day
+Model checked pifw_mse_achievement_day
+Model checked pifw_mse_discard_order_tedashi_tsumogiri_39
+Model checked pifw_weighted_negative_achievement_day
+Model checked pifw_mse_high_dan_78
+{"section": "models", "complete": true, "errors": 0, "cache_deletions": false, "python": "3.12.7 (main, Sep 19 2026, 19:14:22) [GCC 15.2.0]", "packages": {"tensorflow": {"distribution": "tensorflow-cpu", "version": "2.21.0"}, "numpy": {"distribution": "numpy", "version": "2.5.3"}, "keras": {"distribution": "keras", "version": "3.15.1"}, "mahjong": {"distribution": "mahjong", "version": "2.1.0"}}}
+PASS models 全モデルの読込、公開局面推論、Keras/SavedModel一致、学習履歴と最終チェックポイント 

@@ -1,0 +1,54 @@
+{
+  "section": "caches",
+  "complete": true,
+  "errors": 0,
+  "findings": [
+    {
+      "level": "PASS",
+      "check": "feature_caches",
+      "detail": "全行の枚数制約、全シャッフル順、全NPZ CRC",
+      "items": [
+        {
+          "path": "tenhou_data/experiments/high_dan_200/converted_extra/feature_cache",
+          "rows": 858480,
+          "npz_files": 200
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/calibration_cache",
+          "rows": 417592,
+          "npz_files": 100
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/development_feature_cache",
+          "rows": 417680,
+          "npz_files": 100
+        },
+        {
+          "path": "tenhou_data/experiments/context_calibration_base200_cal100/final_feature_cache",
+          "rows": 426528,
+          "npz_files": 100
+        }
+      ]
+    }
+  ],
+  "cache_deletions": false,
+  "python": "3.12.7 (main, Sep 19 2026, 19:14:22) [GCC 15.2.0]",
+  "packages": {
+    "tensorflow": {
+      "distribution": "tensorflow-cpu",
+      "version": "2.21.0"
+    },
+    "numpy": {
+      "distribution": "numpy",
+      "version": "2.5.3"
+    },
+    "keras": {
+      "distribution": "keras",
+      "version": "3.15.1"
+    },
+    "mahjong": {
+      "distribution": "mahjong",
+      "version": "2.1.0"
+    }
+  }
+}

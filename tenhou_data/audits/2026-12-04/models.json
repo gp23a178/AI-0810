@@ -1,0 +1,96 @@
+{
+  "section": "models",
+  "complete": true,
+  "errors": 0,
+  "findings": [
+    {
+      "level": "PASS",
+      "check": "models",
+      "detail": "全モデルの読込、公開局面推論、Keras/SavedModel一致、学習履歴と最終チェックポイント",
+      "models": [
+        {
+          "name": "pifw_count_distribution_0to4_200",
+          "train_games": 200,
+          "test_games": 8
+        },
+        {
+          "name": "pifw_count_distribution_calibrated_max_overlap_200",
+          "train_games": 200,
+          "test_games": 8
+        },
+        {
+          "name": "pifw_count_distribution_max_overlap_200",
+          "train_games": 200,
+          "test_games": 8
+        },
+        {
+          "name": "pifw_mse_high_dan_200",
+          "train_games": 200,
+          "test_games": 8
+        },
+        {
+          "name": "pifw_count_distribution_context_calibrated_max_overlap_base200_cal100",
+          "train_games": 300,
+          "test_games": 100
+        },
+        {
+          "name": "pifw_count_distribution_six_signal_calibrated_max_overlap_base200_cal100",
+          "train_games": 300,
+          "test_games": 100
+        },
+        {
+          "name": "pifw_hard_negative_achievement_day",
+          "train_games": 39,
+          "test_games": 8
+        },
+        {
+          "name": "pifw_mse_achievement_day",
+          "train_games": 39,
+          "test_games": 8
+        },
+        {
+          "name": "pifw_mse_discard_order_tedashi_tsumogiri_39",
+          "train_games": 39,
+          "test_games": 8
+        },
+        {
+          "name": "pifw_weighted_negative_achievement_day",
+          "train_games": 39,
+          "test_games": 8
+        },
+        {
+          "name": "pifw_mse_high_dan_78",
+          "train_games": 78,
+          "test_games": 8
+        }
+      ],
+      "checkpoints": [
+        "tenhou_data/experiments/calibrated_max_overlap_200/checkpoints/state.json",
+        "tenhou_data/experiments/count_distribution_200/checkpoints/state.json",
+        "tenhou_data/experiments/context_calibration_base200_cal100/checkpoints/state.json",
+        "tenhou_data/experiments/high_dan_200/converted_extra/checkpoints/state.json"
+      ],
+      "default_model": "pifw_mse_achievement_day"
+    }
+  ],
+  "cache_deletions": false,
+  "python": "3.12.7 (main, Sep 19 2026, 19:14:22) [GCC 15.2.0]",
+  "packages": {
+    "tensorflow": {
+      "distribution": "tensorflow-cpu",
+      "version": "2.21.0"
+    },
+    "numpy": {
+      "distribution": "numpy",
+      "version": "2.5.3"
+    },
+    "keras": {
+      "distribution": "keras",
+      "version": "3.15.1"
+    },
+    "mahjong": {
+      "distribution": "mahjong",
+      "version": "2.1.0"
+    }
+  }
+}

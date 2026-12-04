@@ -8,6 +8,9 @@ ROOT = Path(__file__).resolve().parents[3]
 OUT = Path(__file__).resolve().parent
 BASE = 'pifw_mse_achievement_day'
 NEW = 'pifw_mse_discard_order_tedashi_tsumogiri_39'
+sys.path.insert(0,str(ROOT))
+from pifw_maintenance_records import archived_comparison
+if archived_comparison([BASE,NEW],OUT):sys.exit(0)
 command = [sys.executable, str(ROOT/'pifw_moderu_seisei.py'), 'compare',
            '--allow-different-features', '--names', BASE, NEW]
 with (OUT/'comparison.json').open('w') as stdout, (OUT/'comparison.log').open('w') as stderr:

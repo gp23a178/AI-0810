@@ -1,0 +1,57 @@
+独立対局増加モデル：基本500＋局面条件付き補正100
+
+モデル名:
+pifw_count_distribution_context_calibrated_max_overlap_base500_cal100
+日本語表示名: 独立500対局＋局面条件付き補正100・一致枚数最大化
+
+目的:
+基本NNの学習を200から500対局へ増やす。元200は全件維持し、新しい300を追加する。
+補正100対局、390特徴量、64/32、損失、学習率、batch128、12epoch、seed42、配分方式、評価閾値は従来方式を維持する。
+基本NNは0〜4枚の確率をTensorFlow/Kerasで学習する。補正器は独立100対局で196パラメータのみ学習する。
+基本NNの正規化は基本500の学習データだけで再計算する。更新回数も増えるため、対局の多様性だけの効果ではない。
+打牌順序・手出し/ツモ切りの追加、GUI/engineへの導入、既定モデル変更は行わない。
+
+データ分割:
+selection.jsonを学習前に保存。基本500、補正100、新規最終100は対局単位で分離する。
+最終100は過去の学習・評価に使った対局を除外。新規400の牌譜payload SHA256も記録する。
+前回の最終100は今回は開発比較に扱い、従来モデルの数値を同じ観測一覧で再利用する。
+選手は完全には分離していない。結果を見た次の方式選択には別の最終評価が必要になる。
+
+実行（リポジトリルート）:
+python tenhou_data/experiments/larger_base500_cal100/prepare.py
+python tenhou_data/experiments/larger_base500_cal100/test_pipeline.py
+python tenhou_data/experiments/larger_base500_cal100/run.py
+
+run.pyは学習済みモデルと対局別評価JSONを再利用して再開できる。
+学習はepochごとにoptimizer状態と履歴を保存する。中断したepochの途中状態は採用しない。
+再開でデータshuffleやDropoutの乱数列まで連続実行と完全一致することは保証しない。
+TensorFlowのsteps_per_execution=32はPythonの実行負担を抑える設定であり、学習batchサイズは128を維持する。
+
+容量:
+特徴量はuint8の単一配列に保存。シャッフル用の同サイズ配列は作らない。
+補正では固定確率だけを保存し、48信号は入力から計算する。大容量の信号配列は保存しない。
+各配列の作成前に実Dドライブの空きと最低2GiBの余裕を確認する。
+学習と検証が完了した後は、arrays/を数値・設定を記録して削除できる。元牌譜、CSV、保存モデル、チェックポイント、評価個票は保持する。
+
+主な成果物:
+comparison_report.txt：比較結果と限界
+final/comparison.json：未使用100対局の主評価
+development/comparison.json：前回100対局での共通観測比較
+verification.json：学習・モデル・評価の最終検証
+pipeline_status.json：処理段階と終了コード
+base_checkpoints/、calibration_checkpoints/：学習再開状態
+
+復旧記録:
+データ準備中と配列抽出中にWSL再起動を観測した。
+新規CSVの完了JSON110件が空になっていたため、元ZIPから該当CSVペアを再生成した。
+全400新規CSVペアの列・行数を確認し、ファイルとディレクトリのfsyncを追加した。
+配列抽出済みの元CSVが不変であることを確認し、未抽出の10対局だけのソースハッシュを修復して続行した。
+選択済みの対局や評価条件は変更していない。conversion_recovery_completed.jsonに詳細を保存する。
+
+学習・評価は完了済み。正式結果はcomparison_report.txtを参照。
+保存前の検証にTensorとNumPyの混在エラーがあったが、完了済み12epochの重みを使い入力型だけを修正して保存した。
+追加学習は行っていない。export_recovery.jsonとexport_recovery_source.py.txtに記録する。
+実際の学習ソースはbase_training_source.py.txtとcalibration_training_source.py.txtにSHA256を対応させて保持している。
+新モデルに引き継がれた旧データ選択メタデータは修正済み。学習重みは変更していない。
+検証後にarrays/の再生成可能配列を削除済み。array_cleanup.jsonに設定とSHA256を保持する。
+保存モデルが残っている状態ならrun.pyは配列を再生成せず完了済みモデルを再利用する。

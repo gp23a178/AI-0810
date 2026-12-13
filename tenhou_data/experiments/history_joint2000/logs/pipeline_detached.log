@@ -1,0 +1,618 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796983711.789924    5960 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796983713.560881    5960 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Resumed counts_aux 20
+durable batch counts_aux epoch 21 2609 examples 166976 / 229509
+epoch counts_aux 21 best 20 dev_nll 0.674745 seconds 86.29
+durable batch counts_aux epoch 22 2715 examples 173760 / 229509
+epoch counts_aux 22 best 22 dev_nll 0.67469 seconds 83.55
+durable batch counts_aux epoch 23 2427 examples 155328 / 229509
+epoch counts_aux 23 best 23 dev_nll 0.674629 seconds 87.17
+durable batch counts_aux epoch 24 3018 examples 193152 / 229509
+epoch counts_aux 24 best 23 dev_nll 0.674664 seconds 74.7
+durable batch counts_aux epoch 25 3155 examples 201920 / 229509
+epoch counts_aux 25 best 25 dev_nll 0.674443 seconds 72.08
+durable batch counts_aux epoch 26 3112 examples 199168 / 229509
+epoch counts_aux 26 best 25 dev_nll 0.674683 seconds 72.98
+durable batch counts_aux epoch 27 3036 examples 194304 / 229509
+epoch counts_aux 27 best 25 dev_nll 0.674865 seconds 76.58
+durable batch counts_aux epoch 28 2676 examples 171264 / 229509
+epoch counts_aux 28 best 25 dev_nll 0.674756 seconds 83.56
+durable batch counts_aux epoch 29 3079 examples 197056 / 229509
+epoch counts_aux 29 best 29 dev_nll 0.674313 seconds 74.37
+durable batch counts_aux epoch 30 3125 examples 200000 / 229509
+epoch counts_aux 30 best 30 dev_nll 0.674171 seconds 72.56
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796984504.575601    8814 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796984506.658573    8814 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+durable batch history_joint epoch 1 310 examples 19840 / 229509
+durable batch history_joint epoch 1 617 examples 39488 / 229509
+durable batch history_joint epoch 1 916 examples 58624 / 229509
+durable batch history_joint epoch 1 1212 examples 77568 / 229509
+durable batch history_joint epoch 1 1502 examples 96128 / 229509
+durable batch history_joint epoch 1 1796 examples 114944 / 229509
+durable batch history_joint epoch 1 2091 examples 133824 / 229509
+durable batch history_joint epoch 1 2398 examples 153472 / 229509
+durable batch history_joint epoch 1 2705 examples 173120 / 229509
+durable batch history_joint epoch 1 3015 examples 192960 / 229509
+durable batch history_joint epoch 1 3341 examples 213824 / 229509
+epoch history_joint 1 best 1 dev_nll 0.678586 seconds 722.92
+durable batch history_joint epoch 2 344 examples 22016 / 229509
+durable batch history_joint epoch 2 689 examples 44096 / 229509
+durable batch history_joint epoch 2 1034 examples 66176 / 229509
+durable batch history_joint epoch 2 1372 examples 87808 / 229509
+durable batch history_joint epoch 2 1714 examples 109696 / 229509
+durable batch history_joint epoch 2 2048 examples 131072 / 229509
+durable batch history_joint epoch 2 2387 examples 152768 / 229509
+durable batch history_joint epoch 2 2728 examples 174592 / 229509
+durable batch history_joint epoch 2 3069 examples 196416 / 229509
+durable batch history_joint epoch 2 3406 examples 217984 / 229509
+epoch history_joint 2 best 2 dev_nll 0.674417 seconds 652.76
+durable batch history_joint epoch 3 320 examples 20480 / 229509
+durable batch history_joint epoch 3 658 examples 42112 / 229509
+durable batch history_joint epoch 3 1000 examples 64000 / 229509
+durable batch history_joint epoch 3 1343 examples 85952 / 229509
+durable batch history_joint epoch 3 1681 examples 107584 / 229509
+durable batch history_joint epoch 3 2022 examples 129408 / 229509
+durable batch history_joint epoch 3 2366 examples 151424 / 229509
+durable batch history_joint epoch 3 2708 examples 173312 / 229509
+durable batch history_joint epoch 3 3050 examples 195200 / 229509
+durable batch history_joint epoch 3 3398 examples 217472 / 229509
+epoch history_joint 3 best 3 dev_nll 0.672226 seconds 654.01
+durable batch history_joint epoch 4 351 examples 22464 / 229509
+durable batch history_joint epoch 4 699 examples 44736 / 229509
+durable batch history_joint epoch 4 1046 examples 66944 / 229509
+durable batch history_joint epoch 4 1387 examples 88768 / 229509
+durable batch history_joint epoch 4 1730 examples 110720 / 229509
+durable batch history_joint epoch 4 2074 examples 132736 / 229509
+durable batch history_joint epoch 4 2419 examples 154816 / 229509
+durable batch history_joint epoch 4 2759 examples 176576 / 229509
+durable batch history_joint epoch 4 3101 examples 198464 / 229509
+durable batch history_joint epoch 4 3442 examples 220288 / 229509
+epoch history_joint 4 best 4 dev_nll 0.67071 seconds 698.57
+durable batch history_joint epoch 5 371 examples 23744 / 229509
+durable batch history_joint epoch 5 719 examples 46016 / 229509
+durable batch history_joint epoch 5 1065 examples 68160 / 229509
+durable batch history_joint epoch 5 1406 examples 89984 / 229509
+durable batch history_joint epoch 5 1750 examples 112000 / 229509
+durable batch history_joint epoch 5 2083 examples 133312 / 229509
+durable batch history_joint epoch 5 2423 examples 155072 / 229509
+durable batch history_joint epoch 5 2762 examples 176768 / 229509
+durable batch history_joint epoch 5 3106 examples 198784 / 229509
+durable batch history_joint epoch 5 3449 examples 220736 / 229509
+epoch history_joint 5 best 5 dev_nll 0.670311 seconds 644.91
+durable batch history_joint epoch 6 348 examples 22272 / 229509
+durable batch history_joint epoch 6 692 examples 44288 / 229509
+durable batch history_joint epoch 6 1031 examples 65984 / 229509
+durable batch history_joint epoch 6 1366 examples 87424 / 229509
+durable batch history_joint epoch 6 1704 examples 109056 / 229509
+durable batch history_joint epoch 6 2040 examples 130560 / 229509
+durable batch history_joint epoch 6 2377 examples 152128 / 229509
+durable batch history_joint epoch 6 2718 examples 173952 / 229509
+durable batch history_joint epoch 6 3054 examples 195456 / 229509
+durable batch history_joint epoch 6 3391 examples 217024 / 229509
+epoch history_joint 6 best 6 dev_nll 0.669627 seconds 656.16
+durable batch history_joint epoch 7 341 examples 21824 / 229509
+durable batch history_joint epoch 7 684 examples 43776 / 229509
+durable batch history_joint epoch 7 1023 examples 65472 / 229509
+durable batch history_joint epoch 7 1363 examples 87232 / 229509
+durable batch history_joint epoch 7 1695 examples 108480 / 229509
+durable batch history_joint epoch 7 2030 examples 129920 / 229509
+durable batch history_joint epoch 7 2362 examples 151168 / 229509
+durable batch history_joint epoch 7 2698 examples 172672 / 229509
+durable batch history_joint epoch 7 3037 examples 194368 / 229509
+durable batch history_joint epoch 7 3375 examples 216000 / 229509
+epoch history_joint 7 best 7 dev_nll 0.669345 seconds 658.55
+durable batch history_joint epoch 8 339 examples 21696 / 229509
+durable batch history_joint epoch 8 679 examples 43456 / 229509
+durable batch history_joint epoch 8 1014 examples 64896 / 229509
+durable batch history_joint epoch 8 1353 examples 86592 / 229509
+durable batch history_joint epoch 8 1688 examples 108032 / 229509
+durable batch history_joint epoch 8 2008 examples 128512 / 229509
+durable batch history_joint epoch 8 2338 examples 149632 / 229509
+durable batch history_joint epoch 8 2673 examples 171072 / 229509
+durable batch history_joint epoch 8 3009 examples 192576 / 229509
+durable batch history_joint epoch 8 3342 examples 213888 / 229509
+epoch history_joint 8 best 8 dev_nll 0.669242 seconds 664.78
+durable batch history_joint epoch 9 341 examples 21824 / 229509
+durable batch history_joint epoch 9 680 examples 43520 / 229509
+durable batch history_joint epoch 9 1020 examples 65280 / 229509
+durable batch history_joint epoch 9 1358 examples 86912 / 229509
+durable batch history_joint epoch 9 1694 examples 108416 / 229509
+durable batch history_joint epoch 9 2032 examples 130048 / 229509
+durable batch history_joint epoch 9 2372 examples 151808 / 229509
+durable batch history_joint epoch 9 2715 examples 173760 / 229509
+durable batch history_joint epoch 9 3054 examples 195456 / 229509
+durable batch history_joint epoch 9 3394 examples 217216 / 229509
+epoch history_joint 9 best 9 dev_nll 0.669138 seconds 654.21
+durable batch history_joint epoch 10 348 examples 22272 / 229509
+durable batch history_joint epoch 10 682 examples 43648 / 229509
+durable batch history_joint epoch 10 996 examples 63744 / 229509
+durable batch history_joint epoch 10 1337 examples 85568 / 229509
+durable batch history_joint epoch 10 1677 examples 107328 / 229509
+durable batch history_joint epoch 10 2017 examples 129088 / 229509
+durable batch history_joint epoch 10 2358 examples 150912 / 229509
+durable batch history_joint epoch 10 2697 examples 172608 / 229509
+durable batch history_joint epoch 10 3031 examples 193984 / 229509
+durable batch history_joint epoch 10 3367 examples 215488 / 229509
+epoch history_joint 10 best 9 dev_nll 0.669292 seconds 658.9
+durable batch history_joint epoch 11 346 examples 22144 / 229509
+durable batch history_joint epoch 11 690 examples 44160 / 229509
+durable batch history_joint epoch 11 1033 examples 66112 / 229509
+durable batch history_joint epoch 11 1374 examples 87936 / 229509
+durable batch history_joint epoch 11 1716 examples 109824 / 229509
+durable batch history_joint epoch 11 2055 examples 131520 / 229509
+durable batch history_joint epoch 11 2394 examples 153216 / 229509
+durable batch history_joint epoch 11 2734 examples 174976 / 229509
+durable batch history_joint epoch 11 3075 examples 196800 / 229509
+durable batch history_joint epoch 11 3415 examples 218560 / 229509
+epoch history_joint 11 best 11 dev_nll 0.669088 seconds 650.06
+durable batch history_joint epoch 12 338 examples 21632 / 229509
+durable batch history_joint epoch 12 676 examples 43264 / 229509
+durable batch history_joint epoch 12 1014 examples 64896 / 229509
+durable batch history_joint epoch 12 1350 examples 86400 / 229509
+durable batch history_joint epoch 12 1688 examples 108032 / 229509
+durable batch history_joint epoch 12 2024 examples 129536 / 229509
+durable batch history_joint epoch 12 2357 examples 150848 / 229509
+durable batch history_joint epoch 12 2688 examples 172032 / 229509
+durable batch history_joint epoch 12 3023 examples 193472 / 229509
+durable batch history_joint epoch 12 3358 examples 214912 / 229509
+epoch history_joint 12 best 12 dev_nll 0.668819 seconds 661.56
+durable batch history_joint epoch 13 340 examples 21760 / 229509
+durable batch history_joint epoch 13 683 examples 43712 / 229509
+durable batch history_joint epoch 13 1026 examples 65664 / 229509
+durable batch history_joint epoch 13 1367 examples 87488 / 229509
+durable batch history_joint epoch 13 1711 examples 109504 / 229509
+durable batch history_joint epoch 13 2050 examples 131200 / 229509
+durable batch history_joint epoch 13 2390 examples 152960 / 229509
+durable batch history_joint epoch 13 2731 examples 174784 / 229509
+durable batch history_joint epoch 13 3071 examples 196544 / 229509
+durable batch history_joint epoch 13 3411 examples 218304 / 229509
+epoch history_joint 13 best 13 dev_nll 0.6688 seconds 651.5
+durable batch history_joint epoch 14 343 examples 21952 / 229509
+durable batch history_joint epoch 14 689 examples 44096 / 229509
+durable batch history_joint epoch 14 1032 examples 66048 / 229509
+durable batch history_joint epoch 14 1374 examples 87936 / 229509
+durable batch history_joint epoch 14 1710 examples 109440 / 229509
+durable batch history_joint epoch 14 2052 examples 131328 / 229509
+durable batch history_joint epoch 14 2393 examples 153152 / 229509
+durable batch history_joint epoch 14 2734 examples 174976 / 229509
+durable batch history_joint epoch 14 3074 examples 196736 / 229509
+durable batch history_joint epoch 14 3414 examples 218496 / 229509
+epoch history_joint 14 best 14 dev_nll 0.668591 seconds 651.13
+durable batch history_joint epoch 15 346 examples 22144 / 229509
+durable batch history_joint epoch 15 650 examples 41600 / 229509
+durable batch history_joint epoch 15 817 examples 52288 / 229509
+durable batch history_joint epoch 15 989 examples 63296 / 229509
+durable batch history_joint epoch 15 1153 examples 73792 / 229509
+durable batch history_joint epoch 15 1320 examples 84480 / 229509
+durable batch history_joint epoch 15 1487 examples 95168 / 229509
+durable batch history_joint epoch 15 1645 examples 105280 / 229509
+durable batch history_joint epoch 15 1899 examples 121536 / 229509
+durable batch history_joint epoch 15 2242 examples 143488 / 229509
+durable batch history_joint epoch 15 2580 examples 165120 / 229509
+durable batch history_joint epoch 15 2920 examples 186880 / 229509
+durable batch history_joint epoch 15 3262 examples 208768 / 229509
+epoch history_joint 15 best 15 dev_nll 0.668097 seconds 860.55
+durable batch history_joint epoch 16 347 examples 22208 / 229509
+durable batch history_joint epoch 16 693 examples 44352 / 229509
+durable batch history_joint epoch 16 1041 examples 66624 / 229509
+durable batch history_joint epoch 16 1385 examples 88640 / 229509
+durable batch history_joint epoch 16 1730 examples 110720 / 229509
+durable batch history_joint epoch 16 2074 examples 132736 / 229509
+durable batch history_joint epoch 16 2418 examples 154752 / 229509
+durable batch history_joint epoch 16 2762 examples 176768 / 229509
+durable batch history_joint epoch 16 3112 examples 199168 / 229509
+durable batch history_joint epoch 16 3463 examples 221632 / 229509
+epoch history_joint 16 best 16 dev_nll 0.667979 seconds 641.63
+durable batch history_joint epoch 17 352 examples 22528 / 229509
+durable batch history_joint epoch 17 703 examples 44992 / 229509
+durable batch history_joint epoch 17 1045 examples 66880 / 229509
+durable batch history_joint epoch 17 1390 examples 88960 / 229509
+durable batch history_joint epoch 17 1738 examples 111232 / 229509
+durable batch history_joint epoch 17 2086 examples 133504 / 229509
+durable batch history_joint epoch 17 2433 examples 155712 / 229509
+durable batch history_joint epoch 17 2778 examples 177792 / 229509
+durable batch history_joint epoch 17 3123 examples 199872 / 229509
+durable batch history_joint epoch 17 3472 examples 222208 / 229509
+epoch history_joint 17 best 16 dev_nll 0.668613 seconds 641.68
+durable batch history_joint epoch 18 342 examples 21888 / 229509
+durable batch history_joint epoch 18 687 examples 43968 / 229509
+durable batch history_joint epoch 18 1029 examples 65856 / 229509
+durable batch history_joint epoch 18 1373 examples 87872 / 229509
+durable batch history_joint epoch 18 1714 examples 109696 / 229509
+durable batch history_joint epoch 18 2056 examples 131584 / 229509
+durable batch history_joint epoch 18 2398 examples 153472 / 229509
+durable batch history_joint epoch 18 2741 examples 175424 / 229509
+durable batch history_joint epoch 18 3083 examples 197312 / 229509
+durable batch history_joint epoch 18 3423 examples 219072 / 229509
+epoch history_joint 18 best 16 dev_nll 0.668117 seconds 649.14
+durable batch history_joint epoch 19 348 examples 22272 / 229509
+durable batch history_joint epoch 19 687 examples 43968 / 229509
+durable batch history_joint epoch 19 1020 examples 65280 / 229509
+durable batch history_joint epoch 19 1353 examples 86592 / 229509
+durable batch history_joint epoch 19 1694 examples 108416 / 229509
+durable batch history_joint epoch 19 2036 examples 130304 / 229509
+durable batch history_joint epoch 19 2377 examples 152128 / 229509
+durable batch history_joint epoch 19 2717 examples 173888 / 229509
+durable batch history_joint epoch 19 3059 examples 195776 / 229509
+durable batch history_joint epoch 19 3403 examples 217792 / 229509
+epoch history_joint 19 best 19 dev_nll 0.667874 seconds 652.96
+durable batch history_joint epoch 20 349 examples 22336 / 229509
+durable batch history_joint epoch 20 700 examples 44800 / 229509
+durable batch history_joint epoch 20 1129 examples 72256 / 229509
+durable batch history_joint epoch 20 1467 examples 93888 / 229509
+durable batch history_joint epoch 20 1808 examples 115712 / 229509
+durable batch history_joint epoch 20 2147 examples 137408 / 229509
+durable batch history_joint epoch 20 2488 examples 159232 / 229509
+durable batch history_joint epoch 20 2829 examples 181056 / 229509
+durable batch history_joint epoch 20 3170 examples 202880 / 229509
+durable batch history_joint epoch 20 3512 examples 224768 / 229509
+epoch history_joint 20 best 19 dev_nll 0.668427 seconds 633.23
+durable batch history_joint epoch 21 344 examples 22016 / 229509
+durable batch history_joint epoch 21 689 examples 44096 / 229509
+durable batch history_joint epoch 21 1034 examples 66176 / 229509
+durable batch history_joint epoch 21 1378 examples 88192 / 229509
+durable batch history_joint epoch 21 1725 examples 110400 / 229509
+durable batch history_joint epoch 21 2073 examples 132672 / 229509
+durable batch history_joint epoch 21 2421 examples 154944 / 229509
+durable batch history_joint epoch 21 2767 examples 177088 / 229509
+durable batch history_joint epoch 21 3114 examples 199296 / 229509
+durable batch history_joint epoch 21 3462 examples 221568 / 229509
+epoch history_joint 21 best 19 dev_nll 0.669396 seconds 641.35
+durable batch history_joint epoch 22 352 examples 22528 / 229509
+durable batch history_joint epoch 22 704 examples 45056 / 229509
+durable batch history_joint epoch 22 1054 examples 67456 / 229509
+durable batch history_joint epoch 22 1404 examples 89856 / 229509
+durable batch history_joint epoch 22 1753 examples 112192 / 229509
+durable batch history_joint epoch 22 2098 examples 134272 / 229509
+durable batch history_joint epoch 22 2438 examples 156032 / 229509
+durable batch history_joint epoch 22 2777 examples 177728 / 229509
+durable batch history_joint epoch 22 3119 examples 199616 / 229509
+durable batch history_joint epoch 22 3459 examples 221376 / 229509
+epoch history_joint 22 best 19 dev_nll 0.668526 seconds 642.76
+durable batch history_joint epoch 23 345 examples 22080 / 229509
+durable batch history_joint epoch 23 689 examples 44096 / 229509
+durable batch history_joint epoch 23 1032 examples 66048 / 229509
+durable batch history_joint epoch 23 1374 examples 87936 / 229509
+durable batch history_joint epoch 23 1715 examples 109760 / 229509
+durable batch history_joint epoch 23 2056 examples 131584 / 229509
+durable batch history_joint epoch 23 2397 examples 153408 / 229509
+durable batch history_joint epoch 23 2741 examples 175424 / 229509
+durable batch history_joint epoch 23 3077 examples 196928 / 229509
+durable batch history_joint epoch 23 3413 examples 218432 / 229509
+epoch history_joint 23 best 23 dev_nll 0.667609 seconds 651.3
+durable batch history_joint epoch 24 346 examples 22144 / 229509
+durable batch history_joint epoch 24 692 examples 44288 / 229509
+durable batch history_joint epoch 24 1037 examples 66368 / 229509
+durable batch history_joint epoch 24 1379 examples 88256 / 229509
+durable batch history_joint epoch 24 1721 examples 110144 / 229509
+durable batch history_joint epoch 24 2062 examples 131968 / 229509
+durable batch history_joint epoch 24 2406 examples 153984 / 229509
+durable batch history_joint epoch 24 2743 examples 175552 / 229509
+durable batch history_joint epoch 24 3081 examples 197184 / 229509
+durable batch history_joint epoch 24 3421 examples 218944 / 229509
+epoch history_joint 24 best 23 dev_nll 0.667982 seconds 650.27
+durable batch history_joint epoch 25 343 examples 21952 / 229509
+durable batch history_joint epoch 25 682 examples 43648 / 229509
+durable batch history_joint epoch 25 1012 examples 64768 / 229509
+durable batch history_joint epoch 25 1350 examples 86400 / 229509
+durable batch history_joint epoch 25 1691 examples 108224 / 229509
+durable batch history_joint epoch 25 2034 examples 130176 / 229509
+durable batch history_joint epoch 25 2376 examples 152064 / 229509
+durable batch history_joint epoch 25 2716 examples 173824 / 229509
+durable batch history_joint epoch 25 3057 examples 195648 / 229509
+durable batch history_joint epoch 25 3397 examples 217408 / 229509
+epoch history_joint 25 best 23 dev_nll 0.66813 seconds 653.23
+durable batch history_joint epoch 26 340 examples 21760 / 229509
+durable batch history_joint epoch 26 682 examples 43648 / 229509
+durable batch history_joint epoch 26 1024 examples 65536 / 229509
+durable batch history_joint epoch 26 1368 examples 87552 / 229509
+durable batch history_joint epoch 26 1709 examples 109376 / 229509
+durable batch history_joint epoch 26 2022 examples 129408 / 229509
+durable batch history_joint epoch 26 2347 examples 150208 / 229509
+durable batch history_joint epoch 26 2687 examples 171968 / 229509
+durable batch history_joint epoch 26 3030 examples 193920 / 229509
+durable batch history_joint epoch 26 3371 examples 215744 / 229509
+epoch history_joint 26 best 23 dev_nll 0.668171 seconds 658.49
+durable batch history_joint epoch 27 344 examples 22016 / 229509
+durable batch history_joint epoch 27 688 examples 44032 / 229509
+durable batch history_joint epoch 27 1029 examples 65856 / 229509
+durable batch history_joint epoch 27 1369 examples 87616 / 229509
+durable batch history_joint epoch 27 1710 examples 109440 / 229509
+durable batch history_joint epoch 27 2050 examples 131200 / 229509
+durable batch history_joint epoch 27 2393 examples 153152 / 229509
+durable batch history_joint epoch 27 2732 examples 174848 / 229509
+durable batch history_joint epoch 27 3071 examples 196544 / 229509
+durable batch history_joint epoch 27 3411 examples 218304 / 229509
+epoch history_joint 27 best 27 dev_nll 0.667516 seconds 651.86
+durable batch history_joint epoch 28 341 examples 21824 / 229509
+durable batch history_joint epoch 28 685 examples 43840 / 229509
+durable batch history_joint epoch 28 1026 examples 65664 / 229509
+durable batch history_joint epoch 28 1366 examples 87424 / 229509
+durable batch history_joint epoch 28 1707 examples 109248 / 229509
+durable batch history_joint epoch 28 2047 examples 131008 / 229509
+durable batch history_joint epoch 28 2387 examples 152768 / 229509
+durable batch history_joint epoch 28 2724 examples 174336 / 229509
+durable batch history_joint epoch 28 3067 examples 196288 / 229509
+durable batch history_joint epoch 28 3408 examples 218112 / 229509
+epoch history_joint 28 best 27 dev_nll 0.667835 seconds 651.63
+durable batch history_joint epoch 29 346 examples 22144 / 229509
+durable batch history_joint epoch 29 690 examples 44160 / 229509
+durable batch history_joint epoch 29 1033 examples 66112 / 229509
+durable batch history_joint epoch 29 1375 examples 88000 / 229509
+durable batch history_joint epoch 29 1710 examples 109440 / 229509
+durable batch history_joint epoch 29 2050 examples 131200 / 229509
+durable batch history_joint epoch 29 2392 examples 153088 / 229509
+durable batch history_joint epoch 29 2733 examples 174912 / 229509
+durable batch history_joint epoch 29 3073 examples 196672 / 229509
+durable batch history_joint epoch 29 3415 examples 218560 / 229509
+epoch history_joint 29 best 27 dev_nll 0.667764 seconds 650.92
+durable batch history_joint epoch 30 347 examples 22208 / 229509
+durable batch history_joint epoch 30 693 examples 44352 / 229509
+durable batch history_joint epoch 30 1036 examples 66304 / 229509
+durable batch history_joint epoch 30 1379 examples 88256 / 229509
+durable batch history_joint epoch 30 1720 examples 110080 / 229509
+durable batch history_joint epoch 30 2063 examples 132032 / 229509
+durable batch history_joint epoch 30 2410 examples 154240 / 229509
+durable batch history_joint epoch 30 2754 examples 176256 / 229509
+durable batch history_joint epoch 30 3101 examples 198464 / 229509
+durable batch history_joint epoch 30 3448 examples 220672 / 229509
+epoch history_joint 30 best 27 dev_nll 0.667919 seconds 644.37
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797004377.895457   75857 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797004379.940205   75857 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+history_joint_aux already complete
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797005163.730281   78448 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797005164.864840   78448 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1797005166.173925   78448 util.cc:131] oneDNN supports DT_INT32 only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+predict calibration history_joint 10 / 100
+predict calibration history_joint 20 / 100
+predict calibration history_joint 30 / 100
+predict calibration history_joint 40 / 100
+predict calibration history_joint 50 / 100
+predict calibration history_joint 60 / 100
+predict calibration history_joint 70 / 100
+predict calibration history_joint 80 / 100
+predict calibration history_joint 90 / 100
+predict calibration history_joint 100 / 100
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797005543.819636   79664 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797005544.848143   79664 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1797005546.089291   79664 util.cc:131] oneDNN supports DT_INT32 only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+predict calibration history_joint_aux 10 / 100
+predict calibration history_joint_aux 20 / 100
+predict calibration history_joint_aux 30 / 100
+predict calibration history_joint_aux 40 / 100
+predict calibration history_joint_aux 50 / 100
+predict calibration history_joint_aux 60 / 100
+predict calibration history_joint_aux 70 / 100
+predict calibration history_joint_aux 80 / 100
+predict calibration history_joint_aux 90 / 100
+predict calibration history_joint_aux 100 / 100
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797005627.868747   79939 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797005628.840679   79939 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1797005630.038148   79939 util.cc:131] oneDNN supports DT_INT32 only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+predict threshold history_joint 10 / 100
+predict threshold history_joint 20 / 100
+predict threshold history_joint 30 / 100
+predict threshold history_joint 40 / 100
+predict threshold history_joint 50 / 100
+predict threshold history_joint 60 / 100
+predict threshold history_joint 70 / 100
+predict threshold history_joint 80 / 100
+predict threshold history_joint 90 / 100
+predict threshold history_joint 100 / 100
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797006004.065029   81121 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797006005.063959   81121 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1797006006.257916   81121 util.cc:131] oneDNN supports DT_INT32 only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+predict threshold history_joint_aux 10 / 100
+predict threshold history_joint_aux 20 / 100
+predict threshold history_joint_aux 30 / 100
+predict threshold history_joint_aux 40 / 100
+predict threshold history_joint_aux 50 / 100
+predict threshold history_joint_aux 60 / 100
+predict threshold history_joint_aux 70 / 100
+predict threshold history_joint_aux 80 / 100
+predict threshold history_joint_aux 90 / 100
+predict threshold history_joint_aux 100 / 100
+data final 25 / 300 positions 1559
+data final 50 / 300 positions 3156
+data final 75 / 300 positions 4704
+data final 100 / 300 positions 6286
+data final 125 / 300 positions 7886
+data final 150 / 300 positions 9476
+data final 175 / 300 positions 11005
+data final 200 / 300 positions 12605
+data final 225 / 300 positions 14147
+data final 250 / 300 positions 15747
+data final 275 / 300 positions 17332
+data final 300 / 300 positions 18932
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797006164.230127   81653 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797006165.225413   81653 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+predict final current 10 / 300
+predict final current 20 / 300
+predict final current 30 / 300
+predict final current 40 / 300
+predict final current 50 / 300
+predict final current 60 / 300
+predict final current 70 / 300
+predict final current 80 / 300
+predict final current 90 / 300
+predict final current 100 / 300
+predict final current 110 / 300
+predict final current 120 / 300
+predict final current 130 / 300
+predict final current 140 / 300
+predict final current 150 / 300
+predict final current 160 / 300
+predict final current 170 / 300
+predict final current 180 / 300
+predict final current 190 / 300
+predict final current 200 / 300
+predict final current 210 / 300
+predict final current 220 / 300
+predict final current 230 / 300
+predict final current 240 / 300
+predict final current 250 / 300
+predict final current 260 / 300
+predict final current 270 / 300
+predict final current 280 / 300
+predict final current 290 / 300
+predict final current 300 / 300
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797006986.498019   84219 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797006987.674086   84219 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+predict final counts_aux500 10 / 300
+predict final counts_aux500 20 / 300
+predict final counts_aux500 30 / 300
+predict final counts_aux500 40 / 300
+predict final counts_aux500 50 / 300
+predict final counts_aux500 60 / 300
+predict final counts_aux500 70 / 300
+predict final counts_aux500 80 / 300
+predict final counts_aux500 90 / 300
+predict final counts_aux500 100 / 300
+predict final counts_aux500 110 / 300
+predict final counts_aux500 120 / 300
+predict final counts_aux500 130 / 300
+predict final counts_aux500 140 / 300
+predict final counts_aux500 150 / 300
+predict final counts_aux500 160 / 300
+predict final counts_aux500 170 / 300
+predict final counts_aux500 180 / 300
+predict final counts_aux500 190 / 300
+predict final counts_aux500 200 / 300
+predict final counts_aux500 210 / 300
+predict final counts_aux500 220 / 300
+predict final counts_aux500 230 / 300
+predict final counts_aux500 240 / 300
+predict final counts_aux500 250 / 300
+predict final counts_aux500 260 / 300
+predict final counts_aux500 270 / 300
+predict final counts_aux500 280 / 300
+predict final counts_aux500 290 / 300
+predict final counts_aux500 300 / 300
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797007400.650978   85537 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797007401.622973   85537 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+predict final counts_aux 10 / 300
+predict final counts_aux 20 / 300
+predict final counts_aux 30 / 300
+predict final counts_aux 40 / 300
+predict final counts_aux 50 / 300
+predict final counts_aux 60 / 300
+predict final counts_aux 70 / 300
+predict final counts_aux 80 / 300
+predict final counts_aux 90 / 300
+predict final counts_aux 100 / 300
+predict final counts_aux 110 / 300
+predict final counts_aux 120 / 300
+predict final counts_aux 130 / 300
+predict final counts_aux 140 / 300
+predict final counts_aux 150 / 300
+predict final counts_aux 160 / 300
+predict final counts_aux 170 / 300
+predict final counts_aux 180 / 300
+predict final counts_aux 190 / 300
+predict final counts_aux 200 / 300
+predict final counts_aux 210 / 300
+predict final counts_aux 220 / 300
+predict final counts_aux 230 / 300
+predict final counts_aux 240 / 300
+predict final counts_aux 250 / 300
+predict final counts_aux 260 / 300
+predict final counts_aux 270 / 300
+predict final counts_aux 280 / 300
+predict final counts_aux 290 / 300
+predict final counts_aux 300 / 300
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797007816.770593   86858 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797007817.798077   86858 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1797007819.194804   86858 util.cc:131] oneDNN supports DT_INT32 only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+predict final history_joint 10 / 300
+predict final history_joint 20 / 300
+predict final history_joint 30 / 300
+predict final history_joint 40 / 300
+predict final history_joint 50 / 300
+predict final history_joint 60 / 300
+predict final history_joint 70 / 300
+predict final history_joint 80 / 300
+predict final history_joint 90 / 300
+predict final history_joint 100 / 300
+predict final history_joint 110 / 300
+predict final history_joint 120 / 300
+predict final history_joint 130 / 300
+predict final history_joint 140 / 300
+predict final history_joint 150 / 300
+predict final history_joint 160 / 300
+predict final history_joint 170 / 300
+predict final history_joint 180 / 300
+predict final history_joint 190 / 300
+predict final history_joint 200 / 300
+predict final history_joint 210 / 300
+predict final history_joint 220 / 300
+predict final history_joint 230 / 300
+predict final history_joint 240 / 300
+predict final history_joint 250 / 300
+predict final history_joint 260 / 300
+predict final history_joint 270 / 300
+predict final history_joint 280 / 300
+predict final history_joint 290 / 300
+predict final history_joint 300 / 300
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797008929.071024   90359 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797008930.069527   90359 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1797008931.300066   90359 util.cc:131] oneDNN supports DT_INT32 only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+predict final history_joint_aux 10 / 300
+predict final history_joint_aux 20 / 300
+predict final history_joint_aux 30 / 300
+predict final history_joint_aux 40 / 300
+predict final history_joint_aux 50 / 300
+predict final history_joint_aux 60 / 300
+predict final history_joint_aux 70 / 300
+predict final history_joint_aux 80 / 300
+predict final history_joint_aux 90 / 300
+predict final history_joint_aux 100 / 300
+predict final history_joint_aux 110 / 300
+predict final history_joint_aux 120 / 300
+predict final history_joint_aux 130 / 300
+predict final history_joint_aux 140 / 300
+predict final history_joint_aux 150 / 300
+predict final history_joint_aux 160 / 300
+predict final history_joint_aux 170 / 300
+predict final history_joint_aux 180 / 300
+predict final history_joint_aux 190 / 300
+predict final history_joint_aux 200 / 300
+predict final history_joint_aux 210 / 300
+predict final history_joint_aux 220 / 300
+predict final history_joint_aux 230 / 300
+predict final history_joint_aux 240 / 300
+predict final history_joint_aux 250 / 300
+predict final history_joint_aux 260 / 300
+predict final history_joint_aux 270 / 300
+predict final history_joint_aux 280 / 300
+predict final history_joint_aux 290 / 300
+predict final history_joint_aux 300 / 300
+analyzed current match {'value': 5.769173885484894, 'ci95': [5.735693021168404, 5.803047993947235]}
+analyzed counts_aux500 match {'value': 5.580938798506937, 'ci95': [5.547539480995653, 5.614358487992595]}
+analyzed counts_aux match {'value': 5.759226001831115, 'ci95': [5.724620490410099, 5.794002291483179]}
+analyzed history_joint match {'value': 5.864022114233396, 'ci95': [5.828913348587604, 5.89961773628835]}
+analyzed history_joint_aux match {'value': 5.770670469751391, 'ci95': [5.736553439879037, 5.804733705478249]}
+Comparison complete: /home/p-user/WSL/AI-0810/tenhou_data/experiments/history_joint2000/比較結果.txt

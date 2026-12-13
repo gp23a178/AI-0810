@@ -1,0 +1,43 @@
+{
+  "name": "小型100・手出し起点特徴",
+  "variant": "small_behavior",
+  "parameters": 112222,
+  "training_games": 100,
+  "training_positions": 3200,
+  "pretrained_backbone_games": 0,
+  "epochs": 5,
+  "best_epoch": 2,
+  "development_nll": 0.6946200132369995,
+  "training_seconds": 1.887539971999999,
+  "weights_sha256": "f24c6b38b1b6c66220ca5cf95619f6489c282628b265e072d537c03a62ab02e2",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7054659366607666,
+      "development_nll": 0.6952841281890869
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.685623996257782,
+      "development_nll": 0.6946200132369995
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.668064889907837,
+      "development_nll": 0.6980212926864624
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6475532007217407,
+      "development_nll": 0.7056843042373657
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6287703466415405,
+      "development_nll": 0.7096588611602783
+    }
+  ],
+  "export_parity": true,
+  "inference_uses_true_hands": false,
+  "normalization_train_only": true
+}

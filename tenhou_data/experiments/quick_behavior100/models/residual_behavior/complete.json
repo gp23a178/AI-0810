@@ -1,0 +1,93 @@
+{
+  "name": "履歴固定＋手出し起点補正100",
+  "variant": "residual_behavior",
+  "parameters": 1477,
+  "training_games": 100,
+  "training_positions": 3200,
+  "pretrained_backbone_games": 2000,
+  "epochs": 15,
+  "best_epoch": 15,
+  "development_nll": 0.6634899377822876,
+  "training_seconds": 6.790410694000002,
+  "weights_sha256": "524ad380f807f3458b49093fd30c21fffa708af5ae5cf6313e591e9096b84035",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6697626376152038,
+      "development_nll": 0.6652734875679016
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6692620706558228,
+      "development_nll": 0.6648643612861633
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6688149070739746,
+      "development_nll": 0.664503812789917
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6684085655212403,
+      "development_nll": 0.6641605496406555
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6681468963623047,
+      "development_nll": 0.6639782190322876
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6679843521118164,
+      "development_nll": 0.6639320850372314
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6679746079444885,
+      "development_nll": 0.6637831926345825
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6677932596206665,
+      "development_nll": 0.6637365818023682
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6677030396461486,
+      "development_nll": 0.6636640429496765
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6676458191871643,
+      "development_nll": 0.6637064218521118
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.6675880360603332,
+      "development_nll": 0.6636227965354919
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.6675011134147644,
+      "development_nll": 0.663546621799469
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.667434253692627,
+      "development_nll": 0.6635168790817261
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.6673871111869812,
+      "development_nll": 0.6635037660598755
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.6673262166976929,
+      "development_nll": 0.6634899377822876
+    }
+  ],
+  "export_parity": true,
+  "inference_uses_true_hands": false,
+  "normalization_train_only": true
+}

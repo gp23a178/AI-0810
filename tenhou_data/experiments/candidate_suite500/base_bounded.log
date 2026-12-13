@@ -1,0 +1,114 @@
+
+--- memory bounded run ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796555853.389074    1883 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796555855.622993    1883 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Fit base independent heads 7 rows 6293604 steps 49169
+Epoch 1/12
+
+--- memory bounded run ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796555921.132573    2197 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796555922.145430    2197 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Fit base independent heads 7 rows 6293604 steps 49169
+Epoch 1/12
+
+--- memory bounded run ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796556030.532453    2658 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796556031.566759    2658 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Fit base independent heads 7 rows 6293604 steps 49169
+Epoch 1/12
+
+--- memory bounded run ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796556541.147783    5244 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796556542.150107    5244 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Fit base independent heads 7 rows 6293604 steps 49169
+Epoch 1/12
+
+--- memory bounded run ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796556599.601763    5578 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796556600.702711    5578 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Fit base independent heads 7 rows 6293604 steps 49169
+Epoch 1/12
+Durable base 1 /12 seconds 1571.4
+49169/49169 - 1571s - 32ms/step - control_accuracy: 0.7073 - control_loss: 0.6985 - control_nll: 0.6985 - history_accuracy: 0.7074 - history_loss: 0.6953 - history_nll: 0.6953 - history_tail_accuracy: 0.7074 - history_tail_loss: 0.7342 - history_tail_nll: 0.6953 - loss: 4.9711 - rare_accuracy: 0.7088 - rare_loss: 0.7024 - rare_nll: 0.7024 - suit_accuracy: 0.7072 - suit_loss: 0.6990 - suit_nll: 0.6990 - tail_accuracy: 0.7073 - tail_loss: 0.7376 - tail_nll: 0.6985 - wide_accuracy: 0.7086 - wide_loss: 0.6896 - wide_nll: 0.6896
+Epoch 2/12
+
+--- memory bounded run ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796605404.775558    2981 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796605408.472284    2981 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Resume base 1
+Fit base independent heads 7 rows 6293604 steps 49169
+Epoch 2/12
+Durable base 2 /12 seconds 1025.5
+49169/49169 - 1026s - 21ms/step - control_accuracy: 0.7074 - control_loss: 0.6971 - control_nll: 0.6971 - history_accuracy: 0.7076 - history_loss: 0.6940 - history_nll: 0.6940 - history_tail_accuracy: 0.7076 - history_tail_loss: 0.7327 - history_tail_nll: 0.6939 - loss: 4.9616 - rare_accuracy: 0.7090 - rare_loss: 0.7009 - rare_nll: 0.7009 - suit_accuracy: 0.7073 - suit_loss: 0.6978 - suit_nll: 0.6978 - tail_accuracy: 0.7075 - tail_loss: 0.7359 - tail_nll: 0.6970 - wide_accuracy: 0.7091 - wide_loss: 0.6865 - wide_nll: 0.6865
+Epoch 3/12
+
+--- memory bounded run ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796606812.705080    6925 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796606815.545901    6925 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Resume base 2
+Fit base independent heads 7 rows 6293604 steps 49169
+Epoch 3/12
+Durable base 3 /12 seconds 687.4
+49169/49169 - 687s - 14ms/step - control_accuracy: 0.7075 - control_loss: 0.6964 - control_nll: 0.6964 - history_accuracy: 0.7076 - history_loss: 0.6937 - history_nll: 0.6937 - history_tail_accuracy: 0.7077 - history_tail_loss: 0.7324 - history_tail_nll: 0.6935 - loss: 4.9593 - rare_accuracy: 0.7090 - rare_loss: 0.7001 - rare_nll: 0.7001 - suit_accuracy: 0.7074 - suit_loss: 0.6971 - suit_nll: 0.6971 - tail_accuracy: 0.7075 - tail_loss: 0.7353 - tail_nll: 0.6964 - wide_accuracy: 0.7091 - wide_loss: 0.6863 - wide_nll: 0.6863
+Epoch 4/12
+Durable base 4 /12 seconds 674.8
+49169/49169 - 675s - 14ms/step - control_accuracy: 0.7075 - control_loss: 0.6963 - control_nll: 0.6963 - history_accuracy: 0.7077 - history_loss: 0.6935 - history_nll: 0.6935 - history_tail_accuracy: 0.7077 - history_tail_loss: 0.7323 - history_tail_nll: 0.6935 - loss: 4.9586 - rare_accuracy: 0.7091 - rare_loss: 0.6997 - rare_nll: 0.6997 - suit_accuracy: 0.7074 - suit_loss: 0.6969 - suit_nll: 0.6969 - tail_accuracy: 0.7075 - tail_loss: 0.7352 - tail_nll: 0.6963 - wide_accuracy: 0.7091 - wide_loss: 0.6863 - wide_nll: 0.6863
+Epoch 5/12
+Durable base 5 /12 seconds 673.5
+49169/49169 - 674s - 14ms/step - control_accuracy: 0.7075 - control_loss: 0.6963 - control_nll: 0.6963 - history_accuracy: 0.7077 - history_loss: 0.6934 - history_nll: 0.6934 - history_tail_accuracy: 0.7077 - history_tail_loss: 0.7322 - history_tail_nll: 0.6934 - loss: 4.9581 - rare_accuracy: 0.7091 - rare_loss: 0.6992 - rare_nll: 0.6992 - suit_accuracy: 0.7074 - suit_loss: 0.6969 - suit_nll: 0.6969 - tail_accuracy: 0.7076 - tail_loss: 0.7352 - tail_nll: 0.6962 - wide_accuracy: 0.7091 - wide_loss: 0.6862 - wide_nll: 0.6862
+Epoch 6/12
+Durable base 6 /12 seconds 682.9
+49169/49169 - 683s - 14ms/step - control_accuracy: 0.7075 - control_loss: 0.6963 - control_nll: 0.6963 - history_accuracy: 0.7077 - history_loss: 0.6934 - history_nll: 0.6934 - history_tail_accuracy: 0.7077 - history_tail_loss: 0.7322 - history_tail_nll: 0.6934 - loss: 4.9578 - rare_accuracy: 0.7091 - rare_loss: 0.6990 - rare_nll: 0.6990 - suit_accuracy: 0.7074 - suit_loss: 0.6969 - suit_nll: 0.6969 - tail_accuracy: 0.7076 - tail_loss: 0.7352 - tail_nll: 0.6962 - wide_accuracy: 0.7091 - wide_loss: 0.6861 - wide_nll: 0.6861
+Epoch 7/12
+Durable base 7 /12 seconds 631.9
+49169/49169 - 632s - 13ms/step - control_accuracy: 0.7075 - control_loss: 0.6963 - control_nll: 0.6963 - history_accuracy: 0.7077 - history_loss: 0.6934 - history_nll: 0.6934 - history_tail_accuracy: 0.7077 - history_tail_loss: 0.7322 - history_tail_nll: 0.6933 - loss: 4.9574 - rare_accuracy: 0.7091 - rare_loss: 0.6989 - rare_nll: 0.6989 - suit_accuracy: 0.7074 - suit_loss: 0.6967 - suit_nll: 0.6967 - tail_accuracy: 0.7076 - tail_loss: 0.7351 - tail_nll: 0.6962 - wide_accuracy: 0.7091 - wide_loss: 0.6860 - wide_nll: 0.6860
+Epoch 8/12
+Durable base 8 /12 seconds 322.5
+49169/49169 - 322s - 7ms/step - control_accuracy: 0.7075 - control_loss: 0.6962 - control_nll: 0.6962 - history_accuracy: 0.7077 - history_loss: 0.6934 - history_nll: 0.6934 - history_tail_accuracy: 0.7077 - history_tail_loss: 0.7322 - history_tail_nll: 0.6933 - loss: 4.9573 - rare_accuracy: 0.7092 - rare_loss: 0.6988 - rare_nll: 0.6988 - suit_accuracy: 0.7074 - suit_loss: 0.6967 - suit_nll: 0.6967 - tail_accuracy: 0.7075 - tail_loss: 0.7351 - tail_nll: 0.6962 - wide_accuracy: 0.7091 - wide_loss: 0.6860 - wide_nll: 0.6860
+Epoch 9/12
+Durable base 9 /12 seconds 323.1
+49169/49169 - 323s - 7ms/step - control_accuracy: 0.7075 - control_loss: 0.6962 - control_nll: 0.6962 - history_accuracy: 0.7077 - history_loss: 0.6933 - history_nll: 0.6933 - history_tail_accuracy: 0.7077 - history_tail_loss: 0.7321 - history_tail_nll: 0.6933 - loss: 4.9571 - rare_accuracy: 0.7091 - rare_loss: 0.6988 - rare_nll: 0.6988 - suit_accuracy: 0.7074 - suit_loss: 0.6966 - suit_nll: 0.6966 - tail_accuracy: 0.7076 - tail_loss: 0.7351 - tail_nll: 0.6962 - wide_accuracy: 0.7091 - wide_loss: 0.6859 - wide_nll: 0.6859
+Epoch 10/12
+Durable base 10 /12 seconds 325.5
+49169/49169 - 326s - 7ms/step - control_accuracy: 0.7075 - control_loss: 0.6962 - control_nll: 0.6962 - history_accuracy: 0.7077 - history_loss: 0.6933 - history_nll: 0.6933 - history_tail_accuracy: 0.7077 - history_tail_loss: 0.7321 - history_tail_nll: 0.6933 - loss: 4.9570 - rare_accuracy: 0.7092 - rare_loss: 0.6988 - rare_nll: 0.6988 - suit_accuracy: 0.7074 - suit_loss: 0.6966 - suit_nll: 0.6966 - tail_accuracy: 0.7075 - tail_loss: 0.7351 - tail_nll: 0.6962 - wide_accuracy: 0.7091 - wide_loss: 0.6859 - wide_nll: 0.6859
+Epoch 11/12
+Durable base 11 /12 seconds 336.5
+49169/49169 - 336s - 7ms/step - control_accuracy: 0.7075 - control_loss: 0.6962 - control_nll: 0.6962 - history_accuracy: 0.7077 - history_loss: 0.6933 - history_nll: 0.6933 - history_tail_accuracy: 0.7077 - history_tail_loss: 0.7321 - history_tail_nll: 0.6933 - loss: 4.9570 - rare_accuracy: 0.7091 - rare_loss: 0.6988 - rare_nll: 0.6988 - suit_accuracy: 0.7075 - suit_loss: 0.6966 - suit_nll: 0.6966 - tail_accuracy: 0.7075 - tail_loss: 0.7351 - tail_nll: 0.6961 - wide_accuracy: 0.7091 - wide_loss: 0.6859 - wide_nll: 0.6859
+Epoch 12/12
+Durable base 12 /12 seconds 336.6
+49169/49169 - 337s - 7ms/step - control_accuracy: 0.7075 - control_loss: 0.6962 - control_nll: 0.6962 - history_accuracy: 0.7077 - history_loss: 0.6933 - history_nll: 0.6933 - history_tail_accuracy: 0.7077 - history_tail_loss: 0.7321 - history_tail_nll: 0.6933 - loss: 4.9569 - rare_accuracy: 0.7092 - rare_loss: 0.6988 - rare_nll: 0.6988 - suit_accuracy: 0.7075 - suit_loss: 0.6965 - suit_nll: 0.6965 - tail_accuracy: 0.7075 - tail_loss: 0.7351 - tail_nll: 0.6961 - wide_accuracy: 0.7091 - wide_loss: 0.6859 - wide_nll: 0.6859
+Exported raw control
+Exported raw history
+Exported raw tail
+Exported raw wide
+Exported raw rare
+Exported raw suit
+Exported raw history_tail
+
+--- memory bounded run ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796612006.147496   18831 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796612007.489687   18831 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+base already exported
+
+--- memory bounded run ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796612462.657891   20082 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796612465.503983   20082 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+base already exported

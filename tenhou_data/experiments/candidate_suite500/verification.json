@@ -1,0 +1,108 @@
+{
+  "complete": true,
+  "research_models": 15,
+  "base_candidates": 7,
+  "ensemble": 1,
+  "base_games": 500,
+  "calibration_games": 100,
+  "development_games": 100,
+  "untouched_final_games": 100,
+  "reference_models_unchanged": true,
+  "gui_engine_and_default_unchanged": true,
+  "training_states": {
+    "base": {
+      "epochs": 12,
+      "optimizer_steps": 590028
+    },
+    "calibration": {
+      "epochs": 12,
+      "optimizer_steps": 117456
+    }
+  },
+  "models": [
+    {
+      "stage": "raw",
+      "name": "control",
+      "weights": "6f3a310a08ee8494e18b27bb45813be6287871edadd819a6884737591a6966c4"
+    },
+    {
+      "stage": "raw",
+      "name": "history",
+      "weights": "abba3e06dafb04726baea13ad9128a01ba0742d83fe5ca53113818247e71f383"
+    },
+    {
+      "stage": "raw",
+      "name": "tail",
+      "weights": "5614537eafafef627cbd510488091e7cab912a356e4bf2ac9d203aa68bea40a0"
+    },
+    {
+      "stage": "raw",
+      "name": "wide",
+      "weights": "15754eac4242ff5c4f9600c9d57c8b91fcbeb4307d3bd25478ed42989313f4b2"
+    },
+    {
+      "stage": "raw",
+      "name": "rare",
+      "weights": "7088083147b2d087646632021eb6c0afcf01efe7b565acd5612beae17a994fb9"
+    },
+    {
+      "stage": "raw",
+      "name": "suit",
+      "weights": "8a22dc7cc17c631633af17244d5db558fa2822cc9203d2f2962bb305dc7bb0b1"
+    },
+    {
+      "stage": "raw",
+      "name": "history_tail",
+      "weights": "15d71226d2c5cf59c7d045b0f9a214bee0daa3beb67cb3028839602174a2fb2e"
+    },
+    {
+      "stage": "calibrated",
+      "name": "control",
+      "weights": "5e20a581b98bb2143d90f2201d5f94ef3cb5139c1f01836cdb617ffbc2b8ce9b"
+    },
+    {
+      "stage": "calibrated",
+      "name": "history",
+      "weights": "d544f9f19c5853f91d8e759b975c8ea53152ab1cd5abb11af701b550b5e0d97a"
+    },
+    {
+      "stage": "calibrated",
+      "name": "tail",
+      "weights": "fa16234e880cb740734ec4ceca5b9e4c148e8f1e8e25f04c2232036c87d83c9d"
+    },
+    {
+      "stage": "calibrated",
+      "name": "wide",
+      "weights": "f1c5aa1b3b12b1e0489307d96d4938ff265897dadd6c31c18afabd5c0d19e862"
+    },
+    {
+      "stage": "calibrated",
+      "name": "rare",
+      "weights": "ef91c8d0f4f80aad6cda24ca38d9e27c0295a5cbdf5e832b656994374597d934"
+    },
+    {
+      "stage": "calibrated",
+      "name": "suit",
+      "weights": "c49f6ad8cfd67bc9b7fe0ecff2812a2e107b871241b32cbec650d7edc93846cf"
+    },
+    {
+      "stage": "calibrated",
+      "name": "history_tail",
+      "weights": "526f2fb76f149b771dd55256b6ca1006119f20a51ee466cdbe14a18440fbc4c7"
+    },
+    {
+      "stage": "calibrated",
+      "name": "ensemble",
+      "weights": "5f921e80114f62e4dc75b4fe3595c38cc0f52e970d18ad951c32ecfc2cadced7"
+    }
+  ],
+  "source_snapshots_verified": true,
+  "probability_masks_and_allocations_verified": true,
+  "final_records": 100,
+  "development_records": 100,
+  "candidate_tests": 9,
+  "core_tests": 22,
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "d_drive_free_bytes": 10312237056
+}

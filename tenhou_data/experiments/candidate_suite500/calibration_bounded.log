@@ -1,0 +1,67 @@
+
+--- memory bounded run ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796611880.467532   18455 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796611881.613693   18455 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Fit calibration independent heads 7 rows 1252776 steps 9788
+Epoch 1/12
+
+--- memory bounded run ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796612013.366661   18894 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796612014.598773   18894 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Fit calibration independent heads 7 rows 1252776 steps 9788
+Epoch 1/12
+Durable calibration 1 /12 seconds 244.7
+9788/9788 - 245s - 25ms/step - control_loss: 0.6828 - control_nll: 0.6828 - history_loss: 0.6824 - history_nll: 0.6824 - history_tail_loss: 0.6821 - history_tail_nll: 0.6821 - loss: 4.7799 - rare_loss: 0.6835 - rare_nll: 0.6835 - suit_loss: 0.6830 - suit_nll: 0.6830 - tail_loss: 0.6828 - tail_nll: 0.6828 - wide_loss: 0.6810 - wide_nll: 0.6810
+Epoch 2/12
+
+--- memory bounded run ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796612471.252064   20151 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796612472.349990   20151 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Resume calibration 1
+Fit calibration independent heads 7 rows 1252776 steps 9788
+Epoch 2/12
+Durable calibration 2 /12 seconds 253.9
+9788/9788 - 254s - 26ms/step - control_loss: 0.6816 - control_nll: 0.6816 - history_loss: 0.6815 - history_nll: 0.6815 - history_tail_loss: 0.6812 - history_tail_nll: 0.6812 - loss: 4.7744 - rare_loss: 0.6824 - rare_nll: 0.6824 - suit_loss: 0.6819 - suit_nll: 0.6819 - tail_loss: 0.6817 - tail_nll: 0.6817 - wide_loss: 0.6805 - wide_nll: 0.6805
+Epoch 3/12
+Durable calibration 3 /12 seconds 244.9
+9788/9788 - 245s - 25ms/step - control_loss: 0.6816 - control_nll: 0.6816 - history_loss: 0.6815 - history_nll: 0.6815 - history_tail_loss: 0.6811 - history_tail_nll: 0.6811 - loss: 4.7743 - rare_loss: 0.6824 - rare_nll: 0.6824 - suit_loss: 0.6819 - suit_nll: 0.6818 - tail_loss: 0.6816 - tail_nll: 0.6816 - wide_loss: 0.6805 - wide_nll: 0.6805
+Epoch 4/12
+Durable calibration 4 /12 seconds 245.0
+9788/9788 - 245s - 25ms/step - control_loss: 0.6816 - control_nll: 0.6816 - history_loss: 0.6815 - history_nll: 0.6815 - history_tail_loss: 0.6811 - history_tail_nll: 0.6811 - loss: 4.7743 - rare_loss: 0.6823 - rare_nll: 0.6823 - suit_loss: 0.6818 - suit_nll: 0.6818 - tail_loss: 0.6816 - tail_nll: 0.6816 - wide_loss: 0.6805 - wide_nll: 0.6805
+Epoch 5/12
+Durable calibration 5 /12 seconds 244.1
+9788/9788 - 244s - 25ms/step - control_loss: 0.6816 - control_nll: 0.6816 - history_loss: 0.6815 - history_nll: 0.6815 - history_tail_loss: 0.6811 - history_tail_nll: 0.6811 - loss: 4.7742 - rare_loss: 0.6823 - rare_nll: 0.6823 - suit_loss: 0.6818 - suit_nll: 0.6818 - tail_loss: 0.6816 - tail_nll: 0.6816 - wide_loss: 0.6805 - wide_nll: 0.6805
+Epoch 6/12
+Durable calibration 6 /12 seconds 246.3
+9788/9788 - 246s - 25ms/step - control_loss: 0.6815 - control_nll: 0.6815 - history_loss: 0.6815 - history_nll: 0.6815 - history_tail_loss: 0.6811 - history_tail_nll: 0.6811 - loss: 4.7742 - rare_loss: 0.6823 - rare_nll: 0.6823 - suit_loss: 0.6818 - suit_nll: 0.6818 - tail_loss: 0.6816 - tail_nll: 0.6816 - wide_loss: 0.6805 - wide_nll: 0.6805
+Epoch 7/12
+Durable calibration 7 /12 seconds 256.7
+9788/9788 - 257s - 26ms/step - control_loss: 0.6815 - control_nll: 0.6815 - history_loss: 0.6815 - history_nll: 0.6815 - history_tail_loss: 0.6811 - history_tail_nll: 0.6811 - loss: 4.7742 - rare_loss: 0.6823 - rare_nll: 0.6823 - suit_loss: 0.6818 - suit_nll: 0.6818 - tail_loss: 0.6816 - tail_nll: 0.6816 - wide_loss: 0.6805 - wide_nll: 0.6805
+Epoch 8/12
+Durable calibration 8 /12 seconds 246.3
+9788/9788 - 246s - 25ms/step - control_loss: 0.6815 - control_nll: 0.6815 - history_loss: 0.6815 - history_nll: 0.6815 - history_tail_loss: 0.6811 - history_tail_nll: 0.6811 - loss: 4.7742 - rare_loss: 0.6823 - rare_nll: 0.6823 - suit_loss: 0.6818 - suit_nll: 0.6818 - tail_loss: 0.6816 - tail_nll: 0.6816 - wide_loss: 0.6805 - wide_nll: 0.6805
+Epoch 9/12
+Durable calibration 9 /12 seconds 245.3
+9788/9788 - 245s - 25ms/step - control_loss: 0.6815 - control_nll: 0.6815 - history_loss: 0.6815 - history_nll: 0.6815 - history_tail_loss: 0.6811 - history_tail_nll: 0.6811 - loss: 4.7742 - rare_loss: 0.6823 - rare_nll: 0.6823 - suit_loss: 0.6818 - suit_nll: 0.6818 - tail_loss: 0.6816 - tail_nll: 0.6816 - wide_loss: 0.6805 - wide_nll: 0.6805
+Epoch 10/12
+Durable calibration 10 /12 seconds 245.0
+9788/9788 - 245s - 25ms/step - control_loss: 0.6815 - control_nll: 0.6815 - history_loss: 0.6814 - history_nll: 0.6814 - history_tail_loss: 0.6811 - history_tail_nll: 0.6811 - loss: 4.7742 - rare_loss: 0.6823 - rare_nll: 0.6823 - suit_loss: 0.6818 - suit_nll: 0.6818 - tail_loss: 0.6816 - tail_nll: 0.6816 - wide_loss: 0.6805 - wide_nll: 0.6805
+Epoch 11/12
+Durable calibration 11 /12 seconds 258.5
+9788/9788 - 258s - 26ms/step - control_loss: 0.6815 - control_nll: 0.6815 - history_loss: 0.6814 - history_nll: 0.6814 - history_tail_loss: 0.6811 - history_tail_nll: 0.6811 - loss: 4.7742 - rare_loss: 0.6823 - rare_nll: 0.6823 - suit_loss: 0.6818 - suit_nll: 0.6818 - tail_loss: 0.6816 - tail_nll: 0.6816 - wide_loss: 0.6805 - wide_nll: 0.6805
+Epoch 12/12
+Durable calibration 12 /12 seconds 256.4
+9788/9788 - 256s - 26ms/step - control_loss: 0.6815 - control_nll: 0.6815 - history_loss: 0.6814 - history_nll: 0.6814 - history_tail_loss: 0.6811 - history_tail_nll: 0.6811 - loss: 4.7742 - rare_loss: 0.6823 - rare_nll: 0.6823 - suit_loss: 0.6818 - suit_nll: 0.6818 - tail_loss: 0.6816 - tail_nll: 0.6816 - wide_loss: 0.6805 - wide_nll: 0.6805
+Exported calibrated control
+Exported calibrated history
+Exported calibrated tail
+Exported calibrated wide
+Exported calibrated rare
+Exported calibrated suit
+Exported calibrated history_tail

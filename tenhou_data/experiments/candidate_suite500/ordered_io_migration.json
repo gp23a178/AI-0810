@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "original_train_sha256": "546f2f8133356fc4a07cf145e13a3572f7fb5085ad4afe556000f698a461080d",
+  "updated_train_sha256": "ddd8afda56152326afd02304e0cfe8f111a2c9a19d252410ebcad7888747b5f8",
+  "accepted_epochs_before_migration": 1,
+  "optimizer_steps_before_migration": 49169,
+  "checkpoint_sha256": "de585d01c8f42ccdadc3a9a4254ffee51bda4bdb56d828377c51ebc270649526",
+  "unchanged_functions": [
+    "options",
+    "pack",
+    "calibration_data",
+    "source_config",
+    "load_joint",
+    "fixed",
+    "main"
+  ],
+  "model_fit_call_unchanged": true,
+  "models_features_and_recipe_sources_unchanged": true,
+  "stream_equivalence_tests_passed": 9,
+  "cache_verification_sha256": "5527acd1326322d2572dc0dce2111cc187c303a4959ec61920760f0ef7e8a196",
+  "note": "Only storage access changes. Common case sequence and rare sample sequence remain identical. Incomplete epoch2 is discarded; resume completed epoch1. Shuffle/dropout sequence after resumption need not be bit-identical to uninterrupted execution."
+}

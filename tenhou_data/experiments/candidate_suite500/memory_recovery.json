@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "feature_source_before": "d0b90dc65a3343161cc4d9d7b86526a37e54192d55b53b018e93ec45e51a78a9",
+  "feature_source_after": "dee33c4c255a8549da70bd7598c906dd7af61ac9e30d4b7fc6aad70cf1fbb109",
+  "same_feature_formulas": [
+    "summaries",
+    "history_rows",
+    "color_indices"
+  ],
+  "regenerated_sample_games": 9,
+  "steps_per_execution_before": 32,
+  "steps_per_execution_after": 1,
+  "training_updates_before_recovery": 0,
+  "reason": "Bound file/mmap cache residency and avoid compiling a 32-step multi-network execution graph. No data split, feature formula or loss recipe changed."
+}

@@ -1,0 +1,43 @@
+{
+  "complete": true,
+  "train_development_test_disjoint": true,
+  "excluded_prior_games": 4008,
+  "prior_xml_payloads_checked": 4008,
+  "fresh_test_games": 100,
+  "fresh_labels_created_after_selection": true,
+  "test_positions": 3200,
+  "models": {
+    "small_static": {
+      "export_valid": true,
+      "teacher_not_in_signature": true,
+      "weights_unchanged": true
+    },
+    "small_behavior": {
+      "export_valid": true,
+      "teacher_not_in_signature": true,
+      "weights_unchanged": true
+    },
+    "residual_static": {
+      "export_valid": true,
+      "teacher_not_in_signature": true,
+      "weights_unchanged": true
+    },
+    "residual_behavior": {
+      "export_valid": true,
+      "teacher_not_in_signature": true,
+      "weights_unchanged": true
+    }
+  },
+  "standalone_models_do_not_use_pretrained_probabilities": true,
+  "static_models_ignore_behavior_features": true,
+  "opponent_hidden_draws_masked": true,
+  "behavior_ignores_hidden_draw_content": true,
+  "physical_allocations_valid": true,
+  "production_unchanged": true,
+  "prior_study_unchanged": true,
+  "training_seed": 2026121203,
+  "test_replay_seed": 2026120901,
+  "numpy": "2.5.3",
+  "tensorflow": "2.21.0",
+  "notes": "Training and new game-selection seed differs from the reused chronological replay sampler seed; all compared models share the same test views."
+}

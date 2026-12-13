@@ -1,0 +1,405 @@
+{
+  "complete": true,
+  "data_files": 2700,
+  "prediction_files": 2500,
+  "protocol_sha256": "7f9e772104cd75861c9a6a3dfa8fc9f143b96fa73ad1285a32a07f39a11d1860",
+  "report_sha256": "98a4a8c6f803ada3671f3352cb13363f4ab197fa92dc00a59547120e443d3506",
+  "final_created_after_selection": true,
+  "production_unchanged": true,
+  "sources_unchanged": true,
+  "distributions_finite_and_normalized": true,
+  "generated_points_physically_valid": true,
+  "no_partial_files": true,
+  "riichi_sample_support": {
+    "current": {
+      "any_riichi": {
+        "numerator": 0,
+        "denominator": 401,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "game_all_success": {
+          "successes": 0,
+          "games": 207,
+          "ci95": [
+            0.0,
+            0.017662824536213484
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "one_riichi": {
+        "numerator": 0,
+        "denominator": 367,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "game_all_success": {
+          "successes": 0,
+          "games": 200,
+          "ci95": [
+            0.0,
+            0.018275340355136227
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "multiple_riichi": {
+        "numerator": 0,
+        "denominator": 34,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "game_all_success": {
+          "successes": 0,
+          "games": 30,
+          "ci95": [
+            0.0,
+            0.11570330822202779
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "no_riichi": {
+        "numerator": 1999,
+        "denominator": 1999,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "game_all_success": {
+          "successes": 300,
+          "games": 300,
+          "ci95": [
+            0.9877790253057065,
+            1.0
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      }
+    },
+    "counts_aux500": {
+      "any_riichi": {
+        "numerator": 0,
+        "denominator": 401,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "game_all_success": {
+          "successes": 0,
+          "games": 207,
+          "ci95": [
+            0.0,
+            0.017662824536213484
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "one_riichi": {
+        "numerator": 0,
+        "denominator": 367,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "game_all_success": {
+          "successes": 0,
+          "games": 200,
+          "ci95": [
+            0.0,
+            0.018275340355136227
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "multiple_riichi": {
+        "numerator": 0,
+        "denominator": 34,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "game_all_success": {
+          "successes": 0,
+          "games": 30,
+          "ci95": [
+            0.0,
+            0.11570330822202779
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "no_riichi": {
+        "numerator": 1999,
+        "denominator": 1999,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "game_all_success": {
+          "successes": 300,
+          "games": 300,
+          "ci95": [
+            0.9877790253057065,
+            1.0
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      }
+    },
+    "counts_aux": {
+      "any_riichi": {
+        "numerator": 0,
+        "denominator": 401,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "game_all_success": {
+          "successes": 0,
+          "games": 207,
+          "ci95": [
+            0.0,
+            0.017662824536213484
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "one_riichi": {
+        "numerator": 0,
+        "denominator": 367,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "game_all_success": {
+          "successes": 0,
+          "games": 200,
+          "ci95": [
+            0.0,
+            0.018275340355136227
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "multiple_riichi": {
+        "numerator": 0,
+        "denominator": 34,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "game_all_success": {
+          "successes": 0,
+          "games": 30,
+          "ci95": [
+            0.0,
+            0.11570330822202779
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "no_riichi": {
+        "numerator": 1999,
+        "denominator": 1999,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "game_all_success": {
+          "successes": 300,
+          "games": 300,
+          "ci95": [
+            0.9877790253057065,
+            1.0
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      }
+    },
+    "history_joint": {
+      "any_riichi": {
+        "numerator": 401,
+        "denominator": 401,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "game_all_success": {
+          "successes": 207,
+          "games": 207,
+          "ci95": [
+            0.9823371754637865,
+            1.0
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "one_riichi": {
+        "numerator": 367,
+        "denominator": 367,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "game_all_success": {
+          "successes": 200,
+          "games": 200,
+          "ci95": [
+            0.9817246596448638,
+            1.0
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "multiple_riichi": {
+        "numerator": 34,
+        "denominator": 34,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "game_all_success": {
+          "successes": 30,
+          "games": 30,
+          "ci95": [
+            0.8842966917779722,
+            1.0
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "no_riichi": {
+        "numerator": 1999,
+        "denominator": 1999,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "game_all_success": {
+          "successes": 300,
+          "games": 300,
+          "ci95": [
+            0.9877790253057065,
+            1.0
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      }
+    },
+    "history_joint_aux": {
+      "any_riichi": {
+        "numerator": 401,
+        "denominator": 401,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "game_all_success": {
+          "successes": 207,
+          "games": 207,
+          "ci95": [
+            0.9823371754637865,
+            1.0
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "one_riichi": {
+        "numerator": 367,
+        "denominator": 367,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "game_all_success": {
+          "successes": 200,
+          "games": 200,
+          "ci95": [
+            0.9817246596448638,
+            1.0
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "multiple_riichi": {
+        "numerator": 34,
+        "denominator": 34,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "game_all_success": {
+          "successes": 30,
+          "games": 30,
+          "ci95": [
+            0.8842966917779722,
+            1.0
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      },
+      "no_riichi": {
+        "numerator": 1999,
+        "denominator": 1999,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "game_all_success": {
+          "successes": 300,
+          "games": 300,
+          "ci95": [
+            0.9877790253057065,
+            1.0
+          ],
+          "estimand": "all selected positions in a game satisfy sampling support",
+          "method": "exact binomial for all/zero successes; Wilson otherwise"
+        }
+      }
+    }
+  }
+}

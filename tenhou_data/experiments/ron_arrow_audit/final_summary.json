@@ -1,0 +1,5340 @@
+{
+  "split": "final",
+  "games": 200,
+  "timing": {
+    "positions": 12658,
+    "mean_seconds": {
+      "value": 0.04871286616251749,
+      "ci95": [
+        0.04511574871841286,
+        0.052437870332177006
+      ]
+    },
+    "median_seconds": 0.03238674099975469,
+    "p95_seconds": 0.10578101804949253,
+    "min_seconds": 0.025704630999825895,
+    "max_seconds": 0.46504232799998135
+  },
+  "support": {
+    "positions": 12658,
+    "riichi_threat_positions": 2174,
+    "riichi_threat_with_any_under8": 2174,
+    "riichi_threat_with_any_zero": 1904
+  },
+  "replay_counts": {
+    "recorded_ron_verified": 1062,
+    "draw_turn_discards": 98806,
+    "shape_pass_offers": 1247,
+    "eligible_positions": 25976,
+    "selected_positions": 12658,
+    "shape_pass_not_legal_ron": 170,
+    "offturn_call_furiten_preserved": 11
+  },
+  "calibration_bins": [
+    {
+      "low": 0,
+      "high_exclusive": 0.0078125,
+      "count": 124304,
+      "actual_ron": 2958,
+      "empirical_rate": 0.023796498905908098
+    },
+    {
+      "low": 0.0078125,
+      "high_exclusive": 0.015625,
+      "count": 2171,
+      "actual_ron": 178,
+      "empirical_rate": 0.08198986642100414
+    },
+    {
+      "low": 0.015625,
+      "high_exclusive": 0.03125,
+      "count": 267,
+      "actual_ron": 49,
+      "empirical_rate": 0.18352059925093633
+    },
+    {
+      "low": 0.03125,
+      "high_exclusive": 0.05,
+      "count": 41,
+      "actual_ron": 11,
+      "empirical_rate": 0.2682926829268293
+    },
+    {
+      "low": 0.05,
+      "high_exclusive": 0.1,
+      "count": 13,
+      "actual_ron": 4,
+      "empirical_rate": 0.3076923076923077
+    },
+    {
+      "low": 0.1,
+      "high_exclusive": 0.2,
+      "count": 0,
+      "actual_ron": 0,
+      "empirical_rate": null
+    },
+    {
+      "low": 0.2,
+      "high_exclusive": 0.4,
+      "count": 0,
+      "actual_ron": 0,
+      "empirical_rate": null
+    },
+    {
+      "low": 0.4,
+      "high_exclusive": 0.6,
+      "count": 0,
+      "actual_ron": 0,
+      "empirical_rate": null
+    },
+    {
+      "low": 0.6,
+      "high_exclusive": 0.8,
+      "count": 0,
+      "actual_ron": 0,
+      "empirical_rate": null
+    },
+    {
+      "low": 0.8,
+      "high_exclusive": 1.000001,
+      "count": 0,
+      "actual_ron": 0,
+      "empirical_rate": null
+    }
+  ],
+  "policies": [
+    {
+      "family": "joint_frequency",
+      "threshold": 0.0078125,
+      "precision": {
+        "value": 0.0971107544141252,
+        "ci95": [
+          0.08315917027590497,
+          0.11106625194221212
+        ]
+      },
+      "recall": {
+        "value": 0.075625,
+        "ci95": [
+          0.06249952608431908,
+          0.0897898770863887
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.12419023542423764,
+        "ci95": [
+          0.11627724003040858,
+          0.13234033479766796
+        ]
+      },
+      "warning_games": 198,
+      "true_positive_games": 105,
+      "positive_games": 200,
+      "tp": {
+        "count": 242,
+        "ci95": [
+          197.0,
+          290.0
+        ]
+      },
+      "fp": {
+        "count": 2250,
+        "ci95": [
+          2060.0,
+          2448.0
+        ]
+      },
+      "fn": {
+        "count": 2958,
+        "ci95": [
+          2780.975,
+          3141.0
+        ]
+      },
+      "tn": {
+        "count": 121346,
+        "ci95": [
+          119536.0,
+          123009.0
+        ]
+      },
+      "warning_positions": {
+        "count": 1572,
+        "ci95": [
+          1470.0,
+          1678.0
+        ]
+      },
+      "warnings": {
+        "count": 2492,
+        "ci95": [
+          2274.0,
+          2721.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.015625,
+      "precision": {
+        "value": 0.19937694704049844,
+        "ci95": [
+          0.15609639583656984,
+          0.24128157578187628
+        ]
+      },
+      "recall": {
+        "value": 0.02,
+        "ci95": [
+          0.01298276627215032,
+          0.02831695039495768
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.01540527729499131,
+        "ci95": [
+          0.012352521973236202,
+          0.018644345500294993
+        ]
+      },
+      "warning_games": 92,
+      "true_positive_games": 36,
+      "positive_games": 200,
+      "tp": {
+        "count": 64,
+        "ci95": [
+          42.0,
+          91.0
+        ]
+      },
+      "fp": {
+        "count": 257,
+        "ci95": [
+          188.0,
+          339.0
+        ]
+      },
+      "fn": {
+        "count": 3136,
+        "ci95": [
+          2947.0,
+          3329.0
+        ]
+      },
+      "tn": {
+        "count": 123339,
+        "ci95": [
+          121504.0,
+          125033.025
+        ]
+      },
+      "warning_positions": {
+        "count": 195,
+        "ci95": [
+          156.0,
+          236.0
+        ]
+      },
+      "warnings": {
+        "count": 321,
+        "ci95": [
+          236.0,
+          424.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.03125,
+      "precision": {
+        "value": 0.2777777777777778,
+        "ci95": [
+          0.15384615384615385,
+          0.4107405462184851
+        ]
+      },
+      "recall": {
+        "value": 0.0046875,
+        "ci95": [
+          0.0009615307593719962,
+          0.010286193527146886
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0018170327065887186,
+        "ci95": [
+          0.000864030979567958,
+          0.0030216705692971708
+        ]
+      },
+      "warning_games": 15,
+      "true_positive_games": 7,
+      "positive_games": 200,
+      "tp": {
+        "count": 15,
+        "ci95": [
+          3.0,
+          33.0
+        ]
+      },
+      "fp": {
+        "count": 39,
+        "ci95": [
+          11.0,
+          83.0
+        ]
+      },
+      "fn": {
+        "count": 3185,
+        "ci95": [
+          2995.975,
+          3378.0
+        ]
+      },
+      "tn": {
+        "count": 123557,
+        "ci95": [
+          121715.95,
+          125258.0
+        ]
+      },
+      "warning_positions": {
+        "count": 23,
+        "ci95": [
+          11.0,
+          38.0
+        ]
+      },
+      "warnings": {
+        "count": 54,
+        "ci95": [
+          15.0,
+          115.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.05,
+      "precision": {
+        "value": 0.3076923076923077,
+        "ci95": [
+          0.0,
+          0.36363636363636365
+        ]
+      },
+      "recall": {
+        "value": 0.00125,
+        "ci95": [
+          0.0,
+          0.003911374776875761
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0005530099541791753,
+        "ci95": [
+          0.0,
+          0.0014983045501143443
+        ]
+      },
+      "warning_games": 3,
+      "true_positive_games": 1,
+      "positive_games": 200,
+      "tp": {
+        "count": 4,
+        "ci95": [
+          0.0,
+          12.0
+        ]
+      },
+      "fp": {
+        "count": 9,
+        "ci95": [
+          0.0,
+          25.0
+        ]
+      },
+      "fn": {
+        "count": 3196,
+        "ci95": [
+          3006.0,
+          3389.0
+        ]
+      },
+      "tn": {
+        "count": 123587,
+        "ci95": [
+          121740.95,
+          125288.0
+        ]
+      },
+      "warning_positions": {
+        "count": 7,
+        "ci95": [
+          0.0,
+          19.0
+        ]
+      },
+      "warnings": {
+        "count": 13,
+        "ci95": [
+          0.0,
+          37.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.075,
+      "precision": {
+        "value": 0.5,
+        "ci95": [
+          0.5,
+          0.5
+        ]
+      },
+      "recall": {
+        "value": 0.0003125,
+        "ci95": [
+          0.0,
+          0.0009778436942189403
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.00015800284405119292,
+        "ci95": [
+          0.0,
+          0.0004772510340439071
+        ]
+      },
+      "warning_games": 1,
+      "true_positive_games": 1,
+      "positive_games": 200,
+      "tp": {
+        "count": 1,
+        "ci95": [
+          0.0,
+          3.0
+        ]
+      },
+      "fp": {
+        "count": 1,
+        "ci95": [
+          0.0,
+          3.0
+        ]
+      },
+      "fn": {
+        "count": 3199,
+        "ci95": [
+          3010.0,
+          3391.0
+        ]
+      },
+      "tn": {
+        "count": 123595,
+        "ci95": [
+          121747.0,
+          125294.025
+        ]
+      },
+      "warning_positions": {
+        "count": 2,
+        "ci95": [
+          0.0,
+          6.0
+        ]
+      },
+      "warnings": {
+        "count": 2,
+        "ci95": [
+          0.0,
+          6.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.1,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.15,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.2,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.3,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.4,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.5,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.6,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.7,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.8,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 0.9,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "joint_frequency",
+      "threshold": 1.0,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.0078125,
+      "precision": {
+        "value": 0.0971107544141252,
+        "ci95": [
+          0.08315917027590497,
+          0.11106625194221212
+        ]
+      },
+      "recall": {
+        "value": 0.075625,
+        "ci95": [
+          0.06249952608431908,
+          0.0897898770863887
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.12419023542423764,
+        "ci95": [
+          0.11627724003040858,
+          0.13234033479766796
+        ]
+      },
+      "warning_games": 198,
+      "true_positive_games": 105,
+      "positive_games": 200,
+      "tp": {
+        "count": 242,
+        "ci95": [
+          197.0,
+          290.0
+        ]
+      },
+      "fp": {
+        "count": 2250,
+        "ci95": [
+          2060.0,
+          2448.0
+        ]
+      },
+      "fn": {
+        "count": 2958,
+        "ci95": [
+          2780.975,
+          3141.0
+        ]
+      },
+      "tn": {
+        "count": 121346,
+        "ci95": [
+          119536.0,
+          123009.0
+        ]
+      },
+      "warning_positions": {
+        "count": 1572,
+        "ci95": [
+          1470.0,
+          1678.0
+        ]
+      },
+      "warnings": {
+        "count": 2492,
+        "ci95": [
+          2274.0,
+          2721.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.015625,
+      "precision": {
+        "value": 0.1782178217821782,
+        "ci95": [
+          0.13802798562206575,
+          0.21794871794871795
+        ]
+      },
+      "recall": {
+        "value": 0.0225,
+        "ci95": [
+          0.01535938239288194,
+          0.031015045264974384
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.021172381102859853,
+        "ci95": [
+          0.018001570077209705,
+          0.024486604427770033
+        ]
+      },
+      "warning_games": 130,
+      "true_positive_games": 44,
+      "positive_games": 200,
+      "tp": {
+        "count": 72,
+        "ci95": [
+          49.0,
+          99.0
+        ]
+      },
+      "fp": {
+        "count": 332,
+        "ci95": [
+          261.0,
+          414.0
+        ]
+      },
+      "fn": {
+        "count": 3128,
+        "ci95": [
+          2940.0,
+          3320.0
+        ]
+      },
+      "tn": {
+        "count": 123264,
+        "ci95": [
+          121425.0,
+          124963.0
+        ]
+      },
+      "warning_positions": {
+        "count": 268,
+        "ci95": [
+          228.0,
+          310.0
+        ]
+      },
+      "warnings": {
+        "count": 404,
+        "ci95": [
+          318.0,
+          506.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.03125,
+      "precision": {
+        "value": 0.15591397849462366,
+        "ci95": [
+          0.08920113034897281,
+          0.21782178217821782
+        ]
+      },
+      "recall": {
+        "value": 0.0090625,
+        "ci95": [
+          0.004490021739751869,
+          0.015156212088269162
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.010349186285353137,
+        "ci95": [
+          0.008331977738895928,
+          0.01246853710267088
+        ]
+      },
+      "warning_games": 86,
+      "true_positive_games": 19,
+      "positive_games": 200,
+      "tp": {
+        "count": 29,
+        "ci95": [
+          14.0,
+          48.0
+        ]
+      },
+      "fp": {
+        "count": 157,
+        "ci95": [
+          116.0,
+          208.0
+        ]
+      },
+      "fn": {
+        "count": 3171,
+        "ci95": [
+          2983.0,
+          3363.0
+        ]
+      },
+      "tn": {
+        "count": 123439,
+        "ci95": [
+          121591.0,
+          125140.0
+        ]
+      },
+      "warning_positions": {
+        "count": 131,
+        "ci95": [
+          105.0,
+          158.0
+        ]
+      },
+      "warnings": {
+        "count": 186,
+        "ci95": [
+          136.0,
+          252.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.05,
+      "precision": {
+        "value": 0.1390728476821192,
+        "ci95": [
+          0.07534246575342465,
+          0.20714563286454454
+        ]
+      },
+      "recall": {
+        "value": 0.0065625,
+        "ci95": [
+          0.0033189086735925582,
+          0.010570857393792136
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.009322167799020382,
+        "ci95": [
+          0.007405014946111635,
+          0.011345604569977784
+        ]
+      },
+      "warning_games": 80,
+      "true_positive_games": 16,
+      "positive_games": 200,
+      "tp": {
+        "count": 21,
+        "ci95": [
+          11.0,
+          34.0
+        ]
+      },
+      "fp": {
+        "count": 130,
+        "ci95": [
+          99.0,
+          164.0
+        ]
+      },
+      "fn": {
+        "count": 3179,
+        "ci95": [
+          2990.975,
+          3371.0
+        ]
+      },
+      "tn": {
+        "count": 123466,
+        "ci95": [
+          121623.0,
+          125169.0
+        ]
+      },
+      "warning_positions": {
+        "count": 118,
+        "ci95": [
+          94.0,
+          144.0
+        ]
+      },
+      "warnings": {
+        "count": 151,
+        "ci95": [
+          116.0,
+          190.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.075,
+      "precision": {
+        "value": 0.12857142857142856,
+        "ci95": [
+          0.07051282051282051,
+          0.19672131147540983
+        ]
+      },
+      "recall": {
+        "value": 0.005625,
+        "ci95": [
+          0.003054297841213515,
+          0.008555487135809276
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0089271606888924,
+        "ci95": [
+          0.007109552277026741,
+          0.010807868450344442
+        ]
+      },
+      "warning_games": 78,
+      "true_positive_games": 16,
+      "positive_games": 200,
+      "tp": {
+        "count": 18,
+        "ci95": [
+          10.0,
+          27.0
+        ]
+      },
+      "fp": {
+        "count": 122,
+        "ci95": [
+          93.0,
+          153.0
+        ]
+      },
+      "fn": {
+        "count": 3182,
+        "ci95": [
+          2993.0,
+          3373.024999999998
+        ]
+      },
+      "tn": {
+        "count": 123474,
+        "ci95": [
+          121630.0,
+          125175.025
+        ]
+      },
+      "warning_positions": {
+        "count": 113,
+        "ci95": [
+          90.0,
+          137.0
+        ]
+      },
+      "warnings": {
+        "count": 140,
+        "ci95": [
+          109.0,
+          172.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.1,
+      "precision": {
+        "value": 0.12318840579710146,
+        "ci95": [
+          0.06617495138551288,
+          0.19047619047619047
+        ]
+      },
+      "recall": {
+        "value": 0.0053125,
+        "ci95": [
+          0.002805486284289277,
+          0.008153026026967701
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.008769157844841207,
+        "ci95": [
+          0.006966966002183157,
+          0.010627472046570387
+        ]
+      },
+      "warning_games": 77,
+      "true_positive_games": 15,
+      "positive_games": 200,
+      "tp": {
+        "count": 17,
+        "ci95": [
+          9.0,
+          26.0
+        ]
+      },
+      "fp": {
+        "count": 121,
+        "ci95": [
+          91.0,
+          153.0
+        ]
+      },
+      "fn": {
+        "count": 3183,
+        "ci95": [
+          2995.0,
+          3374.0
+        ]
+      },
+      "tn": {
+        "count": 123475,
+        "ci95": [
+          121632.95,
+          125176.025
+        ]
+      },
+      "warning_positions": {
+        "count": 111,
+        "ci95": [
+          88.0,
+          135.0
+        ]
+      },
+      "warnings": {
+        "count": 138,
+        "ci95": [
+          107.0,
+          171.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.15,
+      "precision": {
+        "value": 0.12318840579710146,
+        "ci95": [
+          0.06617495138551288,
+          0.19047619047619047
+        ]
+      },
+      "recall": {
+        "value": 0.0053125,
+        "ci95": [
+          0.002805486284289277,
+          0.008153026026967701
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.008769157844841207,
+        "ci95": [
+          0.006966966002183157,
+          0.010627472046570387
+        ]
+      },
+      "warning_games": 77,
+      "true_positive_games": 15,
+      "positive_games": 200,
+      "tp": {
+        "count": 17,
+        "ci95": [
+          9.0,
+          26.0
+        ]
+      },
+      "fp": {
+        "count": 121,
+        "ci95": [
+          91.0,
+          153.0
+        ]
+      },
+      "fn": {
+        "count": 3183,
+        "ci95": [
+          2995.0,
+          3374.0
+        ]
+      },
+      "tn": {
+        "count": 123475,
+        "ci95": [
+          121632.95,
+          125176.025
+        ]
+      },
+      "warning_positions": {
+        "count": 111,
+        "ci95": [
+          88.0,
+          135.0
+        ]
+      },
+      "warnings": {
+        "count": 138,
+        "ci95": [
+          107.0,
+          171.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.2,
+      "precision": {
+        "value": 0.12318840579710146,
+        "ci95": [
+          0.06617495138551288,
+          0.19047619047619047
+        ]
+      },
+      "recall": {
+        "value": 0.0053125,
+        "ci95": [
+          0.002805486284289277,
+          0.008153026026967701
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.008769157844841207,
+        "ci95": [
+          0.006966966002183157,
+          0.010627472046570387
+        ]
+      },
+      "warning_games": 77,
+      "true_positive_games": 15,
+      "positive_games": 200,
+      "tp": {
+        "count": 17,
+        "ci95": [
+          9.0,
+          26.0
+        ]
+      },
+      "fp": {
+        "count": 121,
+        "ci95": [
+          91.0,
+          153.0
+        ]
+      },
+      "fn": {
+        "count": 3183,
+        "ci95": [
+          2995.0,
+          3374.0
+        ]
+      },
+      "tn": {
+        "count": 123475,
+        "ci95": [
+          121632.95,
+          125176.025
+        ]
+      },
+      "warning_positions": {
+        "count": 111,
+        "ci95": [
+          88.0,
+          135.0
+        ]
+      },
+      "warnings": {
+        "count": 138,
+        "ci95": [
+          107.0,
+          171.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.3,
+      "precision": {
+        "value": 0.12318840579710146,
+        "ci95": [
+          0.06617495138551288,
+          0.19047619047619047
+        ]
+      },
+      "recall": {
+        "value": 0.0053125,
+        "ci95": [
+          0.002805486284289277,
+          0.008153026026967701
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.008769157844841207,
+        "ci95": [
+          0.006966966002183157,
+          0.010627472046570387
+        ]
+      },
+      "warning_games": 77,
+      "true_positive_games": 15,
+      "positive_games": 200,
+      "tp": {
+        "count": 17,
+        "ci95": [
+          9.0,
+          26.0
+        ]
+      },
+      "fp": {
+        "count": 121,
+        "ci95": [
+          91.0,
+          153.0
+        ]
+      },
+      "fn": {
+        "count": 3183,
+        "ci95": [
+          2995.0,
+          3374.0
+        ]
+      },
+      "tn": {
+        "count": 123475,
+        "ci95": [
+          121632.95,
+          125176.025
+        ]
+      },
+      "warning_positions": {
+        "count": 111,
+        "ci95": [
+          88.0,
+          135.0
+        ]
+      },
+      "warnings": {
+        "count": 138,
+        "ci95": [
+          107.0,
+          171.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.4,
+      "precision": {
+        "value": 0.13178294573643412,
+        "ci95": [
+          0.07092198581560284,
+          0.20155038759689922
+        ]
+      },
+      "recall": {
+        "value": 0.0053125,
+        "ci95": [
+          0.002805486284289277,
+          0.008153026026967701
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.008453152156738822,
+        "ci95": [
+          0.006751365053872713,
+          0.010221732976883158
+        ]
+      },
+      "warning_games": 77,
+      "true_positive_games": 15,
+      "positive_games": 200,
+      "tp": {
+        "count": 17,
+        "ci95": [
+          9.0,
+          26.0
+        ]
+      },
+      "fp": {
+        "count": 112,
+        "ci95": [
+          86.0,
+          140.0
+        ]
+      },
+      "fn": {
+        "count": 3183,
+        "ci95": [
+          2995.0,
+          3374.0
+        ]
+      },
+      "tn": {
+        "count": 123484,
+        "ci95": [
+          121641.975,
+          125184.025
+        ]
+      },
+      "warning_positions": {
+        "count": 107,
+        "ci95": [
+          85.0,
+          129.0
+        ]
+      },
+      "warnings": {
+        "count": 129,
+        "ci95": [
+          102.0,
+          158.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.5,
+      "precision": {
+        "value": 0.13178294573643412,
+        "ci95": [
+          0.07092198581560284,
+          0.20155038759689922
+        ]
+      },
+      "recall": {
+        "value": 0.0053125,
+        "ci95": [
+          0.002805486284289277,
+          0.008153026026967701
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.008453152156738822,
+        "ci95": [
+          0.006751365053872713,
+          0.010221732976883158
+        ]
+      },
+      "warning_games": 77,
+      "true_positive_games": 15,
+      "positive_games": 200,
+      "tp": {
+        "count": 17,
+        "ci95": [
+          9.0,
+          26.0
+        ]
+      },
+      "fp": {
+        "count": 112,
+        "ci95": [
+          86.0,
+          140.0
+        ]
+      },
+      "fn": {
+        "count": 3183,
+        "ci95": [
+          2995.0,
+          3374.0
+        ]
+      },
+      "tn": {
+        "count": 123484,
+        "ci95": [
+          121641.975,
+          125184.025
+        ]
+      },
+      "warning_positions": {
+        "count": 107,
+        "ci95": [
+          85.0,
+          129.0
+        ]
+      },
+      "warnings": {
+        "count": 129,
+        "ci95": [
+          102.0,
+          158.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.6,
+      "precision": {
+        "value": 0.14782608695652175,
+        "ci95": [
+          0.08108108108108109,
+          0.22429906542056074
+        ]
+      },
+      "recall": {
+        "value": 0.0053125,
+        "ci95": [
+          0.002805486284289277,
+          0.008153026026967701
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.00782114078053405,
+        "ci95": [
+          0.006212645486001887,
+          0.009510223490252021
+        ]
+      },
+      "warning_games": 73,
+      "true_positive_games": 15,
+      "positive_games": 200,
+      "tp": {
+        "count": 17,
+        "ci95": [
+          9.0,
+          26.0
+        ]
+      },
+      "fp": {
+        "count": 98,
+        "ci95": [
+          74.0,
+          123.0
+        ]
+      },
+      "fn": {
+        "count": 3183,
+        "ci95": [
+          2995.0,
+          3374.0
+        ]
+      },
+      "tn": {
+        "count": 123498,
+        "ci95": [
+          121657.0,
+          125199.0
+        ]
+      },
+      "warning_positions": {
+        "count": 99,
+        "ci95": [
+          79.0,
+          120.0
+        ]
+      },
+      "warnings": {
+        "count": 115,
+        "ci95": [
+          90.0,
+          142.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.7,
+      "precision": {
+        "value": 0.14782608695652175,
+        "ci95": [
+          0.08108108108108109,
+          0.22429906542056074
+        ]
+      },
+      "recall": {
+        "value": 0.0053125,
+        "ci95": [
+          0.002805486284289277,
+          0.008153026026967701
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.00782114078053405,
+        "ci95": [
+          0.006212645486001887,
+          0.009510223490252021
+        ]
+      },
+      "warning_games": 73,
+      "true_positive_games": 15,
+      "positive_games": 200,
+      "tp": {
+        "count": 17,
+        "ci95": [
+          9.0,
+          26.0
+        ]
+      },
+      "fp": {
+        "count": 98,
+        "ci95": [
+          74.0,
+          123.0
+        ]
+      },
+      "fn": {
+        "count": 3183,
+        "ci95": [
+          2995.0,
+          3374.0
+        ]
+      },
+      "tn": {
+        "count": 123498,
+        "ci95": [
+          121657.0,
+          125199.0
+        ]
+      },
+      "warning_positions": {
+        "count": 99,
+        "ci95": [
+          79.0,
+          120.0
+        ]
+      },
+      "warnings": {
+        "count": 115,
+        "ci95": [
+          90.0,
+          142.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.8,
+      "precision": {
+        "value": 0.14782608695652175,
+        "ci95": [
+          0.08108108108108109,
+          0.22429906542056074
+        ]
+      },
+      "recall": {
+        "value": 0.0053125,
+        "ci95": [
+          0.002805486284289277,
+          0.008153026026967701
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.00782114078053405,
+        "ci95": [
+          0.006212645486001887,
+          0.009510223490252021
+        ]
+      },
+      "warning_games": 73,
+      "true_positive_games": 15,
+      "positive_games": 200,
+      "tp": {
+        "count": 17,
+        "ci95": [
+          9.0,
+          26.0
+        ]
+      },
+      "fp": {
+        "count": 98,
+        "ci95": [
+          74.0,
+          123.0
+        ]
+      },
+      "fn": {
+        "count": 3183,
+        "ci95": [
+          2995.0,
+          3374.0
+        ]
+      },
+      "tn": {
+        "count": 123498,
+        "ci95": [
+          121657.0,
+          125199.0
+        ]
+      },
+      "warning_positions": {
+        "count": 99,
+        "ci95": [
+          79.0,
+          120.0
+        ]
+      },
+      "warnings": {
+        "count": 115,
+        "ci95": [
+          90.0,
+          142.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 0.9,
+      "precision": {
+        "value": 0.14782608695652175,
+        "ci95": [
+          0.08108108108108109,
+          0.22429906542056074
+        ]
+      },
+      "recall": {
+        "value": 0.0053125,
+        "ci95": [
+          0.002805486284289277,
+          0.008153026026967701
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.00782114078053405,
+        "ci95": [
+          0.006212645486001887,
+          0.009510223490252021
+        ]
+      },
+      "warning_games": 73,
+      "true_positive_games": 15,
+      "positive_games": 200,
+      "tp": {
+        "count": 17,
+        "ci95": [
+          9.0,
+          26.0
+        ]
+      },
+      "fp": {
+        "count": 98,
+        "ci95": [
+          74.0,
+          123.0
+        ]
+      },
+      "fn": {
+        "count": 3183,
+        "ci95": [
+          2995.0,
+          3374.0
+        ]
+      },
+      "tn": {
+        "count": 123498,
+        "ci95": [
+          121657.0,
+          125199.0
+        ]
+      },
+      "warning_positions": {
+        "count": 99,
+        "ci95": [
+          79.0,
+          120.0
+        ]
+      },
+      "warnings": {
+        "count": 115,
+        "ci95": [
+          90.0,
+          142.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union",
+      "threshold": 1.0,
+      "precision": {
+        "value": 0.14782608695652175,
+        "ci95": [
+          0.08108108108108109,
+          0.22429906542056074
+        ]
+      },
+      "recall": {
+        "value": 0.0053125,
+        "ci95": [
+          0.002805486284289277,
+          0.008153026026967701
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.00782114078053405,
+        "ci95": [
+          0.006212645486001887,
+          0.009510223490252021
+        ]
+      },
+      "warning_games": 73,
+      "true_positive_games": 15,
+      "positive_games": 200,
+      "tp": {
+        "count": 17,
+        "ci95": [
+          9.0,
+          26.0
+        ]
+      },
+      "fp": {
+        "count": 98,
+        "ci95": [
+          74.0,
+          123.0
+        ]
+      },
+      "fn": {
+        "count": 3183,
+        "ci95": [
+          2995.0,
+          3374.0
+        ]
+      },
+      "tn": {
+        "count": 123498,
+        "ci95": [
+          121657.0,
+          125199.0
+        ]
+      },
+      "warning_positions": {
+        "count": 99,
+        "ci95": [
+          79.0,
+          120.0
+        ]
+      },
+      "warnings": {
+        "count": 115,
+        "ci95": [
+          90.0,
+          142.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.0078125,
+      "precision": {
+        "value": 0.09513742071881606,
+        "ci95": [
+          0.08090168555997389,
+          0.10946195222691309
+        ]
+      },
+      "recall": {
+        "value": 0.0703125,
+        "ci95": [
+          0.05733937883912714,
+          0.08425730629697072
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.11715910886395955,
+        "ci95": [
+          0.10917470043919565,
+          0.12531468814164298
+        ]
+      },
+      "warning_games": 197,
+      "true_positive_games": 97,
+      "positive_games": 200,
+      "tp": {
+        "count": 225,
+        "ci95": [
+          181.0,
+          272.0
+        ]
+      },
+      "fp": {
+        "count": 2140,
+        "ci95": [
+          1951.0,
+          2337.0
+        ]
+      },
+      "fn": {
+        "count": 2975,
+        "ci95": [
+          2797.0,
+          3158.0
+        ]
+      },
+      "tn": {
+        "count": 121456,
+        "ci95": [
+          119639.975,
+          123117.04999999999
+        ]
+      },
+      "warning_positions": {
+        "count": 1483,
+        "ci95": [
+          1379.0,
+          1589.0
+        ]
+      },
+      "warnings": {
+        "count": 2365,
+        "ci95": [
+          2148.0,
+          2593.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.015625,
+      "precision": {
+        "value": 0.20522388059701493,
+        "ci95": [
+          0.15611762889780798,
+          0.2522133859523239
+        ]
+      },
+      "recall": {
+        "value": 0.0171875,
+        "ci95": [
+          0.010573499253173415,
+          0.025210476591757815
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.012877231790172224,
+        "ci95": [
+          0.010077942088768544,
+          0.015926388780551838
+        ]
+      },
+      "warning_games": 80,
+      "true_positive_games": 31,
+      "positive_games": 200,
+      "tp": {
+        "count": 55,
+        "ci95": [
+          34.0,
+          81.0
+        ]
+      },
+      "fp": {
+        "count": 213,
+        "ci95": [
+          149.97500000000002,
+          290.0
+        ]
+      },
+      "fn": {
+        "count": 3145,
+        "ci95": [
+          2956.0,
+          3338.0
+        ]
+      },
+      "tn": {
+        "count": 123383,
+        "ci95": [
+          121549.975,
+          125078.04999999999
+        ]
+      },
+      "warning_positions": {
+        "count": 163,
+        "ci95": [
+          127.0,
+          202.0
+        ]
+      },
+      "warnings": {
+        "count": 268,
+        "ci95": [
+          188.0,
+          366.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.03125,
+      "precision": {
+        "value": 0.25,
+        "ci95": [
+          0.08333333333333333,
+          0.375
+        ]
+      },
+      "recall": {
+        "value": 0.00375,
+        "ci95": [
+          0.0003413498199046935,
+          0.009168515738594243
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0015800284405119293,
+        "ci95": [
+          0.0007105637138796779,
+          0.002693287970326361
+        ]
+      },
+      "warning_games": 14,
+      "true_positive_games": 5,
+      "positive_games": 200,
+      "tp": {
+        "count": 12,
+        "ci95": [
+          1.0,
+          29.0
+        ]
+      },
+      "fp": {
+        "count": 36,
+        "ci95": [
+          9.0,
+          80.0
+        ]
+      },
+      "fn": {
+        "count": 3188,
+        "ci95": [
+          2998.0,
+          3381.0
+        ]
+      },
+      "tn": {
+        "count": 123560,
+        "ci95": [
+          121716.975,
+          125258.075
+        ]
+      },
+      "warning_positions": {
+        "count": 20,
+        "ci95": [
+          9.0,
+          34.0
+        ]
+      },
+      "warnings": {
+        "count": 48,
+        "ci95": [
+          13.0,
+          107.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.05,
+      "precision": {
+        "value": 0.3076923076923077,
+        "ci95": [
+          0.0,
+          0.36363636363636365
+        ]
+      },
+      "recall": {
+        "value": 0.00125,
+        "ci95": [
+          0.0,
+          0.003911374776875761
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0005530099541791753,
+        "ci95": [
+          0.0,
+          0.0014983045501143443
+        ]
+      },
+      "warning_games": 3,
+      "true_positive_games": 1,
+      "positive_games": 200,
+      "tp": {
+        "count": 4,
+        "ci95": [
+          0.0,
+          12.0
+        ]
+      },
+      "fp": {
+        "count": 9,
+        "ci95": [
+          0.0,
+          25.0
+        ]
+      },
+      "fn": {
+        "count": 3196,
+        "ci95": [
+          3006.0,
+          3389.0
+        ]
+      },
+      "tn": {
+        "count": 123587,
+        "ci95": [
+          121740.95,
+          125288.0
+        ]
+      },
+      "warning_positions": {
+        "count": 7,
+        "ci95": [
+          0.0,
+          19.0
+        ]
+      },
+      "warnings": {
+        "count": 13,
+        "ci95": [
+          0.0,
+          37.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.075,
+      "precision": {
+        "value": 0.5,
+        "ci95": [
+          0.5,
+          0.5
+        ]
+      },
+      "recall": {
+        "value": 0.0003125,
+        "ci95": [
+          0.0,
+          0.0009778436942189403
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.00015800284405119292,
+        "ci95": [
+          0.0,
+          0.0004772510340439071
+        ]
+      },
+      "warning_games": 1,
+      "true_positive_games": 1,
+      "positive_games": 200,
+      "tp": {
+        "count": 1,
+        "ci95": [
+          0.0,
+          3.0
+        ]
+      },
+      "fp": {
+        "count": 1,
+        "ci95": [
+          0.0,
+          3.0
+        ]
+      },
+      "fn": {
+        "count": 3199,
+        "ci95": [
+          3010.0,
+          3391.0
+        ]
+      },
+      "tn": {
+        "count": 123595,
+        "ci95": [
+          121747.0,
+          125294.025
+        ]
+      },
+      "warning_positions": {
+        "count": 2,
+        "ci95": [
+          0.0,
+          6.0
+        ]
+      },
+      "warnings": {
+        "count": 2,
+        "ci95": [
+          0.0,
+          6.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.1,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.15,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.2,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.3,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.4,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.5,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.6,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.7,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.8,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 0.9,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min8",
+      "threshold": 1.0,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.0078125,
+      "precision": {
+        "value": 0.09513742071881606,
+        "ci95": [
+          0.08090168555997389,
+          0.10946195222691309
+        ]
+      },
+      "recall": {
+        "value": 0.0703125,
+        "ci95": [
+          0.05733937883912714,
+          0.08425730629697072
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.11715910886395955,
+        "ci95": [
+          0.10917470043919565,
+          0.12531468814164298
+        ]
+      },
+      "warning_games": 197,
+      "true_positive_games": 97,
+      "positive_games": 200,
+      "tp": {
+        "count": 225,
+        "ci95": [
+          181.0,
+          272.0
+        ]
+      },
+      "fp": {
+        "count": 2140,
+        "ci95": [
+          1951.0,
+          2337.0
+        ]
+      },
+      "fn": {
+        "count": 2975,
+        "ci95": [
+          2797.0,
+          3158.0
+        ]
+      },
+      "tn": {
+        "count": 121456,
+        "ci95": [
+          119639.975,
+          123117.04999999999
+        ]
+      },
+      "warning_positions": {
+        "count": 1483,
+        "ci95": [
+          1379.0,
+          1589.0
+        ]
+      },
+      "warnings": {
+        "count": 2365,
+        "ci95": [
+          2148.0,
+          2593.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.015625,
+      "precision": {
+        "value": 0.20522388059701493,
+        "ci95": [
+          0.15611762889780798,
+          0.2522133859523239
+        ]
+      },
+      "recall": {
+        "value": 0.0171875,
+        "ci95": [
+          0.010573499253173415,
+          0.025210476591757815
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.012877231790172224,
+        "ci95": [
+          0.010077942088768544,
+          0.015926388780551838
+        ]
+      },
+      "warning_games": 80,
+      "true_positive_games": 31,
+      "positive_games": 200,
+      "tp": {
+        "count": 55,
+        "ci95": [
+          34.0,
+          81.0
+        ]
+      },
+      "fp": {
+        "count": 213,
+        "ci95": [
+          149.97500000000002,
+          290.0
+        ]
+      },
+      "fn": {
+        "count": 3145,
+        "ci95": [
+          2956.0,
+          3338.0
+        ]
+      },
+      "tn": {
+        "count": 123383,
+        "ci95": [
+          121549.975,
+          125078.04999999999
+        ]
+      },
+      "warning_positions": {
+        "count": 163,
+        "ci95": [
+          127.0,
+          202.0
+        ]
+      },
+      "warnings": {
+        "count": 268,
+        "ci95": [
+          188.0,
+          366.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.03125,
+      "precision": {
+        "value": 0.25,
+        "ci95": [
+          0.08333333333333333,
+          0.375
+        ]
+      },
+      "recall": {
+        "value": 0.00375,
+        "ci95": [
+          0.0003413498199046935,
+          0.009168515738594243
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0015800284405119293,
+        "ci95": [
+          0.0007105637138796779,
+          0.002693287970326361
+        ]
+      },
+      "warning_games": 14,
+      "true_positive_games": 5,
+      "positive_games": 200,
+      "tp": {
+        "count": 12,
+        "ci95": [
+          1.0,
+          29.0
+        ]
+      },
+      "fp": {
+        "count": 36,
+        "ci95": [
+          9.0,
+          80.0
+        ]
+      },
+      "fn": {
+        "count": 3188,
+        "ci95": [
+          2998.0,
+          3381.0
+        ]
+      },
+      "tn": {
+        "count": 123560,
+        "ci95": [
+          121716.975,
+          125258.075
+        ]
+      },
+      "warning_positions": {
+        "count": 20,
+        "ci95": [
+          9.0,
+          34.0
+        ]
+      },
+      "warnings": {
+        "count": 48,
+        "ci95": [
+          13.0,
+          107.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.05,
+      "precision": {
+        "value": 0.3076923076923077,
+        "ci95": [
+          0.0,
+          0.36363636363636365
+        ]
+      },
+      "recall": {
+        "value": 0.00125,
+        "ci95": [
+          0.0,
+          0.003911374776875761
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0005530099541791753,
+        "ci95": [
+          0.0,
+          0.0014983045501143443
+        ]
+      },
+      "warning_games": 3,
+      "true_positive_games": 1,
+      "positive_games": 200,
+      "tp": {
+        "count": 4,
+        "ci95": [
+          0.0,
+          12.0
+        ]
+      },
+      "fp": {
+        "count": 9,
+        "ci95": [
+          0.0,
+          25.0
+        ]
+      },
+      "fn": {
+        "count": 3196,
+        "ci95": [
+          3006.0,
+          3389.0
+        ]
+      },
+      "tn": {
+        "count": 123587,
+        "ci95": [
+          121740.95,
+          125288.0
+        ]
+      },
+      "warning_positions": {
+        "count": 7,
+        "ci95": [
+          0.0,
+          19.0
+        ]
+      },
+      "warnings": {
+        "count": 13,
+        "ci95": [
+          0.0,
+          37.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.075,
+      "precision": {
+        "value": 0.5,
+        "ci95": [
+          0.5,
+          0.5
+        ]
+      },
+      "recall": {
+        "value": 0.0003125,
+        "ci95": [
+          0.0,
+          0.0009778436942189403
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.00015800284405119292,
+        "ci95": [
+          0.0,
+          0.0004772510340439071
+        ]
+      },
+      "warning_games": 1,
+      "true_positive_games": 1,
+      "positive_games": 200,
+      "tp": {
+        "count": 1,
+        "ci95": [
+          0.0,
+          3.0
+        ]
+      },
+      "fp": {
+        "count": 1,
+        "ci95": [
+          0.0,
+          3.0
+        ]
+      },
+      "fn": {
+        "count": 3199,
+        "ci95": [
+          3010.0,
+          3391.0
+        ]
+      },
+      "tn": {
+        "count": 123595,
+        "ci95": [
+          121747.0,
+          125294.025
+        ]
+      },
+      "warning_positions": {
+        "count": 2,
+        "ci95": [
+          0.0,
+          6.0
+        ]
+      },
+      "warnings": {
+        "count": 2,
+        "ci95": [
+          0.0,
+          6.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.1,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.15,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.2,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.3,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.4,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.5,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.6,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.7,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.8,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 0.9,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    },
+    {
+      "family": "conditional_union_min32",
+      "threshold": 1.0,
+      "precision": {
+        "value": null,
+        "ci95": null
+      },
+      "recall": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_position_fraction": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_games": 0,
+      "true_positive_games": 0,
+      "positive_games": 200,
+      "tp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fp": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fn": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "tn": {
+        "count": 123596,
+        "ci95": [
+          121748.0,
+          125295.0
+        ]
+      },
+      "warning_positions": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "warnings": {
+        "count": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "actual_ron_candidates": {
+        "count": 3200,
+        "ci95": [
+          3011.0,
+          3392.0
+        ]
+      },
+      "positions": 12658,
+      "candidate_pairs": 126796,
+      "positive_positions": 2422,
+      "target_point_pass": false,
+      "target_ci_pass": false
+    }
+  ],
+  "selected": null,
+  "conservative_selected": null,
+  "diagnostic_fallback": {
+    "family": "conditional_union",
+    "threshold": 0.015625,
+    "precision": {
+      "value": 0.1782178217821782,
+      "ci95": [
+        0.13802798562206575,
+        0.21794871794871795
+      ]
+    },
+    "recall": {
+      "value": 0.0225,
+      "ci95": [
+        0.01535938239288194,
+        0.031015045264974384
+      ]
+    },
+    "warning_position_fraction": {
+      "value": 0.021172381102859853,
+      "ci95": [
+        0.018001570077209705,
+        0.024486604427770033
+      ]
+    },
+    "warning_games": 130,
+    "true_positive_games": 44,
+    "positive_games": 200,
+    "tp": {
+      "count": 72,
+      "ci95": [
+        49.0,
+        99.0
+      ]
+    },
+    "fp": {
+      "count": 332,
+      "ci95": [
+        261.0,
+        414.0
+      ]
+    },
+    "fn": {
+      "count": 3128,
+      "ci95": [
+        2940.0,
+        3320.0
+      ]
+    },
+    "tn": {
+      "count": 123264,
+      "ci95": [
+        121425.0,
+        124963.0
+      ]
+    },
+    "warning_positions": {
+      "count": 268,
+      "ci95": [
+        228.0,
+        310.0
+      ]
+    },
+    "warnings": {
+      "count": 404,
+      "ci95": [
+        318.0,
+        506.0
+      ]
+    },
+    "actual_ron_candidates": {
+      "count": 3200,
+      "ci95": [
+        3011.0,
+        3392.0
+      ]
+    },
+    "positions": 12658,
+    "candidate_pairs": 126796,
+    "positive_positions": 2422,
+    "target_point_pass": false,
+    "target_ci_pass": false
+  }
+}

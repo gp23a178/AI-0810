@@ -1,0 +1,473 @@
+{
+  "test_games": 100,
+  "positions": 3200,
+  "opponent_hands": 9600,
+  "models": {
+    "reference": {
+      "name": "既存履歴モデル2000・固定参照",
+      "matches": {
+        "value": 5.8659375,
+        "ci95": [
+          5.8038515625,
+          5.928856770833333
+        ]
+      },
+      "fraction": {
+        "value": 0.4788031833486379,
+        "ci95": [
+          0.474216884028783,
+          0.48348399583373347
+        ]
+      },
+      "count_nll": {
+        "value": 0.670752581428079,
+        "ci95": [
+          0.6663120883679858,
+          0.674941730330972
+        ]
+      },
+      "count_mae": {
+        "value": 0.4258660857715123,
+        "ci95": [
+          0.4227671595951537,
+          0.42886141431279473
+        ]
+      },
+      "allocation_seconds": 7.378153489999988
+    },
+    "small_static": {
+      "name": "小型100・基本特徴",
+      "matches": {
+        "value": 5.3765625,
+        "ci95": [
+          5.319268229166667,
+          5.4309375
+        ]
+      },
+      "fraction": {
+        "value": 0.4388582797673707,
+        "ci95": [
+          0.4348498834826763,
+          0.44271491823008874
+        ]
+      },
+      "count_nll": {
+        "value": 0.7019531040565641,
+        "ci95": [
+          0.6983698744493372,
+          0.7054561614242254
+        ]
+      },
+      "count_mae": {
+        "value": 0.4485762208705892,
+        "ci95": [
+          0.44589507997071315,
+          0.4512267985191174
+        ]
+      },
+      "allocation_seconds": 7.2003707979999945
+    },
+    "small_behavior": {
+      "name": "小型100・手出し起点特徴",
+      "matches": {
+        "value": 5.365,
+        "ci95": [
+          5.3064583333333335,
+          5.421458333333334
+        ]
+      },
+      "fraction": {
+        "value": 0.43791449852055914,
+        "ci95": [
+          0.4336483623153437,
+          0.44203843869567644
+        ]
+      },
+      "count_nll": {
+        "value": 0.7018231702318378,
+        "ci95": [
+          0.6981924310572007,
+          0.7053665840859507
+        ]
+      },
+      "count_mae": {
+        "value": 0.44863585293634994,
+        "ci95": [
+          0.4459403382135341,
+          0.4512946526583024
+        ]
+      },
+      "allocation_seconds": 7.220202020000016
+    },
+    "residual_static": {
+      "name": "履歴固定＋局面補正100",
+      "matches": {
+        "value": 5.881354166666667,
+        "ci95": [
+          5.819375,
+          5.944375
+        ]
+      },
+      "fraction": {
+        "value": 0.48006155834438663,
+        "ci95": [
+          0.47540636324989255,
+          0.4846743183028335
+        ]
+      },
+      "count_nll": {
+        "value": 0.6690565928290872,
+        "ci95": [
+          0.6647709272515541,
+          0.673150169802647
+        ]
+      },
+      "count_mae": {
+        "value": 0.4265517153695109,
+        "ci95": [
+          0.4235310762222527,
+          0.4294467629903647
+        ]
+      },
+      "allocation_seconds": 7.297202443999993
+    },
+    "residual_behavior": {
+      "name": "履歴固定＋手出し起点補正100",
+      "matches": {
+        "value": 5.888229166666667,
+        "ci95": [
+          5.82625,
+          5.9513541666666665
+        ]
+      },
+      "fraction": {
+        "value": 0.4806227255722205,
+        "ci95": [
+          0.4760169279947526,
+          0.48525206615359046
+        ]
+      },
+      "count_nll": {
+        "value": 0.6685775655858657,
+        "ci95": [
+          0.6642620489176583,
+          0.6726866279583351
+        ]
+      },
+      "count_mae": {
+        "value": 0.4246826683624018,
+        "ci95": [
+          0.42169545226284894,
+          0.42755308305082457
+        ]
+      },
+      "allocation_seconds": 7.254201863999981
+    }
+  },
+  "fits": {
+    "small_static": {
+      "name": "小型100・基本特徴",
+      "variant": "small_static",
+      "parameters": 112222,
+      "training_games": 100,
+      "training_positions": 3200,
+      "pretrained_backbone_games": 0,
+      "epochs": 5,
+      "best_epoch": 2,
+      "development_nll": 0.6949524283409119,
+      "training_seconds": 2.021655084999992,
+      "weights_sha256": "fa62e55d065cc33a50e96f967128b3636432935a434c6af4ea2cbf8a246f1d62",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7063354516029358,
+          "development_nll": 0.6960112452507019
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6857417249679565,
+          "development_nll": 0.6949524283409119
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6680882811546326,
+          "development_nll": 0.6982508301734924
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6476279330253601,
+          "development_nll": 0.7057156562805176
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6295155835151672,
+          "development_nll": 0.7093988060951233
+        }
+      ],
+      "export_parity": true,
+      "inference_uses_true_hands": false,
+      "normalization_train_only": true
+    },
+    "small_behavior": {
+      "name": "小型100・手出し起点特徴",
+      "variant": "small_behavior",
+      "parameters": 112222,
+      "training_games": 100,
+      "training_positions": 3200,
+      "pretrained_backbone_games": 0,
+      "epochs": 5,
+      "best_epoch": 2,
+      "development_nll": 0.6946200132369995,
+      "training_seconds": 1.887539971999999,
+      "weights_sha256": "f24c6b38b1b6c66220ca5cf95619f6489c282628b265e072d537c03a62ab02e2",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7054659366607666,
+          "development_nll": 0.6952841281890869
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.685623996257782,
+          "development_nll": 0.6946200132369995
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.668064889907837,
+          "development_nll": 0.6980212926864624
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6475532007217407,
+          "development_nll": 0.7056843042373657
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6287703466415405,
+          "development_nll": 0.7096588611602783
+        }
+      ],
+      "export_parity": true,
+      "inference_uses_true_hands": false,
+      "normalization_train_only": true
+    },
+    "residual_static": {
+      "name": "履歴固定＋局面補正100",
+      "variant": "residual_static",
+      "parameters": 1477,
+      "training_games": 100,
+      "training_positions": 3200,
+      "pretrained_backbone_games": 2000,
+      "epochs": 15,
+      "best_epoch": 15,
+      "development_nll": 0.6638126373291016,
+      "training_seconds": 7.44131909699999,
+      "weights_sha256": "44576ed1dfb7080df88d2459eacf3f1bcd738bd83ec668b06b1ec1af2e656a2e",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6697961902618408,
+          "development_nll": 0.6652292013168335
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.669262101650238,
+          "development_nll": 0.6648473143577576
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6688344740867614,
+          "development_nll": 0.6644489169120789
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.668460910320282,
+          "development_nll": 0.6641879677772522
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6682808089256287,
+          "development_nll": 0.6640828847885132
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.668186547756195,
+          "development_nll": 0.6640253067016602
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6682073426246643,
+          "development_nll": 0.6639772653579712
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6680945229530334,
+          "development_nll": 0.6639667749404907
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6680710411071777,
+          "development_nll": 0.6639136075973511
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6680591654777527,
+          "development_nll": 0.6639115214347839
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6680100679397583,
+          "development_nll": 0.6638804078102112
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6679622936248779,
+          "development_nll": 0.6638466715812683
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6679418110847473,
+          "development_nll": 0.6638573408126831
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.667936987876892,
+          "development_nll": 0.6638633608818054
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6678833413124085,
+          "development_nll": 0.6638126373291016
+        }
+      ],
+      "export_parity": true,
+      "inference_uses_true_hands": false,
+      "normalization_train_only": true
+    },
+    "residual_behavior": {
+      "name": "履歴固定＋手出し起点補正100",
+      "variant": "residual_behavior",
+      "parameters": 1477,
+      "training_games": 100,
+      "training_positions": 3200,
+      "pretrained_backbone_games": 2000,
+      "epochs": 15,
+      "best_epoch": 15,
+      "development_nll": 0.6634899377822876,
+      "training_seconds": 6.790410694000002,
+      "weights_sha256": "524ad380f807f3458b49093fd30c21fffa708af5ae5cf6313e591e9096b84035",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6697626376152038,
+          "development_nll": 0.6652734875679016
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6692620706558228,
+          "development_nll": 0.6648643612861633
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6688149070739746,
+          "development_nll": 0.664503812789917
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6684085655212403,
+          "development_nll": 0.6641605496406555
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6681468963623047,
+          "development_nll": 0.6639782190322876
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6679843521118164,
+          "development_nll": 0.6639320850372314
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6679746079444885,
+          "development_nll": 0.6637831926345825
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6677932596206665,
+          "development_nll": 0.6637365818023682
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6677030396461486,
+          "development_nll": 0.6636640429496765
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6676458191871643,
+          "development_nll": 0.6637064218521118
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6675880360603332,
+          "development_nll": 0.6636227965354919
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6675011134147644,
+          "development_nll": 0.663546621799469
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.667434253692627,
+          "development_nll": 0.6635168790817261
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6673871111869812,
+          "development_nll": 0.6635037660598755
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6673262166976929,
+          "development_nll": 0.6634899377822876
+        }
+      ],
+      "export_parity": true,
+      "inference_uses_true_hands": false,
+      "normalization_train_only": true
+    }
+  },
+  "elapsed_before_report_seconds": 135.72708916664124,
+  "production_unchanged": true,
+  "paired_differences": {
+    "small_behavior__small_static": {
+      "value": -0.011562500000000142,
+      "ci95": [
+        -0.02406250000000032,
+        0.0006276041666669239
+      ]
+    },
+    "residual_behavior__residual_static": {
+      "value": 0.0068749999999999645,
+      "ci95": [
+        -0.0010416666666666075,
+        0.014583333333333393
+      ]
+    },
+    "residual_static__reference": {
+      "value": 0.015416666666666856,
+      "ci95": [
+        0.0022916666666663588,
+        0.02833333333333332
+      ]
+    },
+    "residual_behavior__reference": {
+      "value": 0.02229166666666682,
+      "ci95": [
+        0.009791666666666643,
+        0.034791666666667
+      ]
+    }
+  }
+}

@@ -445,3 +445,10 @@ python pifw_moderu_seisei.py compare --allow-different-training-games \
 ```
 
 新モデルは `tenhou_data/models/78_games` に保存されます。標準MSEと打牌傾向補正は学習側の78対局で推定し直します。同名で保存済みの場合は比較コマンドを実行してください。
+
+
+## 2026年12月8日 対局用モデルの切替
+
+GUI予測と通常起動時のターミナル比較の既定モデルを `pifw_research_suit_base500_cal100` に切り替えました。保存先は `tenhou_data/experiments/candidate_suite500/models/calibrated/suit` です。色入れ替え学習済み本体と局面別確率補正を含むSavedModelをそのまま利用し、整数牌の配分は `max_expected_overlap` を使います。再学習は行いません。
+
+この候補は435入力のうち先頭390の公開枚数特徴だけを使い、履歴45列を使わないため、HandPredictorで履歴枠をゼロ補完して接続します。この接続は当該suit候補だけに限定しています。GUIの予測表示・危険度画像・BGMと更新タイミングは従来のままです。起動中の予測ワーカーはモデルを保持するため、切替後はUnityの再生を止めてengineを終了し、通常の手順で起動し直してください。旧モデルは削除していません。明示指定で `python pifw_live.py --name pifw_mse_achievement_day` を実行すると旧モデルも利用できます。

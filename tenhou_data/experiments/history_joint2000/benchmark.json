@@ -1,0 +1,25 @@
+{
+  "config": {
+    "width": 64,
+    "blocks": 2,
+    "batch_size": 64
+  },
+  "parameters": 252600,
+  "compile_seconds": 3.8317730580001808,
+  "seconds_per_batch": 0.23656023174999063,
+  "first_128_sample_seconds": 1.094019197000307,
+  "seconds_per_128_joint_samples": 0.04034622900053364,
+  "finite_loss": {
+    "total": 1.5478004217147827,
+    "marginal_nll": 0.58387690782547,
+    "joint_nll": 0.6080867052078247,
+    "shanten_nll": 0.9034988284111023,
+    "ron_nll": 0.0909087210893631,
+    "union_nll": 0.1690153181552887
+  },
+  "actual_batch": 64,
+  "event_length": 148,
+  "intra_threads": 4,
+  "physical_sampling_constraints": true,
+  "tensorflow": "2.21.0"
+}

@@ -1,0 +1,34 @@
+{
+  "complete": true,
+  "roles": {
+    "development": {
+      "after_first_discards": {
+        "observations": 3924,
+        "target_hands": 11772
+      },
+      "observer_next_draw": {
+        "observations": 950,
+        "target_hands": 2850
+      }
+    },
+    "final": {
+      "after_first_discards": {
+        "observations": 3748,
+        "target_hands": 11244
+      },
+      "observer_next_draw": {
+        "observations": 908,
+        "target_hands": 2724
+      }
+    }
+  },
+  "game_records": 200,
+  "learned_models": 12,
+  "baselines": 2,
+  "tests": 7,
+  "conservation_verified": true,
+  "baseline_replicates_not_treated_as_independent_observations": true,
+  "frozen_model_and_source_hashes_verified": true,
+  "gui_engine_changes": false,
+  "large_cache_created": false
+}

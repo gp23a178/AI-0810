@@ -1,0 +1,50 @@
+{
+  "utc": "2026-12-11T10:08:06.777271+00:00",
+  "reason": "Move stdout from terminal pipes to durable files; unchanged model, optimizer, RNG and deterministic input resume",
+  "targets": [
+    {
+      "pid": 1493,
+      "variant": "counts_aux",
+      "state_sha256": "0b55d330da1daeea0a38dd75e8b005726ff546b37d4ad7bcc1185c1b800bc100",
+      "epochs": 20,
+      "progress": null,
+      "checkpoint": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/history_joint2000/models/counts_aux/checkpoints/ckpt-71780"
+    },
+    {
+      "pid": 2363,
+      "variant": "history_joint_aux",
+      "state_sha256": "9c4eb11d4618973788eec73406a1ca8e8e41e4c4f7908adc1398df7c7e6e896c",
+      "epochs": 1,
+      "progress": {
+        "epoch": 1,
+        "batches": 1185,
+        "totals": {
+          "total": 122721.82647705078,
+          "marginal_nll": 52380.89684295654,
+          "joint_nll": 44224.55261802673,
+          "shanten_nll": 81909.32953643799,
+          "ron_nll": 3136.5212669791654,
+          "union_nll": 8141.567921161652
+        },
+        "examples": 75840
+      },
+      "checkpoint": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/history_joint2000/models/history_joint_aux/checkpoints/ckpt-4774"
+    }
+  ],
+  "protocol_unchanged": true,
+  "resume_verified": [
+    {
+      "variant": "counts_aux",
+      "epochs": 24,
+      "optimizer_steps": 86136,
+      "checkpoint": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/history_joint2000/models/counts_aux/checkpoints/ckpt-86136"
+    },
+    {
+      "variant": "history_joint_aux",
+      "epochs": 1,
+      "optimizer_steps": 6129,
+      "checkpoint": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/history_joint2000/models/history_joint_aux/checkpoints/ckpt-6129"
+    }
+  ],
+  "protocol_sources_unchanged": true
+}

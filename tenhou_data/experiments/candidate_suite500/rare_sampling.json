@@ -1,0 +1,17 @@
+{
+  "source": "base500 labels only; unique hidden-hand contexts; independent of evaluation",
+  "groups": [
+    "maximum count2",
+    "maximum count3",
+    "maximum count4"
+  ],
+  "pool_sizes": [
+    941973,
+    273588,
+    7758
+  ],
+  "replacement_per_batch": 16,
+  "batch_size": 128,
+  "group_sampling": "uniform over three pools; uniform within a pool",
+  "seed": 2026120621
+}

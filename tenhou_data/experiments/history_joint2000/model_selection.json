@@ -1,0 +1,65 @@
+{
+  "protocol": "7f9e772104cd75861c9a6a3dfa8fc9f143b96fa73ad1285a32a07f39a11d1860",
+  "datasets": "4ed94515963e8ac2b5fea55d67dbbb9ad865e70dbf12dd650619fa6116df0ed7",
+  "weights": {
+    "current": "e1efcbfa18a8a9f9d83fb29a240ac2ceb992409f19ad3d8fa444dd5f75d0742a",
+    "counts_aux500": "3c13d1b37efcfd253c273900861cc703d4e70a85baa1fd6aac9f306f82e3719c",
+    "counts_aux": "8c5b9d0e939593dc8bae4f64b399cf71dcfa0ede01e8def96030ab3067722df1",
+    "history_joint": "00af561a3cbbc62c63074735a9ed05329f0821a6c85bad2572db11aea2adb70b",
+    "history_joint_aux": "46e15b938642a2f3ff9d39d222c19a4f6aea3a9ec1f1650870e80f551a31bcae"
+  },
+  "calibration": "f9fd4776ffe8e58c9094ceeb9369cc680c84dd079c08f7609ba18ce2fc438845",
+  "warning_policies": {
+    "current": {
+      "selected": null,
+      "diagnostic_fallback": {
+        "threshold": 0.075,
+        "warnings": 212,
+        "precision": 0.1792452830188679,
+        "recall": 0.022274325908558032,
+        "warning_games": 70
+      }
+    },
+    "counts_aux500": {
+      "selected": null,
+      "diagnostic_fallback": {
+        "threshold": 0.2,
+        "warnings": 824,
+        "precision": 0.154126213592233,
+        "recall": 0.07444314185228605,
+        "warning_games": 92
+      }
+    },
+    "counts_aux": {
+      "selected": null,
+      "diagnostic_fallback": {
+        "threshold": 0.2,
+        "warnings": 823,
+        "precision": 0.20413122721749696,
+        "recall": 0.0984759671746776,
+        "warning_games": 91
+      }
+    },
+    "history_joint": {
+      "selected": null,
+      "diagnostic_fallback": {
+        "threshold": 0.1,
+        "warnings": 3591,
+        "precision": 0.151489835700362,
+        "recall": 0.31887456037514655,
+        "warning_games": 100
+      }
+    },
+    "history_joint_aux": {
+      "selected": null,
+      "diagnostic_fallback": {
+        "threshold": 0.2,
+        "warnings": 822,
+        "precision": 0.20437956204379562,
+        "recall": 0.0984759671746776,
+        "warning_games": 87
+      }
+    }
+  },
+  "final_opened": false
+}

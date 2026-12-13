@@ -22,6 +22,8 @@ MSE_BASELINE_SOURCE = 'pifw_02'
 def model_path(name):
     if not name or Path(name).name != name or name in ('.', '..') or chr(92) in name:
         raise ValueError('モデル名にはフォルダを含めないでください')
+    if name == 'pifw_research_suit_base500_cal100':
+        return Path(__file__).resolve().parent / 'tenhou_data/experiments/candidate_suite500/models/calibrated/suit'
     path = MODELS_DIR / name
     if path.is_dir():
         return path
@@ -35,7 +37,7 @@ def model_path(name):
     return MODELS_DIR / MSE_BASELINE_SOURCE if name == MSE_BASELINE else path
 
 
-DEFAULT_MODEL_NAME = 'pifw_mse_achievement_day'
+DEFAULT_MODEL_NAME = 'pifw_research_suit_base500_cal100'
 DEFAULT_MODEL = model_path(DEFAULT_MODEL_NAME)
 
 
@@ -227,10 +229,37 @@ class HandPredictor:
         self.manifest = json.loads((model_dir / 'model.json').read_text(encoding='utf-8'))
         self.profile = self.manifest['feature_profile']
         self.schema = self.manifest['observation_schema']
-        if self.manifest['feature_names'] != feature_names(self.profile, self.schema):
+        # The suit candidate and its context calibration use only the first 390
+        # public counts features. The 45 history slots are unused by this recipe.
+        # Adapt this verified candidate only; history-dependent research models
+        # must not be silently padded or treated as compatible.
+        suit_candidate = self.manifest.get('model_name') == 'pifw_research_suit_base500_cal100'
+        if suit_candidate:
+            names = feature_names('counts', SCHEMA)
+            history_names = [f'last_hand_discard_{t}' for t in range(1, 35)] + [
+                'last_hand_turn', 'since_hand_discard', 'hand_discard_count', 'recent3_hand_count',
+                'total_discard_count', 'riichi_observed_turn', 'since_riichi', 'meld_observed_turn',
+                'since_meld', 'hand_after_riichi', 'hand_after_meld']
+            if (self.profile != 'counts_plus_public_history_summary'
+                    or self.schema != 'pifw-research-history-summary-v1'
+                    or self.manifest.get('input_width') != 435
+                    or self.manifest.get('stage') != 'calibrated'
+                    or self.manifest.get('recipe', {}).get('history') is not False
+                    or self.manifest.get('allocation_strategy') != 'max_expected_overlap'
+                    or self.manifest['feature_names'] != names + history_names):
+                raise ValueError('色入れ替え補正モデルの入力定義が一致しません')
+            self.profile, self.schema = 'counts', SCHEMA
+        elif self.manifest['feature_names'] != feature_names(self.profile, self.schema):
             raise ValueError('モデルの入力形式と特徴量定義が一致しません')
         self.model = tf.saved_model.load(str(model_dir / 'saved_model'))
         self.serving = self.model.signatures['serving_default']
+        if suit_candidate:
+            saved_serving = self.serving
+            def serve_counts(*, features):
+                features = tf.convert_to_tensor(features, dtype=tf.float32)
+                tf.debugging.assert_equal(tf.shape(features)[1], 390)
+                return saved_serving(features=tf.pad(features, [[0, 0], [0, 45]]))
+            self.serving = serve_counts
         self.discard_pattern = self.manifest.get('discard_pattern')
         if self.discard_pattern is not None:
             import math

@@ -1,0 +1,29 @@
+{
+  "complete": true,
+  "excluded_prior_games": 4108,
+  "test_games": 100,
+  "train_development_test_disjoint": true,
+  "final_created_after_model_selection": true,
+  "count_classes_0_to_4_supported": true,
+  "physical_allocations_valid": true,
+  "reported_metrics_recomputed": true,
+  "masked_feature_groups_verified": true,
+  "export_predictions_match_saved_results": true,
+  "actual_opponent_hands_not_used_for_frozen_context": true,
+  "opponent_draws_and_red_flags_hidden": true,
+  "artifact_hashes": {
+    "base_predictions.npz": "0338f93d44574e0a97c7a5cfcf27f13d1969ea6929602560f2442a81e756d268",
+    "previous_static_predictions.npz": "92640d405fcebd0aea1e817cbcc44cdb10886ac8fb7fcc961fc957d63cc20fd1",
+    "previous_best_predictions.npz": "9bccd017b1099b26fc5e1f7000d202adb615fbb725d28e36a2fd9192287c9f27",
+    "context_control_predictions.npz": "b56a85f5ea1867d009cc10eab0b737f77f301916534b84603ba517e7b503fab0",
+    "ordinal_predictions.npz": "5e53aa07871184695b1e7d5706b44446edc50c8f3c5db4b0950e9083860c2d0f",
+    "ranked_probability_predictions.npz": "5fe8b26aaa823845b842a7584ab23fd2cd1504b61e53a6987cc4bb0486a25bb6",
+    "tile_structure_predictions.npz": "7824b19677ff322b5f376bb40ce31a0696c89b40154ec7c6e06fab72b76165c5",
+    "latent_transfer_predictions.npz": "0c0ccda2cd5b4bd09ebf1863d49186c8ea65eebf3d572e553f75baa69f39b887",
+    "structure_latent_predictions.npz": "e26c37702470cc15853c9ab0e9e478da4206fc66e6e3926b9e5a98711fd1cecf"
+  },
+  "production_unchanged": true,
+  "previous_studies_unchanged": true,
+  "tensorflow": "2.21.0",
+  "numpy": "2.5.3"
+}

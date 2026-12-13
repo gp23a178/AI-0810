@@ -1,0 +1,146 @@
+{
+  "name": "牌の隣接・つながり特徴",
+  "parameters": 4677,
+  "training_games": 100,
+  "training_positions": 3200,
+  "pretrained_backbone_games": 2000,
+  "epochs": 25,
+  "best_epoch": 25,
+  "development_nll": 0.661285400390625,
+  "training_seconds": 31.278724808999982,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6698906230926513,
+      "development_nll": 0.6654862761497498
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6696129608154296,
+      "development_nll": 0.6651880145072937
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6692678666114807,
+      "development_nll": 0.6648521423339844
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6688279008865357,
+      "development_nll": 0.6645067930221558
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6683546662330627,
+      "development_nll": 0.6640799641609192
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6679916048049926,
+      "development_nll": 0.6637671589851379
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6676138401031494,
+      "development_nll": 0.6635032892227173
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6673067259788513,
+      "development_nll": 0.6632574796676636
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6670503497123719,
+      "development_nll": 0.6631106734275818
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6667974138259888,
+      "development_nll": 0.6628651022911072
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.6665273904800415,
+      "development_nll": 0.6626296043395996
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.6663157224655152,
+      "development_nll": 0.6624541878700256
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.6661265182495117,
+      "development_nll": 0.6623173356056213
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.6659544515609741,
+      "development_nll": 0.6621702909469604
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.6657703065872193,
+      "development_nll": 0.6620694994926453
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.6656369280815124,
+      "development_nll": 0.6619381904602051
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.6654804444313049,
+      "development_nll": 0.6618475914001465
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.6653561902046203,
+      "development_nll": 0.661820113658905
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.6652685022354126,
+      "development_nll": 0.6616775989532471
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.6651472282409668,
+      "development_nll": 0.6616204977035522
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.6650080871582031,
+      "development_nll": 0.6615949273109436
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.6648939943313599,
+      "development_nll": 0.6615903377532959
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.6648782563209533,
+      "development_nll": 0.6614153385162354
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.6647082853317261,
+      "development_nll": 0.6613237261772156
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.664634644985199,
+      "development_nll": 0.661285400390625
+    }
+  ],
+  "weights_sha256": "47f63a421df59d360db4a3fcfbf387dca0fcd0b5c1e818809ae1f7f06b534039",
+  "export_parity": true,
+  "feature_groups": {
+    "basic": true,
+    "structure": true,
+    "latent": false
+  },
+  "objective": "tile_structure"
+}

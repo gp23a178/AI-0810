@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "base_games": 500,
+  "calibration_games": 100,
+  "final_games": 100,
+  "calibration_same_as_previous": true,
+  "untouched_final": true,
+  "splits_disjoint": true,
+  "new_payloads_verified": 400,
+  "frozen_base_unchanged_during_calibration": true,
+  "old_models_unchanged": true,
+  "default_unchanged": true,
+  "training_states": {
+    "base": {
+      "epochs": 12,
+      "optimizer_steps": 590028
+    },
+    "calibration": {
+      "epochs": 12,
+      "optimizer_steps": 117456
+    }
+  },
+  "probability_and_allocation_checks": true,
+  "final_records": 100,
+  "development_records": 100,
+  "d_drive_free_bytes": 8701628416,
+  "new_pipeline_test_executions": 6
+}

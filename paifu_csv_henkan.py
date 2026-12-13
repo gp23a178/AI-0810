@@ -163,12 +163,19 @@ def convert_one(job):
                 w.writerow([r[name] for name in REFERENCE_COLUMNS])
                 xw.writerow([r[name] for name in REFERENCE_EXTRA_COLUMNS])
                 rows+=1
+            f.flush();xf.flush()
+            os.fsync(f.fileno());os.fsync(xf.fileno())
         if not rows:raise ValueError('局面が0件です')
         tmp.replace(final);xtmp.replace(extra)
         marker=dict(schema_version=4,fingerprint=fingerprint,rows=rows,csv_size=final.stat().st_size,meta_size=extra.stat().st_size)
         dtmp=done.with_suffix('.json.partial')
-        dtmp.write_text(json.dumps(marker))
+        with dtmp.open('w') as f:
+            f.write(json.dumps(marker));f.flush();os.fsync(f.fileno())
         dtmp.replace(done)
+        if os.name!='nt':
+            descriptor=os.open(done.parent,os.O_RDONLY)
+            try:os.fsync(descriptor)
+            finally:os.close(descriptor)
         return dict(c,csv_file=str(final.relative_to(out)),meta_file=str(extra.relative_to(out)),training_rows=rows,resumed=False),None
     except Exception as exc:
         tmp.unlink(missing_ok=True);xtmp.unlink(missing_ok=True)

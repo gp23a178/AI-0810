@@ -1,0 +1,1179 @@
+{
+  "models": {
+    "base": {
+      "name": "履歴2000・固定基準",
+      "matches": {
+        "value": 5.895208333333334,
+        "ci95": [
+          5.823125,
+          5.9664609375
+        ]
+      },
+      "nll": {
+        "value": 0.6690235190298043,
+        "ci95": [
+          0.6646210785099105,
+          0.6735141181758806
+        ]
+      },
+      "mae": {
+        "value": 0.42234349017882644,
+        "ci95": [
+          0.4192331586569348,
+          0.4254853260674776
+        ]
+      }
+    },
+    "previous_static": {
+      "name": "前回の局面補正100・固定",
+      "matches": {
+        "value": 5.910416666666666,
+        "ci95": [
+          5.839684895833334,
+          5.979479166666667
+        ]
+      },
+      "nll": {
+        "value": 0.6667383474462173,
+        "ci95": [
+          0.662476516639485,
+          0.6710844376227435
+        ]
+      },
+      "mae": {
+        "value": 0.422931740199894,
+        "ci95": [
+          0.41993881696284974,
+          0.42594850142616614
+        ]
+      }
+    },
+    "previous_best": {
+      "name": "前回の手出し起点補正100・固定",
+      "matches": {
+        "value": 5.9159375,
+        "ci95": [
+          5.845416666666667,
+          5.9845859374999995
+        ]
+      },
+      "nll": {
+        "value": 0.6663353014927285,
+        "ci95": [
+          0.6620744755688835,
+          0.6706789192498899
+        ]
+      },
+      "mae": {
+        "value": 0.4211521640838299,
+        "ci95": [
+          0.4181717301673427,
+          0.4241448179297325
+        ]
+      }
+    },
+    "context_control": {
+      "name": "今回の軽量補正・対照",
+      "matches": {
+        "value": 5.917916666666667,
+        "ci95": [
+          5.8469765625,
+          5.9871875
+        ]
+      },
+      "nll": {
+        "value": 0.6663700051401176,
+        "ci95": [
+          0.6621015326369043,
+          0.6707316729975682
+        ]
+      },
+      "mae": {
+        "value": 0.42189997447502414,
+        "ci95": [
+          0.41890655333883026,
+          0.4249118079674456
+        ]
+      }
+    },
+    "ordinal": {
+      "name": "0〜4枚の順序付き累積学習",
+      "matches": {
+        "value": 5.917395833333333,
+        "ci95": [
+          5.8463489583333335,
+          5.98625
+        ]
+      },
+      "nll": {
+        "value": 0.6665317322226132,
+        "ci95": [
+          0.662249394790799,
+          0.6708985197310354
+        ]
+      },
+      "mae": {
+        "value": 0.4228779361265312,
+        "ci95": [
+          0.41987021772905747,
+          0.4259016305208594
+        ]
+      }
+    },
+    "ranked_probability": {
+      "name": "累積確率の距離損失",
+      "matches": {
+        "value": 5.918229166666666,
+        "ci95": [
+          5.847289062500001,
+          5.987395833333333
+        ]
+      },
+      "nll": {
+        "value": 0.6663737487792969,
+        "ci95": [
+          0.6621064544191547,
+          0.6707370252983242
+        ]
+      },
+      "mae": {
+        "value": 0.4228758078865089,
+        "ci95": [
+          0.4198708172527965,
+          0.42590024968518436
+        ]
+      }
+    },
+    "tile_structure": {
+      "name": "牌の隣接・つながり特徴",
+      "matches": {
+        "value": 5.9471875,
+        "ci95": [
+          5.8765625,
+          6.0175
+        ]
+      },
+      "nll": {
+        "value": 0.664079111510632,
+        "ci95": [
+          0.6597360843209659,
+          0.6685013668209899
+        ]
+      },
+      "mae": {
+        "value": 0.4216517234401682,
+        "ci95": [
+          0.4186123211089822,
+          0.42469849871946164
+        ]
+      }
+    },
+    "latent_transfer": {
+      "name": "凍結した履歴表現の転移",
+      "matches": {
+        "value": 5.898645833333333,
+        "ci95": [
+          5.827080729166667,
+          5.969791666666667
+        ]
+      },
+      "nll": {
+        "value": 0.6685096344293333,
+        "ci95": [
+          0.6641524662691004,
+          0.6730059462902592
+        ]
+      },
+      "mae": {
+        "value": 0.42065412921297807,
+        "ci95": [
+          0.4176556614081977,
+          0.4236928060362676
+        ]
+      }
+    },
+    "structure_latent": {
+      "name": "牌構造＋凍結表現",
+      "matches": {
+        "value": 5.916041666666667,
+        "ci95": [
+          5.844375,
+          5.985731770833333
+        ]
+      },
+      "nll": {
+        "value": 0.667455368789972,
+        "ci95": [
+          0.6631014656366087,
+          0.6719442924050725
+        ]
+      },
+      "mae": {
+        "value": 0.42108955479099447,
+        "ci95": [
+          0.418078619966228,
+          0.42413426669619925
+        ]
+      }
+    }
+  },
+  "fits": {
+    "context_control": {
+      "name": "今回の軽量補正・対照",
+      "parameters": 4677,
+      "training_games": 100,
+      "training_positions": 3200,
+      "pretrained_backbone_games": 2000,
+      "epochs": 25,
+      "best_epoch": 25,
+      "development_nll": 0.6634736657142639,
+      "training_seconds": 33.96808227200003,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6699034118652344,
+          "development_nll": 0.6655316352844238
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6696725392341614,
+          "development_nll": 0.6652845740318298
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6694108629226685,
+          "development_nll": 0.6650393605232239
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6691002702713013,
+          "development_nll": 0.6647331714630127
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.668751347064972,
+          "development_nll": 0.6644397377967834
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6684969782829284,
+          "development_nll": 0.6642109751701355
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6682700514793396,
+          "development_nll": 0.6640166640281677
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6681350827217102,
+          "development_nll": 0.6639224290847778
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6680321741104126,
+          "development_nll": 0.6638033390045166
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6679413914680481,
+          "development_nll": 0.6637632846832275
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6678848123550415,
+          "development_nll": 0.6636970043182373
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.667842435836792,
+          "development_nll": 0.6636995673179626
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6678170847892761,
+          "development_nll": 0.663665771484375
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6677708411216736,
+          "development_nll": 0.6636034250259399
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6677342939376831,
+          "development_nll": 0.6636435389518738
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.6677187204360961,
+          "development_nll": 0.6635991334915161
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6676559925079346,
+          "development_nll": 0.6635440587997437
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6676306438446045,
+          "development_nll": 0.6635227203369141
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.6676021432876587,
+          "development_nll": 0.6635109782218933
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.6675901985168458,
+          "development_nll": 0.6635086536407471
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6675883865356446,
+          "development_nll": 0.663520336151123
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.6675530815124512,
+          "development_nll": 0.6634843945503235
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.6675466346740723,
+          "development_nll": 0.6634798049926758
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.6675331902503967,
+          "development_nll": 0.6634745597839355
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.6675249361991882,
+          "development_nll": 0.6634736657142639
+        }
+      ],
+      "weights_sha256": "7eb6feb8cd35c51b8d166b67999c58e0fa3055f63afaa95773c12a9f10719cbe",
+      "export_parity": true,
+      "feature_groups": {
+        "basic": true,
+        "structure": false,
+        "latent": false
+      },
+      "objective": "context_control"
+    },
+    "ordinal": {
+      "name": "0〜4枚の順序付き累積学習",
+      "parameters": 4644,
+      "training_games": 100,
+      "training_positions": 3200,
+      "pretrained_backbone_games": 2000,
+      "epochs": 25,
+      "best_epoch": 24,
+      "development_nll": 0.6636387705802917,
+      "training_seconds": 47.005187044000024,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7635567498207092,
+          "development_nll": 0.6655046343803406
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.763352837562561,
+          "development_nll": 0.6653791069984436
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.763159248828888,
+          "development_nll": 0.6652143001556396
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.7628892111778259,
+          "development_nll": 0.6649531126022339
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.7625425958633423,
+          "development_nll": 0.6646986603736877
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.7622185230255127,
+          "development_nll": 0.6644473075866699
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.7619341731071472,
+          "development_nll": 0.6642428636550903
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.7617426109313965,
+          "development_nll": 0.6641067862510681
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.7616040420532226,
+          "development_nll": 0.6639860272407532
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.7614922618865967,
+          "development_nll": 0.663927435874939
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.7614208364486694,
+          "development_nll": 0.6638693809509277
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.7613674759864807,
+          "development_nll": 0.6638405919075012
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.7613331556320191,
+          "development_nll": 0.6637997627258301
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.7612814807891846,
+          "development_nll": 0.6637567281723022
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.7612512135505676,
+          "development_nll": 0.6637624502182007
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.7612293672561645,
+          "development_nll": 0.6637603044509888
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.7611748266220093,
+          "development_nll": 0.6637028455734253
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.7611449360847473,
+          "development_nll": 0.6636837720870972
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.7611217164993286,
+          "development_nll": 0.6636732816696167
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.7611079835891723,
+          "development_nll": 0.6636675596237183
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.7611057877540588,
+          "development_nll": 0.6636669635772705
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.7610717439651489,
+          "development_nll": 0.663648784160614
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.7610647130012512,
+          "development_nll": 0.6636413931846619
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.7610531115531921,
+          "development_nll": 0.6636387705802917
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.7610446715354919,
+          "development_nll": 0.6636326313018799
+        }
+      ],
+      "weights_sha256": "d771bf2a28695980c87a8598d61d9a4915cbf167516d6810f2f93245c9ed85f7",
+      "export_parity": true,
+      "feature_groups": {
+        "basic": true,
+        "structure": false,
+        "latent": false
+      },
+      "objective": "ordinal"
+    },
+    "ranked_probability": {
+      "name": "累積確率の距離損失",
+      "parameters": 4677,
+      "training_games": 100,
+      "training_positions": 3200,
+      "pretrained_backbone_games": 2000,
+      "epochs": 25,
+      "best_epoch": 24,
+      "development_nll": 0.663467288017273,
+      "training_seconds": 34.52264501799999,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6992879056930542,
+          "development_nll": 0.665532112121582
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6990467667579651,
+          "development_nll": 0.6652864813804626
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6987731885910035,
+          "development_nll": 0.6650387048721313
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6984461641311646,
+          "development_nll": 0.6647310853004456
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6980778431892395,
+          "development_nll": 0.664431095123291
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6978082799911499,
+          "development_nll": 0.6642014980316162
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6975692963600159,
+          "development_nll": 0.6640105247497559
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6974275708198547,
+          "development_nll": 0.6639128923416138
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6973228979110718,
+          "development_nll": 0.6637975573539734
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6972269248962403,
+          "development_nll": 0.6637581586837769
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6971676063537597,
+          "development_nll": 0.6636911034584045
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.697122905254364,
+          "development_nll": 0.663690447807312
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6970960140228272,
+          "development_nll": 0.6636605262756348
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6970470857620239,
+          "development_nll": 0.6635992527008057
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6970090889930725,
+          "development_nll": 0.6636356115341187
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.696993100643158,
+          "development_nll": 0.6635947823524475
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6969288778305054,
+          "development_nll": 0.6635380983352661
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6969022154808044,
+          "development_nll": 0.663516104221344
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.6968718957901001,
+          "development_nll": 0.6635043621063232
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.6968594717979432,
+          "development_nll": 0.6635018587112427
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6968572545051575,
+          "development_nll": 0.6635119318962097
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.696820297241211,
+          "development_nll": 0.663477897644043
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.6968139266967773,
+          "development_nll": 0.6634734869003296
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.696799852848053,
+          "development_nll": 0.663467288017273
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.6967923569679261,
+          "development_nll": 0.6634610295295715
+        }
+      ],
+      "weights_sha256": "7761779048c055e72763fc6aed85b17f21ad969e5db64b9cba14b855ccd2489d",
+      "export_parity": true,
+      "feature_groups": {
+        "basic": true,
+        "structure": false,
+        "latent": false
+      },
+      "objective": "ranked_probability"
+    },
+    "tile_structure": {
+      "name": "牌の隣接・つながり特徴",
+      "parameters": 4677,
+      "training_games": 100,
+      "training_positions": 3200,
+      "pretrained_backbone_games": 2000,
+      "epochs": 25,
+      "best_epoch": 25,
+      "development_nll": 0.661285400390625,
+      "training_seconds": 31.278724808999982,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6698906230926513,
+          "development_nll": 0.6654862761497498
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6696129608154296,
+          "development_nll": 0.6651880145072937
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6692678666114807,
+          "development_nll": 0.6648521423339844
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6688279008865357,
+          "development_nll": 0.6645067930221558
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6683546662330627,
+          "development_nll": 0.6640799641609192
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6679916048049926,
+          "development_nll": 0.6637671589851379
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6676138401031494,
+          "development_nll": 0.6635032892227173
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6673067259788513,
+          "development_nll": 0.6632574796676636
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6670503497123719,
+          "development_nll": 0.6631106734275818
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6667974138259888,
+          "development_nll": 0.6628651022911072
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6665273904800415,
+          "development_nll": 0.6626296043395996
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6663157224655152,
+          "development_nll": 0.6624541878700256
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6661265182495117,
+          "development_nll": 0.6623173356056213
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6659544515609741,
+          "development_nll": 0.6621702909469604
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6657703065872193,
+          "development_nll": 0.6620694994926453
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.6656369280815124,
+          "development_nll": 0.6619381904602051
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6654804444313049,
+          "development_nll": 0.6618475914001465
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6653561902046203,
+          "development_nll": 0.661820113658905
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.6652685022354126,
+          "development_nll": 0.6616775989532471
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.6651472282409668,
+          "development_nll": 0.6616204977035522
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6650080871582031,
+          "development_nll": 0.6615949273109436
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.6648939943313599,
+          "development_nll": 0.6615903377532959
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.6648782563209533,
+          "development_nll": 0.6614153385162354
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.6647082853317261,
+          "development_nll": 0.6613237261772156
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.664634644985199,
+          "development_nll": 0.661285400390625
+        }
+      ],
+      "weights_sha256": "47f63a421df59d360db4a3fcfbf387dca0fcd0b5c1e818809ae1f7f06b534039",
+      "export_parity": true,
+      "feature_groups": {
+        "basic": true,
+        "structure": true,
+        "latent": false
+      },
+      "objective": "tile_structure"
+    },
+    "latent_transfer": {
+      "name": "凍結した履歴表現の転移",
+      "parameters": 4677,
+      "training_games": 100,
+      "training_positions": 3200,
+      "pretrained_backbone_games": 2000,
+      "epochs": 24,
+      "best_epoch": 20,
+      "development_nll": 0.6651815176010132,
+      "training_seconds": 29.099002023000025,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6699000644683838,
+          "development_nll": 0.6655789017677307
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6696907043457031,
+          "development_nll": 0.665528416633606
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6695356726646423,
+          "development_nll": 0.6655284762382507
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6693708038330078,
+          "development_nll": 0.6655296683311462
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.669215223789215,
+          "development_nll": 0.6654648780822754
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6691055941581726,
+          "development_nll": 0.6654683947563171
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6689893674850463,
+          "development_nll": 0.6654382944107056
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6688757514953614,
+          "development_nll": 0.665413498878479
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6687489914894104,
+          "development_nll": 0.6653984189033508
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6686247110366821,
+          "development_nll": 0.6653745174407959
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6684931707382202,
+          "development_nll": 0.6653498411178589
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6683488535881043,
+          "development_nll": 0.6653326153755188
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.668200569152832,
+          "development_nll": 0.6652956604957581
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6680501222610473,
+          "development_nll": 0.6652768850326538
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6679095387458801,
+          "development_nll": 0.6652611494064331
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.6677680253982544,
+          "development_nll": 0.6652358174324036
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6676171588897705,
+          "development_nll": 0.6652094125747681
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6674823808670044,
+          "development_nll": 0.6652019023895264
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.6673385739326477,
+          "development_nll": 0.6651952266693115
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.667222979068756,
+          "development_nll": 0.6651815176010132
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6670979905128479,
+          "development_nll": 0.6651972532272339
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.6669752979278565,
+          "development_nll": 0.6651847958564758
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.6668516707420349,
+          "development_nll": 0.6651723384857178
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.6667892241477966,
+          "development_nll": 0.6651774048805237
+        }
+      ],
+      "weights_sha256": "f1b647c3a25b13cacba639fc2bfeef21a6a2c89471e81f92868b674c67f9bc60",
+      "export_parity": true,
+      "feature_groups": {
+        "basic": true,
+        "structure": false,
+        "latent": true
+      },
+      "objective": "latent_transfer"
+    },
+    "structure_latent": {
+      "name": "牌構造＋凍結表現",
+      "parameters": 4677,
+      "training_games": 100,
+      "training_positions": 3200,
+      "pretrained_backbone_games": 2000,
+      "epochs": 20,
+      "best_epoch": 16,
+      "development_nll": 0.6643562316894531,
+      "training_seconds": 24.035800265000034,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6698805475234986,
+          "development_nll": 0.6655439138412476
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6696544241905212,
+          "development_nll": 0.6654767990112305
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6694665932655335,
+          "development_nll": 0.6654423475265503
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6692561650276184,
+          "development_nll": 0.6654164791107178
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6689915919303894,
+          "development_nll": 0.6652721166610718
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6686802983283997,
+          "development_nll": 0.6651663780212402
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6682782888412475,
+          "development_nll": 0.665047287940979
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6678672766685486,
+          "development_nll": 0.6648704409599304
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6674004697799683,
+          "development_nll": 0.6647515296936035
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.666948812007904,
+          "development_nll": 0.664647102355957
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6665382361412049,
+          "development_nll": 0.664557695388794
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6661398839950562,
+          "development_nll": 0.6644876003265381
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6658215832710266,
+          "development_nll": 0.664427638053894
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6654486060142517,
+          "development_nll": 0.664441704750061
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6651613235473632,
+          "development_nll": 0.6645652055740356
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.6648853921890259,
+          "development_nll": 0.6643562316894531
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6647150087356567,
+          "development_nll": 0.6643511056900024
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6645844125747681,
+          "development_nll": 0.6643636226654053
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.6644438767433166,
+          "development_nll": 0.664369523525238
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.6643853545188904,
+          "development_nll": 0.6643542051315308
+        }
+      ],
+      "weights_sha256": "1406a7ffc018496febda094f164ffab2ec0fd4b3fa3b0fbcdea0c2385fa210d3",
+      "export_parity": true,
+      "feature_groups": {
+        "basic": true,
+        "structure": true,
+        "latent": true
+      },
+      "objective": "structure_latent"
+    }
+  },
+  "test_games": 100,
+  "positions": 3200,
+  "selected_on_development": "tile_structure",
+  "models_fitted_before_final_labels": true,
+  "production_unchanged": true,
+  "differences_vs_previous_best": {
+    "context_control": {
+      "value": 0.001979166666666643,
+      "ci95": [
+        -0.004479166666666146,
+        0.00833333333333286
+      ],
+      "familywise95_bonferroni": [
+        -0.006354166666666517,
+        0.010520833333333535
+      ]
+    },
+    "ordinal": {
+      "value": 0.0014583333333328952,
+      "ci95": [
+        -0.005625000000000213,
+        0.008333333333333748
+      ],
+      "familywise95_bonferroni": [
+        -0.007951822916667128,
+        0.01083333333333325
+      ]
+    },
+    "ranked_probability": {
+      "value": 0.0022916666666663588,
+      "ci95": [
+        -0.004062499999999858,
+        0.008541666666666892
+      ],
+      "familywise95_bonferroni": [
+        -0.006041666666666501,
+        0.01083333333333325
+      ]
+    },
+    "tile_structure": {
+      "value": 0.03125,
+      "ci95": [
+        0.018958333333333854,
+        0.04395833333333332
+      ],
+      "familywise95_bonferroni": [
+        0.01486067708333344,
+        0.04795182291666654
+      ]
+    },
+    "latent_transfer": {
+      "value": -0.017291666666666927,
+      "ci95": [
+        -0.028645833333333037,
+        -0.005729166666666785
+      ],
+      "familywise95_bonferroni": [
+        -0.032430989583333146,
+        -0.0018398437500001408
+      ]
+    },
+    "structure_latent": {
+      "value": 0.00010416666666657193,
+      "ci95": [
+        -0.012919270833333994,
+        0.01312499999999961
+      ],
+      "familywise95_bonferroni": [
+        -0.01687499999999975,
+        0.017743489583333733
+      ]
+    }
+  },
+  "feature_differences": {
+    "ordinal": {
+      "value": -0.0005208333333337478,
+      "ci95": [
+        -0.0048958333333333215,
+        0.003958333333333286
+      ]
+    },
+    "ranked_probability": {
+      "value": 0.0003124999999997158,
+      "ci95": [
+        -0.0011458333333331794,
+        0.001875000000000071
+      ]
+    },
+    "tile_structure": {
+      "value": 0.029270833333333357,
+      "ci95": [
+        0.017812499999999787,
+        0.04156249999999952
+      ]
+    },
+    "latent_transfer": {
+      "value": -0.01927083333333357,
+      "ci95": [
+        -0.02989583333333279,
+        -0.008330729166666256
+      ]
+    },
+    "structure_latent": {
+      "value": -0.001875000000000071,
+      "ci95": [
+        -0.014270833333333677,
+        0.010416666666666963
+      ]
+    }
+  },
+  "elapsed_seconds": 675.8448173999786
+}

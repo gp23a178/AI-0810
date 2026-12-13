@@ -1,0 +1,62 @@
+{
+  "complete": true,
+  "production_unchanged": true,
+  "datasets_disjoint": true,
+  "models": {
+    "counts_aux500": {
+      "model_name": "枚数モデル・500対局・テンパイ／ロン補助学習",
+      "variant": "counts_aux500",
+      "parameters": 130331,
+      "best_epoch": 20,
+      "completed_epochs": 26,
+      "development_nll": 0.6869959239738426,
+      "weights_sha256": "3c13d1b37efcfd253c273900861cc703d4e70a85baa1fd6aac9f306f82e3719c",
+      "protocol_sha256": "7f9e772104cd75861c9a6a3dfa8fc9f143b96fa73ad1285a32a07f39a11d1860",
+      "training_games": 500,
+      "production_changes": false,
+      "inference_uses_true_hand": false
+    },
+    "counts_aux": {
+      "model_name": "枚数モデル・2000対局・テンパイ／ロン補助学習",
+      "variant": "counts_aux",
+      "parameters": 130331,
+      "best_epoch": 30,
+      "completed_epochs": 30,
+      "development_nll": 0.6741713662853835,
+      "weights_sha256": "8c5b9d0e939593dc8bae4f64b399cf71dcfa0ede01e8def96030ab3067722df1",
+      "protocol_sha256": "7f9e772104cd75861c9a6a3dfa8fc9f143b96fa73ad1285a32a07f39a11d1860",
+      "training_games": 2000,
+      "production_changes": false,
+      "inference_uses_true_hand": false
+    },
+    "history_joint": {
+      "model_name": "打牌履歴Transformer・手牌生成・2000対局",
+      "variant": "history_joint",
+      "parameters": 265656,
+      "best_epoch": 27,
+      "completed_epochs": 30,
+      "development_nll": 0.6675159719743625,
+      "weights_sha256": "00af561a3cbbc62c63074735a9ed05329f0821a6c85bad2572db11aea2adb70b",
+      "protocol_sha256": "7f9e772104cd75861c9a6a3dfa8fc9f143b96fa73ad1285a32a07f39a11d1860",
+      "training_games": 2000,
+      "production_changes": false,
+      "inference_uses_true_hand": false
+    },
+    "history_joint_aux": {
+      "model_name": "打牌履歴Transformer・手牌生成・テンパイ／ロン補助学習・2000対局",
+      "variant": "history_joint_aux",
+      "parameters": 265656,
+      "best_epoch": 30,
+      "completed_epochs": 30,
+      "development_nll": 0.6741024622929301,
+      "weights_sha256": "46e15b938642a2f3ff9d39d222c19a4f6aea3a9ec1f1650870e80f551a31bcae",
+      "protocol_sha256": "7f9e772104cd75861c9a6a3dfa8fc9f143b96fa73ad1285a32a07f39a11d1860",
+      "training_games": 2000,
+      "production_changes": false,
+      "inference_uses_true_hand": false
+    }
+  },
+  "final_games": 300,
+  "report_sha256": "98a4a8c6f803ada3671f3352cb13363f4ab197fa92dc00a59547120e443d3506",
+  "summary_sha256": "446e6e77248ec5110f1988a2d85616a65a27e485e1a7de158c5d77f03a2d5336"
+}

@@ -1,0 +1,43 @@
+{
+  "name": "小型100・基本特徴",
+  "variant": "small_static",
+  "parameters": 112222,
+  "training_games": 100,
+  "training_positions": 3200,
+  "pretrained_backbone_games": 0,
+  "epochs": 5,
+  "best_epoch": 2,
+  "development_nll": 0.6949524283409119,
+  "training_seconds": 2.021655084999992,
+  "weights_sha256": "fa62e55d065cc33a50e96f967128b3636432935a434c6af4ea2cbf8a246f1d62",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7063354516029358,
+      "development_nll": 0.6960112452507019
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6857417249679565,
+      "development_nll": 0.6949524283409119
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6680882811546326,
+      "development_nll": 0.6982508301734924
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6476279330253601,
+      "development_nll": 0.7057156562805176
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6295155835151672,
+      "development_nll": 0.7093988060951233
+    }
+  ],
+  "export_parity": true,
+  "inference_uses_true_hands": false,
+  "normalization_train_only": true
+}

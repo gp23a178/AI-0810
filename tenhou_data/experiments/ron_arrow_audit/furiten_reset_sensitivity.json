@@ -1,0 +1,15 @@
+{
+  "primary_rule": "frozen draw-turn discard reset; preserve off-turn call furiten",
+  "alternative": "broader reset on every own discard, including off-turn call",
+  "not_used_for_selection": true,
+  "counts": {
+    "changed_positive_to_negative": 0,
+    "changed_negative_to_positive": 0,
+    "alternative_tp": 72,
+    "alternative_fp": 332,
+    "alternative_fn": 3128,
+    "games": 200,
+    "games_requiring_alternative_replay": 10
+  },
+  "affected_games": []
+}

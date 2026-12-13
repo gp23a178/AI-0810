@@ -1,0 +1,118 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796507629.130371     708 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796507630.459455     708 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Feature arrays base 10 / 500
+Feature arrays base 20 / 500
+Feature arrays base 30 / 500
+Feature arrays base 40 / 500
+Feature arrays base 50 / 500
+Feature arrays base 60 / 500
+Feature arrays base 70 / 500
+Feature arrays base 80 / 500
+Feature arrays base 90 / 500
+Feature arrays base 100 / 500
+Feature arrays base 110 / 500
+Feature arrays base 120 / 500
+Feature arrays base 130 / 500
+Feature arrays base 140 / 500
+Feature arrays base 150 / 500
+Feature arrays base 160 / 500
+Feature arrays base 170 / 500
+Feature arrays base 180 / 500
+Feature arrays base 190 / 500
+Feature arrays base 200 / 500
+Feature arrays base 210 / 500
+Feature arrays base 220 / 500
+Feature arrays base 230 / 500
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796509310.218117    1128 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796509312.583559    1128 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Feature arrays base 240 / 500
+Feature arrays base 250 / 500
+Feature arrays base 260 / 500
+Feature arrays base 270 / 500
+Feature arrays base 280 / 500
+Feature arrays base 290 / 500
+Feature arrays base 300 / 500
+Feature arrays base 310 / 500
+Feature arrays base 320 / 500
+Feature arrays base 330 / 500
+Feature arrays base 340 / 500
+Feature arrays base 350 / 500
+Feature arrays base 360 / 500
+Feature arrays base 370 / 500
+Feature arrays base 380 / 500
+Feature arrays base 390 / 500
+Feature arrays base 400 / 500
+Feature arrays base 410 / 500
+Feature arrays base 420 / 500
+Feature arrays base 430 / 500
+Feature arrays base 440 / 500
+Feature arrays base 450 / 500
+Feature arrays base 460 / 500
+
+--- resume 2026-12-06 07:25:13 ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796509513.629685    1872 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796509514.728452    1872 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Feature arrays base 470 / 500
+Feature arrays base 480 / 500
+Feature arrays base 490 / 500
+Feature arrays base 500 / 500
+Training base games 500 rows 6293604 steps/epoch 49169
+/home/p-user/WSL/venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/12
+Durable epoch base 1 seconds 103.1
+49169/49169 - 103s - 2ms/step - count_accuracy: 0.7073 - loss: 0.7002
+Epoch 2/12
+Durable epoch base 2 seconds 101.0
+49169/49169 - 101s - 2ms/step - count_accuracy: 0.7075 - loss: 0.6992
+Epoch 3/12
+Durable epoch base 3 seconds 100.6
+49169/49169 - 101s - 2ms/step - count_accuracy: 0.7075 - loss: 0.6988
+Epoch 4/12
+Durable epoch base 4 seconds 100.0
+49169/49169 - 100s - 2ms/step - count_accuracy: 0.7075 - loss: 0.6987
+Epoch 5/12
+Durable epoch base 5 seconds 100.7
+49169/49169 - 101s - 2ms/step - count_accuracy: 0.7075 - loss: 0.6986
+Epoch 6/12
+Durable epoch base 6 seconds 101.9
+49169/49169 - 102s - 2ms/step - count_accuracy: 0.7075 - loss: 0.6986
+Epoch 7/12
+Durable epoch base 7 seconds 108.8
+49169/49169 - 109s - 2ms/step - count_accuracy: 0.7075 - loss: 0.6986
+Epoch 8/12
+Durable epoch base 8 seconds 106.0
+49169/49169 - 106s - 2ms/step - count_accuracy: 0.7076 - loss: 0.6985
+Epoch 9/12
+Durable epoch base 9 seconds 101.4
+49169/49169 - 101s - 2ms/step - count_accuracy: 0.7075 - loss: 0.6985
+Epoch 10/12
+Durable epoch base 10 seconds 100.2
+49169/49169 - 100s - 2ms/step - count_accuracy: 0.7076 - loss: 0.6985
+Epoch 11/12
+Durable epoch base 11 seconds 99.8
+49169/49169 - 100s - 2ms/step - count_accuracy: 0.7075 - loss: 0.6985
+Epoch 12/12
+Durable epoch base 12 seconds 100.0
+49169/49169 - 100s - 2ms/step - count_accuracy: 0.7076 - loss: 0.6985
+Exported pifw_count_distribution_0to4_base500
+
+--- resume 2026-12-06 07:56:53 ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796511413.783621    8299 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796511416.226499    8299 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Completed model exists /home/p-user/WSL/AI-0810/tenhou_data/models/500_games/pifw_count_distribution_0to4_base500
+
+--- resume 2026-12-06 07:58:42 ---
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796511522.809628    8744 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796511523.871215    8744 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Completed model exists /home/p-user/WSL/AI-0810/tenhou_data/models/500_games/pifw_count_distribution_0to4_base500

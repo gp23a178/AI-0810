@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "seed": 2026120901,
+  "sources": {
+    "bounded.py": "4d7886367883eebf61baa7293cf1374e61b6faadf2223515863acf6c0e3e9d46",
+    "common.py": "4ed89220710840b91f36e9bff7e2313066fd0be33919814b108aef53c91cf993",
+    "data.py": "bf330590a4e5f964921ff7f5511e554dddf445a04247956188f669673235a692",
+    "diagnose_boundary.py": "27ee54b7f62c6126df994d80b199c77630baecc6b664e76071c010adfa8c14ca",
+    "diagnose_oracle.py": "d64e8496b3a4e32bcc4b1662233d20c51b10efd66396305d757e37141dac7156",
+    "evaluate.py": "146ab89f0ebaf91cf26f4411d6bd7fd8af603791fbec014263f14e77c53854e2",
+    "models.py": "19d37398187beebce711127769b5d330e30c6a4ce706cfcae2c65da8b565ce82",
+    "oracle.py": "f2dca7fd627e036513a1280ab331235dfa6d6b1ec8cce629b2f435c72f9ff8e4",
+    "report.py": "4bfec81f625adadf907ca6ce63f1575a4ca354aa602570798c9de7aa1ae759ae",
+    "run.py": "dc838ed0ec4002fab36cd023ab1e02dbdf95ba98f3b4be1c0c4a2bea0db959b9",
+    "smoke_inference.py": "f81f47f86d025e50cacda07b7d68b5679c6e682b58cdf4e3c37f83c1af377c9c",
+    "tests.py": "eb9bbccae17a3ce282e291110b8ca200c161f3020646dfcad599c96fef6a6348",
+    "train.py": "948528b312128178872ca188095032a16e97abc96c46b87a30cdbb453dc62806"
+  },
+  "datasets_sha256": "4ed94515963e8ac2b5fea55d67dbbb9ad865e70dbf12dd650619fa6116df0ed7",
+  "models": [
+    "current",
+    "counts_aux500",
+    "counts_aux",
+    "history_joint",
+    "history_joint_aux"
+  ],
+  "model_names": {
+    "counts_aux500": "枚数モデル・500対局・テンパイ／ロン補助学習",
+    "counts_aux": "枚数モデル・2000対局・テンパイ／ロン補助学習",
+    "history_joint": "打牌履歴Transformer・手牌生成・2000対局",
+    "history_joint_aux": "打牌履歴Transformer・手牌生成・テンパイ／ロン補助学習・2000対局"
+  },
+  "training": {
+    "width": 64,
+    "blocks": 2,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "max_epochs": 30,
+    "minimum_epochs": 8,
+    "patience": 6,
+    "model_selection": "minimum development marginal count NLL; same criterion for every variant"
+  },
+  "points": {
+    "train": 128,
+    "development": 64,
+    "calibration": 64,
+    "threshold": 64,
+    "final": 64
+  },
+  "population": "one hash-fixed observer per game; own draw or chi/pon discard decisions; legal candidate kinds only",
+  "sequence": "all public past events up to 256; other players draw tiles and red status are UNKNOWN",
+  "labels": "actual concealed hands, shanten and legally available ron; training oracle revision 4",
+  "hand_metrics": "all cases: common maximum-expected-overlap allocation from marginal probabilities; true labels used only for scoring",
+  "structured_sample": {
+    "positions_per_game": 8,
+    "samples": 128,
+    "max_proposals": 4096,
+    "selection": "seeded uniformly among sampled positions; shared by all models; no outcome filtering",
+    "conditional": "reject joint sets inconsistent with any publicly riichi opponent being tenpai; need 128 accepted independent proposals",
+    "fallback": "if insufficient accepted sets, report support failure; use raw 128 for structural hand diagnostics, suppress conditional warning"
+  },
+  "calibration": "100 disjoint calibration games: scalar count temperature for new models; union-logit Platt for all models; physical/public-safe masks retained",
+  "warning_thresholds": [
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "warning_selection": "threshold100 only: precision>=.8 and warnings>=100 and >=20 warning games, maximize recall; otherwise diagnostic best precision with >=100 warnings",
+  "final_lock": "all weights, probability calibration and thresholds frozen before opening final300",
+  "uncertainty": "20000 whole-game bootstrap resamples; paired differences on identical games; one training seed per variant",
+  "production_changes": false
+}

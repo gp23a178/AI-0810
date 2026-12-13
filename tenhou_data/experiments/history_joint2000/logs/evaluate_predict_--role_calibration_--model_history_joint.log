@@ -1,0 +1,15 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797005163.730281   78448 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797005164.864840   78448 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1797005166.173925   78448 util.cc:131] oneDNN supports DT_INT32 only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+predict calibration history_joint 10 / 100
+predict calibration history_joint 20 / 100
+predict calibration history_joint 30 / 100
+predict calibration history_joint 40 / 100
+predict calibration history_joint 50 / 100
+predict calibration history_joint 60 / 100
+predict calibration history_joint 70 / 100
+predict calibration history_joint 80 / 100
+predict calibration history_joint 90 / 100
+predict calibration history_joint 100 / 100

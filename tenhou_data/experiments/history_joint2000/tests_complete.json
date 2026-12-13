@@ -1,0 +1,21 @@
+{
+  "input_cases": 448,
+  "future_prefix_cases": 29,
+  "recorded_ron_regression": {
+    "draw_turn_discards": 500,
+    "recorded_ron_verified": 3,
+    "shape_pass_offers": 3,
+    "river_furiten_offers_not_extra_pass": 1,
+    "eligible_positions": 133,
+    "selected_positions": 128
+  },
+  "hidden_draws_masked": true,
+  "decoder_causal": true,
+  "teacher_changes_do_not_change_prediction": true,
+  "suit_augmentation_physical": true,
+  "sampled_joint_sets": 256,
+  "physical_constraints": true,
+  "checkpoint_optimizer_and_rng_parity": true,
+  "stream_shuffle_bucket_augmentation_resume_parity": true,
+  "saved_model_public_signature_and_parity": true
+}

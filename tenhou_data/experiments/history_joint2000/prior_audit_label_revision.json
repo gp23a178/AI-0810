@@ -1,0 +1,31 @@
+{
+  "old_final_games": 200,
+  "new_final_opened": false,
+  "label_revision": 4,
+  "changed_games": [],
+  "added_positives": 0,
+  "policy_unchanged": {
+    "family": "conditional_union",
+    "threshold": 0.015625
+  },
+  "tp": 72,
+  "fp": 332,
+  "fn": 3128,
+  "warnings": 404,
+  "precision": {
+    "value": 0.1782178217821782,
+    "ci95": [
+      0.13802798562206575,
+      0.21794871794871795
+    ]
+  },
+  "recall": {
+    "value": 0.0225,
+    "ci95": [
+      0.01535938239288194,
+      0.031015045264974384
+    ]
+  },
+  "old_report_unchanged": true,
+  "checker_sha256": "940c573e28dbce5a51364a9c9a77256abcaf23c068b41e4f50c9428c338c2791"
+}

@@ -1,0 +1,10556 @@
+{
+  "game_id": "2025081315gm-00a9-0000-b3968ec4",
+  "positions": 64,
+  "counts": {
+    "draw_turn_discards": 346,
+    "recorded_ron_verified": 5,
+    "shape_pass_offers": 5,
+    "eligible_positions": 93,
+    "selected_positions": 64
+  },
+  "max_events": 128,
+  "truncated_positions": 0,
+  "xml_sha256": "06d154d781cf8223a3bae8502c9b235442f96da6770d551c21704d428579ecdb",
+  "observer": 1,
+  "records": [
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            7,
+            7,
+            10,
+            14,
+            14,
+            17,
+            18,
+            19,
+            20,
+            25,
+            27,
+            32,
+            34
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              34
+            ],
+            [],
+            [],
+            []
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            15
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              34
+            ],
+            [],
+            [],
+            []
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              34
+            ],
+            [
+              34
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 0,
+          "wall_left": 68
+        }
+      },
+      "candidates": [
+        6,
+        7,
+        10,
+        14,
+        17,
+        18,
+        19,
+        20,
+        25,
+        27,
+        32,
+        34
+      ],
+      "truth": [],
+      "state_index": 3,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            7,
+            7,
+            14,
+            14,
+            17,
+            18,
+            19,
+            20,
+            22,
+            25,
+            27,
+            32,
+            34
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              34,
+              18
+            ],
+            [
+              10
+            ],
+            [
+              29
+            ],
+            [
+              34
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            15
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              34,
+              18
+            ],
+            [
+              10
+            ],
+            [
+              29
+            ],
+            [
+              34
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              18,
+              34
+            ],
+            [
+              18
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 0,
+          "wall_left": 64
+        }
+      },
+      "candidates": [
+        6,
+        7,
+        14,
+        17,
+        18,
+        19,
+        20,
+        22,
+        25,
+        27,
+        32,
+        34
+      ],
+      "truth": [],
+      "state_index": 11,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            7,
+            7,
+            14,
+            14,
+            17,
+            18,
+            19,
+            20,
+            22,
+            25,
+            27,
+            28,
+            33
+          ],
+          "concealed_sizes": [
+            10,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              34,
+              18,
+              4,
+              14
+            ],
+            [
+              10,
+              34,
+              32
+            ],
+            [
+              29,
+              1,
+              30
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "meld_tiles": [
+            [
+              30,
+              30,
+              30
+            ],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            15
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              34,
+              18,
+              4,
+              14
+            ],
+            [
+              10,
+              34,
+              32
+            ],
+            [
+              29,
+              1,
+              30
+            ],
+            [
+              34,
+              30,
+              34
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              14,
+              34
+            ],
+            [
+              14
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 0,
+          "wall_left": 57
+        }
+      },
+      "candidates": [
+        6,
+        7,
+        14,
+        17,
+        18,
+        19,
+        20,
+        22,
+        25,
+        27,
+        28,
+        33
+      ],
+      "truth": [],
+      "state_index": 27,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            7,
+            7,
+            14,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            22,
+            25,
+            27,
+            33
+          ],
+          "concealed_sizes": [
+            10,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              34,
+              18,
+              4,
+              14,
+              14
+            ],
+            [
+              10,
+              34,
+              32,
+              28
+            ],
+            [
+              29,
+              1,
+              30,
+              28
+            ],
+            [
+              34,
+              34,
+              29
+            ]
+          ],
+          "meld_tiles": [
+            [
+              30,
+              30,
+              30
+            ],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            15
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              34,
+              18,
+              4,
+              14,
+              14
+            ],
+            [
+              10,
+              34,
+              32,
+              28
+            ],
+            [
+              29,
+              1,
+              30,
+              28
+            ],
+            [
+              34,
+              30,
+              34,
+              29
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              14,
+              29
+            ],
+            [
+              14
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 0,
+          "wall_left": 53
+        }
+      },
+      "candidates": [
+        6,
+        7,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        22,
+        25,
+        27,
+        33
+      ],
+      "truth": [],
+      "state_index": 35,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            7,
+            7,
+            14,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            22,
+            25,
+            26,
+            27
+          ],
+          "concealed_sizes": [
+            7,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              34,
+              18,
+              4,
+              14,
+              14,
+              6
+            ],
+            [
+              10,
+              34,
+              32,
+              28,
+              33
+            ],
+            [
+              29,
+              1,
+              30,
+              28,
+              32
+            ],
+            [
+              34,
+              34,
+              29
+            ]
+          ],
+          "meld_tiles": [
+            [
+              30,
+              30,
+              30,
+              8,
+              8,
+              8
+            ],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            15
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [
+              5,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              34,
+              18,
+              4,
+              14,
+              14,
+              6
+            ],
+            [
+              10,
+              34,
+              32,
+              28,
+              33
+            ],
+            [
+              29,
+              1,
+              30,
+              28,
+              32
+            ],
+            [
+              34,
+              30,
+              34,
+              29,
+              8
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              6,
+              8
+            ],
+            [
+              6
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 0,
+          "wall_left": 50
+        }
+      },
+      "candidates": [
+        6,
+        7,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        22,
+        25,
+        26,
+        27
+      ],
+      "truth": [],
+      "state_index": 43,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            7,
+            7,
+            14,
+            14,
+            15,
+            17,
+            18,
+            20,
+            22,
+            22,
+            25,
+            26,
+            27
+          ],
+          "concealed_sizes": [
+            7,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              34,
+              18,
+              4,
+              14,
+              14,
+              6,
+              20
+            ],
+            [
+              10,
+              34,
+              32,
+              28,
+              33,
+              19
+            ],
+            [
+              29,
+              1,
+              30,
+              28,
+              32,
+              33
+            ],
+            [
+              34,
+              34,
+              29,
+              27
+            ]
+          ],
+          "meld_tiles": [
+            [
+              30,
+              30,
+              30,
+              8,
+              8,
+              8
+            ],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            15
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [
+              5,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              34,
+              18,
+              4,
+              14,
+              14,
+              6,
+              20
+            ],
+            [
+              10,
+              34,
+              32,
+              28,
+              33,
+              19
+            ],
+            [
+              29,
+              1,
+              30,
+              28,
+              32,
+              33
+            ],
+            [
+              34,
+              30,
+              34,
+              29,
+              8,
+              27
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              20,
+              27
+            ],
+            [
+              20
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 0,
+          "wall_left": 46
+        }
+      },
+      "candidates": [
+        6,
+        7,
+        14,
+        15,
+        17,
+        18,
+        20,
+        22,
+        25,
+        26,
+        27
+      ],
+      "truth": [],
+      "state_index": 51,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            3,
+            6,
+            7,
+            7,
+            14,
+            14,
+            15,
+            17,
+            20,
+            22,
+            22,
+            25,
+            26,
+            27
+          ],
+          "concealed_sizes": [
+            7,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              34,
+              18,
+              4,
+              14,
+              14,
+              6,
+              20,
+              31
+            ],
+            [
+              10,
+              34,
+              32,
+              28,
+              33,
+              19,
+              18
+            ],
+            [
+              29,
+              1,
+              30,
+              28,
+              32,
+              33,
+              26
+            ],
+            [
+              34,
+              34,
+              29,
+              27,
+              24
+            ]
+          ],
+          "meld_tiles": [
+            [
+              30,
+              30,
+              30,
+              8,
+              8,
+              8
+            ],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "dora_indicators": [
+            15
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [
+              5,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              34,
+              18,
+              4,
+              14,
+              14,
+              6,
+              20,
+              31
+            ],
+            [
+              10,
+              34,
+              32,
+              28,
+              33,
+              19,
+              18
+            ],
+            [
+              29,
+              1,
+              30,
+              28,
+              32,
+              33,
+              26
+            ],
+            [
+              34,
+              30,
+              34,
+              29,
+              8,
+              27,
+              24
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              24,
+              31
+            ],
+            [
+              31
+            ]
+          ],
+          "riichi_bits": 136,
+          "dealer": 0,
+          "round_wind": 0,
+          "wall_left": 42
+        }
+      },
+      "candidates": [
+        3,
+        6,
+        7,
+        14,
+        15,
+        17,
+        20,
+        22,
+        25,
+        26,
+        27
+      ],
+      "truth": [
+        3
+      ],
+      "state_index": 61,
+      "action": 1,
+      "riichi_threat": true
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            3,
+            4,
+            6,
+            7,
+            7,
+            14,
+            14,
+            15,
+            17,
+            20,
+            22,
+            22,
+            25,
+            26
+          ],
+          "concealed_sizes": [
+            7,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              34,
+              18,
+              4,
+              14,
+              14,
+              6,
+              20,
+              31,
+              31,
+              21
+            ],
+            [
+              10,
+              34,
+              32,
+              28,
+              33,
+              19,
+              18,
+              27,
+              26
+            ],
+            [
+              29,
+              1,
+              30,
+              28,
+              32,
+              33,
+              26,
+              9,
+              9
+            ],
+            [
+              34,
+              34,
+              29,
+              27,
+              24,
+              31,
+              33
+            ]
+          ],
+          "meld_tiles": [
+            [
+              30,
+              30,
+              30,
+              8,
+              8,
+              8
+            ],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "dora_indicators": [
+            15
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [
+              5,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              34,
+              18,
+              4,
+              14,
+              14,
+              6,
+              20,
+              31,
+              31,
+              21
+            ],
+            [
+              10,
+              34,
+              32,
+              28,
+              33,
+              19,
+              18,
+              27,
+              26
+            ],
+            [
+              29,
+              1,
+              30,
+              28,
+              32,
+              33,
+              26,
+              9,
+              9
+            ],
+            [
+              34,
+              30,
+              34,
+              29,
+              8,
+              27,
+              24,
+              31,
+              33
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              21,
+              33
+            ],
+            [
+              9,
+              21,
+              26,
+              27,
+              31
+            ]
+          ],
+          "riichi_bits": 8,
+          "dealer": 0,
+          "round_wind": 0,
+          "wall_left": 34
+        }
+      },
+      "candidates": [
+        3,
+        4,
+        6,
+        7,
+        14,
+        15,
+        17,
+        20,
+        22,
+        25,
+        26
+      ],
+      "truth": [
+        3
+      ],
+      "state_index": 77,
+      "action": 1,
+      "riichi_threat": true
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            4,
+            4,
+            4,
+            9,
+            14,
+            15,
+            22,
+            22,
+            27,
+            28,
+            28,
+            29,
+            31
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            16
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "passed": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "riichi_bits": 0,
+          "dealer": 1,
+          "round_wind": 0,
+          "wall_left": 69
+        }
+      },
+      "candidates": [
+        1,
+        4,
+        9,
+        14,
+        15,
+        22,
+        27,
+        28,
+        29,
+        31
+      ],
+      "truth": [],
+      "state_index": 83,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            4,
+            4,
+            4,
+            9,
+            14,
+            15,
+            22,
+            22,
+            27,
+            28,
+            28,
+            31,
+            32
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              29
+            ],
+            [
+              29
+            ],
+            [
+              11
+            ],
+            [
+              13
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            16
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              29
+            ],
+            [
+              29
+            ],
+            [
+              11
+            ],
+            [
+              13
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              13,
+              29
+            ],
+            [
+              29
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 1,
+          "round_wind": 0,
+          "wall_left": 65
+        }
+      },
+      "candidates": [
+        1,
+        4,
+        9,
+        14,
+        15,
+        22,
+        27,
+        28,
+        31,
+        32
+      ],
+      "truth": [],
+      "state_index": 91,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            3,
+            4,
+            4,
+            4,
+            9,
+            14,
+            15,
+            22,
+            22,
+            27,
+            28,
+            28,
+            32
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            10,
+            13
+          ],
+          "rivers": [
+            [
+              29,
+              30
+            ],
+            [
+              29,
+              31
+            ],
+            [
+              11,
+              15,
+              29
+            ],
+            [
+              13,
+              18,
+              31
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [
+              19,
+              19,
+              19
+            ],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            16
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [
+              5,
+              0,
+              0
+            ],
+            []
+          ],
+          "discard_history": [
+            [
+              29,
+              19,
+              30
+            ],
+            [
+              29,
+              31
+            ],
+            [
+              11,
+              15,
+              29
+            ],
+            [
+              13,
+              18,
+              31
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              30,
+              31
+            ],
+            [
+              30
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 1,
+          "round_wind": 0,
+          "wall_left": 59
+        }
+      },
+      "candidates": [
+        1,
+        3,
+        4,
+        9,
+        14,
+        15,
+        22,
+        27,
+        28,
+        32
+      ],
+      "truth": [
+        22
+      ],
+      "state_index": 105,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            3,
+            4,
+            4,
+            4,
+            9,
+            14,
+            15,
+            15,
+            22,
+            22,
+            28,
+            28,
+            32
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            10,
+            13
+          ],
+          "rivers": [
+            [
+              29,
+              30,
+              11
+            ],
+            [
+              29,
+              31,
+              27
+            ],
+            [
+              11,
+              15,
+              29,
+              13
+            ],
+            [
+              13,
+              18,
+              31,
+              30
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [
+              19,
+              19,
+              19
+            ],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            16
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [
+              5,
+              0,
+              0
+            ],
+            []
+          ],
+          "discard_history": [
+            [
+              29,
+              19,
+              30,
+              11
+            ],
+            [
+              29,
+              31,
+              27
+            ],
+            [
+              11,
+              15,
+              29,
+              13
+            ],
+            [
+              13,
+              18,
+              31,
+              30
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              11,
+              30
+            ],
+            [
+              11
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 1,
+          "round_wind": 0,
+          "wall_left": 55
+        }
+      },
+      "candidates": [
+        1,
+        3,
+        4,
+        9,
+        14,
+        15,
+        22,
+        28,
+        32
+      ],
+      "truth": [
+        22
+      ],
+      "state_index": 113,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            3,
+            4,
+            4,
+            4,
+            14,
+            15,
+            15,
+            22,
+            22,
+            28,
+            28,
+            30,
+            23
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            10,
+            13
+          ],
+          "rivers": [
+            [
+              29,
+              30,
+              11,
+              21,
+              9
+            ],
+            [
+              29,
+              31,
+              27,
+              9,
+              32
+            ],
+            [
+              11,
+              15,
+              29,
+              13,
+              33,
+              3
+            ],
+            [
+              13,
+              18,
+              31,
+              30,
+              20,
+              24
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [
+              19,
+              19,
+              19
+            ],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            16
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [
+              5,
+              0,
+              0
+            ],
+            []
+          ],
+          "discard_history": [
+            [
+              29,
+              19,
+              30,
+              11,
+              21,
+              9
+            ],
+            [
+              29,
+              31,
+              27,
+              9,
+              32
+            ],
+            [
+              11,
+              15,
+              29,
+              13,
+              33,
+              3
+            ],
+            [
+              13,
+              18,
+              31,
+              30,
+              20,
+              24
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              9,
+              24
+            ],
+            [
+              9
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 1,
+          "round_wind": 0,
+          "wall_left": 47
+        }
+      },
+      "candidates": [
+        1,
+        3,
+        4,
+        14,
+        15,
+        22,
+        23,
+        28,
+        30
+      ],
+      "truth": [
+        22
+      ],
+      "state_index": 129,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            3,
+            4,
+            4,
+            4,
+            14,
+            15,
+            15,
+            22,
+            22,
+            23
+          ],
+          "concealed_sizes": [
+            13,
+            11,
+            10,
+            13
+          ],
+          "rivers": [
+            [
+              29,
+              30,
+              11,
+              21,
+              9
+            ],
+            [
+              29,
+              31,
+              27,
+              9,
+              32,
+              30
+            ],
+            [
+              11,
+              15,
+              29,
+              13,
+              33,
+              3
+            ],
+            [
+              13,
+              18,
+              31,
+              30,
+              20,
+              24
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [
+              28,
+              28,
+              28
+            ],
+            [
+              19,
+              19,
+              19
+            ],
+            []
+          ],
+          "meld_counts": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            16
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [
+              5,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0
+            ],
+            []
+          ],
+          "discard_history": [
+            [
+              29,
+              19,
+              30,
+              11,
+              21,
+              9
+            ],
+            [
+              29,
+              31,
+              27,
+              9,
+              32,
+              30
+            ],
+            [
+              11,
+              15,
+              29,
+              13,
+              33,
+              3,
+              28
+            ],
+            [
+              13,
+              18,
+              31,
+              30,
+              20,
+              24
+            ]
+          ],
+          "passed": [
+            [
+              28,
+              30
+            ],
+            [],
+            [],
+            [
+              9,
+              28,
+              30
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 1,
+          "round_wind": 0,
+          "wall_left": 46
+        }
+      },
+      "candidates": [
+        1,
+        3,
+        4,
+        14,
+        15,
+        22,
+        23
+      ],
+      "truth": [
+        22
+      ],
+      "state_index": 133,
+      "action": 3,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            10,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23,
+            31,
+            33,
+            34,
+            34,
+            5
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              10,
+              10
+            ],
+            [
+              30
+            ],
+            [
+              1,
+              32
+            ],
+            [
+              31,
+              32
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            20
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              10,
+              10
+            ],
+            [
+              30
+            ],
+            [
+              1,
+              32
+            ],
+            [
+              31,
+              32
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              10,
+              32
+            ],
+            [
+              10
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 2,
+          "round_wind": 0,
+          "wall_left": 62
+        }
+      },
+      "candidates": [
+        5,
+        6,
+        10,
+        12,
+        14,
+        16,
+        17,
+        19,
+        23,
+        31,
+        33,
+        34
+      ],
+      "truth": [],
+      "state_index": 150,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            10,
+            10,
+            12,
+            14,
+            16,
+            17,
+            23,
+            31,
+            31,
+            33,
+            34,
+            34,
+            5
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              10,
+              10,
+              18
+            ],
+            [
+              30,
+              19
+            ],
+            [
+              1,
+              32,
+              1
+            ],
+            [
+              31,
+              32,
+              19
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            20
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              10,
+              10,
+              18
+            ],
+            [
+              30,
+              19
+            ],
+            [
+              1,
+              32,
+              1
+            ],
+            [
+              31,
+              32,
+              19
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              18,
+              19
+            ],
+            [
+              18
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 2,
+          "round_wind": 0,
+          "wall_left": 58
+        }
+      },
+      "candidates": [
+        5,
+        6,
+        10,
+        12,
+        14,
+        16,
+        17,
+        23,
+        31,
+        33,
+        34
+      ],
+      "truth": [],
+      "state_index": 158,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            10,
+            10,
+            12,
+            14,
+            16,
+            17,
+            31,
+            31,
+            33,
+            5
+          ],
+          "concealed_sizes": [
+            13,
+            11,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              10,
+              10,
+              18
+            ],
+            [
+              30,
+              19,
+              23
+            ],
+            [
+              1,
+              32,
+              1,
+              11
+            ],
+            [
+              31,
+              32,
+              19
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [
+              34,
+              34,
+              34
+            ],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            20
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              10,
+              10,
+              18
+            ],
+            [
+              30,
+              19,
+              23
+            ],
+            [
+              1,
+              32,
+              1,
+              11
+            ],
+            [
+              31,
+              32,
+              19,
+              34
+            ]
+          ],
+          "passed": [
+            [
+              11,
+              23,
+              34
+            ],
+            [],
+            [
+              34
+            ],
+            []
+          ],
+          "riichi_bits": 0,
+          "dealer": 2,
+          "round_wind": 0,
+          "wall_left": 56
+        }
+      },
+      "candidates": [
+        5,
+        6,
+        10,
+        12,
+        14,
+        16,
+        17,
+        31,
+        33
+      ],
+      "truth": [],
+      "state_index": 164,
+      "action": 3,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            10,
+            10,
+            12,
+            14,
+            16,
+            17,
+            27,
+            31,
+            31,
+            5
+          ],
+          "concealed_sizes": [
+            13,
+            11,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              10,
+              10,
+              18,
+              32
+            ],
+            [
+              30,
+              19,
+              23,
+              33
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20
+            ],
+            [
+              31,
+              32,
+              19,
+              26
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [
+              34,
+              34,
+              34
+            ],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            20
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              10,
+              10,
+              18,
+              32
+            ],
+            [
+              30,
+              19,
+              23,
+              33
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20
+            ],
+            [
+              31,
+              32,
+              19,
+              34,
+              26
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              26,
+              32
+            ],
+            [
+              32
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 2,
+          "round_wind": 0,
+          "wall_left": 52
+        }
+      },
+      "candidates": [
+        5,
+        6,
+        10,
+        12,
+        14,
+        16,
+        17,
+        27,
+        31
+      ],
+      "truth": [],
+      "state_index": 172,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            8,
+            10,
+            10,
+            12,
+            14,
+            16,
+            17,
+            31,
+            31,
+            5
+          ],
+          "concealed_sizes": [
+            13,
+            11,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              10,
+              10,
+              18,
+              32,
+              33
+            ],
+            [
+              30,
+              19,
+              23,
+              33,
+              27
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20,
+              7
+            ],
+            [
+              31,
+              32,
+              19,
+              26,
+              24
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [
+              34,
+              34,
+              34
+            ],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            20
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              10,
+              10,
+              18,
+              32,
+              33
+            ],
+            [
+              30,
+              19,
+              23,
+              33,
+              27
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20,
+              7
+            ],
+            [
+              31,
+              32,
+              19,
+              34,
+              26,
+              24
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              24,
+              33
+            ],
+            [
+              33
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 2,
+          "round_wind": 0,
+          "wall_left": 48
+        }
+      },
+      "candidates": [
+        5,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        17,
+        31
+      ],
+      "truth": [],
+      "state_index": 180,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            10,
+            10,
+            12,
+            14,
+            16,
+            17,
+            23,
+            31,
+            31,
+            5
+          ],
+          "concealed_sizes": [
+            13,
+            11,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              10,
+              10,
+              18,
+              32,
+              33,
+              28
+            ],
+            [
+              30,
+              19,
+              23,
+              33,
+              27,
+              8
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20,
+              7,
+              2
+            ],
+            [
+              31,
+              32,
+              19,
+              26,
+              24,
+              6
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [
+              34,
+              34,
+              34
+            ],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            20
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              10,
+              10,
+              18,
+              32,
+              33,
+              28
+            ],
+            [
+              30,
+              19,
+              23,
+              33,
+              27,
+              8
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20,
+              7,
+              2
+            ],
+            [
+              31,
+              32,
+              19,
+              34,
+              26,
+              24,
+              6
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              6,
+              28
+            ],
+            [
+              28
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 2,
+          "round_wind": 0,
+          "wall_left": 44
+        }
+      },
+      "candidates": [
+        5,
+        6,
+        10,
+        12,
+        14,
+        16,
+        17,
+        23,
+        31
+      ],
+      "truth": [],
+      "state_index": 188,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            10,
+            10,
+            11,
+            12,
+            14,
+            16,
+            17,
+            31,
+            31,
+            5
+          ],
+          "concealed_sizes": [
+            13,
+            11,
+            13,
+            10
+          ],
+          "rivers": [
+            [
+              10,
+              10,
+              18,
+              32,
+              33,
+              28,
+              8
+            ],
+            [
+              30,
+              19,
+              23,
+              33,
+              27,
+              8,
+              23
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20,
+              7,
+              2
+            ],
+            [
+              31,
+              32,
+              19,
+              26,
+              24,
+              6,
+              28
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [
+              34,
+              34,
+              34
+            ],
+            [],
+            [
+              14,
+              15,
+              16
+            ]
+          ],
+          "meld_counts": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            20
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "discard_history": [
+            [
+              10,
+              10,
+              18,
+              32,
+              33,
+              28,
+              8
+            ],
+            [
+              30,
+              19,
+              23,
+              33,
+              27,
+              8,
+              23
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20,
+              7,
+              2,
+              15
+            ],
+            [
+              31,
+              32,
+              19,
+              34,
+              26,
+              24,
+              6,
+              28
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              8,
+              28
+            ],
+            [
+              8
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 2,
+          "round_wind": 0,
+          "wall_left": 41
+        }
+      },
+      "candidates": [
+        5,
+        6,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17,
+        31
+      ],
+      "truth": [],
+      "state_index": 196,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            10,
+            10,
+            11,
+            12,
+            16,
+            17,
+            17,
+            31,
+            31,
+            5
+          ],
+          "concealed_sizes": [
+            13,
+            11,
+            13,
+            10
+          ],
+          "rivers": [
+            [
+              10,
+              10,
+              18,
+              32,
+              33,
+              28,
+              8,
+              2,
+              30
+            ],
+            [
+              30,
+              19,
+              23,
+              33,
+              27,
+              8,
+              23,
+              14,
+              22
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20,
+              7,
+              2,
+              28,
+              29
+            ],
+            [
+              31,
+              32,
+              19,
+              26,
+              24,
+              6,
+              28,
+              27,
+              18
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [
+              34,
+              34,
+              34
+            ],
+            [],
+            [
+              14,
+              15,
+              16
+            ]
+          ],
+          "meld_counts": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            20
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "discard_history": [
+            [
+              10,
+              10,
+              18,
+              32,
+              33,
+              28,
+              8,
+              2,
+              30
+            ],
+            [
+              30,
+              19,
+              23,
+              33,
+              27,
+              8,
+              23,
+              14,
+              22
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20,
+              7,
+              2,
+              15,
+              28,
+              29
+            ],
+            [
+              31,
+              32,
+              19,
+              34,
+              26,
+              24,
+              6,
+              28,
+              27,
+              18
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              18,
+              30
+            ],
+            [
+              30
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 2,
+          "round_wind": 0,
+          "wall_left": 33
+        }
+      },
+      "candidates": [
+        5,
+        6,
+        10,
+        11,
+        12,
+        16,
+        17,
+        31
+      ],
+      "truth": [],
+      "state_index": 212,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            10,
+            11,
+            11,
+            12,
+            16,
+            17,
+            17,
+            31,
+            31,
+            5
+          ],
+          "concealed_sizes": [
+            13,
+            11,
+            13,
+            10
+          ],
+          "rivers": [
+            [
+              10,
+              10,
+              18,
+              32,
+              33,
+              28,
+              8,
+              2,
+              30,
+              1
+            ],
+            [
+              30,
+              19,
+              23,
+              33,
+              27,
+              8,
+              23,
+              14,
+              22,
+              10
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20,
+              7,
+              2,
+              28,
+              29,
+              3
+            ],
+            [
+              31,
+              32,
+              19,
+              26,
+              24,
+              6,
+              28,
+              27,
+              18,
+              11
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [
+              34,
+              34,
+              34
+            ],
+            [],
+            [
+              14,
+              15,
+              16
+            ]
+          ],
+          "meld_counts": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            20
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "discard_history": [
+            [
+              10,
+              10,
+              18,
+              32,
+              33,
+              28,
+              8,
+              2,
+              30,
+              1
+            ],
+            [
+              30,
+              19,
+              23,
+              33,
+              27,
+              8,
+              23,
+              14,
+              22,
+              10
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20,
+              7,
+              2,
+              15,
+              28,
+              29,
+              3
+            ],
+            [
+              31,
+              32,
+              19,
+              34,
+              26,
+              24,
+              6,
+              28,
+              27,
+              18,
+              11
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              1,
+              11
+            ],
+            [
+              1
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 2,
+          "round_wind": 0,
+          "wall_left": 29
+        }
+      },
+      "candidates": [
+        5,
+        6,
+        10,
+        11,
+        12,
+        16,
+        17,
+        31
+      ],
+      "truth": [
+        5
+      ],
+      "state_index": 220,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            5,
+            6,
+            10,
+            11,
+            12,
+            16,
+            17,
+            17,
+            31,
+            31,
+            5
+          ],
+          "concealed_sizes": [
+            13,
+            11,
+            13,
+            10
+          ],
+          "rivers": [
+            [
+              10,
+              10,
+              18,
+              32,
+              33,
+              28,
+              8,
+              2,
+              30,
+              1,
+              19
+            ],
+            [
+              30,
+              19,
+              23,
+              33,
+              27,
+              8,
+              23,
+              14,
+              22,
+              10,
+              11
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20,
+              7,
+              2,
+              28,
+              29,
+              3,
+              14
+            ],
+            [
+              31,
+              32,
+              19,
+              26,
+              24,
+              6,
+              28,
+              27,
+              18,
+              11,
+              19
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [
+              34,
+              34,
+              34
+            ],
+            [],
+            [
+              14,
+              15,
+              16
+            ]
+          ],
+          "meld_counts": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            20
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "discard_history": [
+            [
+              10,
+              10,
+              18,
+              32,
+              33,
+              28,
+              8,
+              2,
+              30,
+              1,
+              19
+            ],
+            [
+              30,
+              19,
+              23,
+              33,
+              27,
+              8,
+              23,
+              14,
+              22,
+              10,
+              11
+            ],
+            [
+              1,
+              32,
+              1,
+              11,
+              20,
+              7,
+              2,
+              15,
+              28,
+              29,
+              3,
+              14
+            ],
+            [
+              31,
+              32,
+              19,
+              34,
+              26,
+              24,
+              6,
+              28,
+              27,
+              18,
+              11,
+              19
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              19
+            ],
+            [
+              19
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 2,
+          "round_wind": 0,
+          "wall_left": 25
+        }
+      },
+      "candidates": [
+        5,
+        6,
+        10,
+        11,
+        12,
+        16,
+        17,
+        31
+      ],
+      "truth": [
+        5
+      ],
+      "state_index": 228,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            8,
+            8,
+            9,
+            11,
+            13,
+            16,
+            16,
+            19,
+            21,
+            22,
+            24,
+            27,
+            32,
+            34
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              1,
+              30
+            ],
+            [
+              10
+            ],
+            [
+              29
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            2
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              1,
+              30
+            ],
+            [
+              10
+            ],
+            [
+              29
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              10,
+              30
+            ],
+            [
+              30
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 3,
+          "round_wind": 0,
+          "wall_left": 63
+        }
+      },
+      "candidates": [
+        8,
+        9,
+        11,
+        13,
+        16,
+        19,
+        21,
+        22,
+        24,
+        27,
+        32,
+        34
+      ],
+      "truth": [],
+      "state_index": 243,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            8,
+            8,
+            9,
+            11,
+            13,
+            16,
+            16,
+            19,
+            21,
+            22,
+            24,
+            28,
+            32,
+            34
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              1,
+              30,
+              32,
+              23
+            ],
+            [
+              10,
+              27,
+              27
+            ],
+            [
+              29,
+              33,
+              26
+            ],
+            [
+              9,
+              10,
+              20,
+              27
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            2
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              1,
+              30,
+              32,
+              23
+            ],
+            [
+              10,
+              27,
+              27
+            ],
+            [
+              29,
+              33,
+              26
+            ],
+            [
+              9,
+              10,
+              20,
+              27
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              23,
+              27
+            ],
+            [
+              23
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 3,
+          "round_wind": 0,
+          "wall_left": 55
+        }
+      },
+      "candidates": [
+        8,
+        9,
+        11,
+        13,
+        16,
+        19,
+        21,
+        22,
+        24,
+        28,
+        32,
+        34
+      ],
+      "truth": [],
+      "state_index": 259,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            8,
+            8,
+            9,
+            11,
+            13,
+            16,
+            16,
+            19,
+            21,
+            21,
+            22,
+            24,
+            32,
+            34
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            2
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              15,
+              34
+            ],
+            [
+              34
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 3,
+          "round_wind": 0,
+          "wall_left": 47
+        }
+      },
+      "candidates": [
+        8,
+        9,
+        11,
+        13,
+        16,
+        19,
+        21,
+        22,
+        24,
+        32,
+        34
+      ],
+      "truth": [],
+      "state_index": 275,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            8,
+            8,
+            9,
+            11,
+            13,
+            16,
+            16,
+            19,
+            21,
+            21,
+            22,
+            24,
+            32,
+            33
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            2
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              7,
+              19
+            ],
+            [
+              19
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 3,
+          "round_wind": 0,
+          "wall_left": 43
+        }
+      },
+      "candidates": [
+        8,
+        9,
+        11,
+        13,
+        16,
+        19,
+        21,
+        22,
+        24,
+        32,
+        33
+      ],
+      "truth": [],
+      "state_index": 283,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            8,
+            8,
+            9,
+            11,
+            13,
+            16,
+            16,
+            18,
+            19,
+            21,
+            21,
+            22,
+            24,
+            33
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19,
+              6
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34,
+              32
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20,
+              19
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7,
+              6
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            2
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19,
+              6
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34,
+              32
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20,
+              19
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7,
+              6
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 3,
+          "round_wind": 0,
+          "wall_left": 39
+        }
+      },
+      "candidates": [
+        8,
+        9,
+        11,
+        13,
+        16,
+        18,
+        19,
+        21,
+        22,
+        24,
+        33
+      ],
+      "truth": [],
+      "state_index": 291,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            8,
+            8,
+            9,
+            11,
+            13,
+            16,
+            16,
+            18,
+            19,
+            21,
+            21,
+            22,
+            24,
+            33
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19,
+              6,
+              23
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34,
+              32,
+              33
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20,
+              19,
+              15
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7,
+              6,
+              20
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            2
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19,
+              6,
+              23
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34,
+              32,
+              33
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20,
+              19,
+              15
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7,
+              6,
+              20
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              20,
+              23
+            ],
+            [
+              23
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 3,
+          "round_wind": 0,
+          "wall_left": 35
+        }
+      },
+      "candidates": [
+        8,
+        9,
+        11,
+        13,
+        16,
+        18,
+        19,
+        21,
+        22,
+        24,
+        33
+      ],
+      "truth": [],
+      "state_index": 299,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            8,
+            8,
+            9,
+            11,
+            13,
+            16,
+            16,
+            18,
+            19,
+            21,
+            21,
+            22,
+            24,
+            25
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19,
+              6,
+              23,
+              4
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34,
+              32,
+              33,
+              33
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20,
+              19,
+              15,
+              17
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7,
+              6,
+              20,
+              16
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            2
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19,
+              6,
+              23,
+              4
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34,
+              32,
+              33,
+              33
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20,
+              19,
+              15,
+              17
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7,
+              6,
+              20,
+              16
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              4,
+              16
+            ],
+            [
+              4
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 3,
+          "round_wind": 0,
+          "wall_left": 31
+        }
+      },
+      "candidates": [
+        8,
+        9,
+        11,
+        13,
+        16,
+        18,
+        19,
+        21,
+        22,
+        24,
+        25
+      ],
+      "truth": [],
+      "state_index": 307,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            8,
+            8,
+            9,
+            11,
+            13,
+            16,
+            16,
+            19,
+            21,
+            21,
+            22,
+            24,
+            25,
+            33
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19,
+              6,
+              23,
+              4,
+              9,
+              11
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34,
+              32,
+              33,
+              33,
+              18,
+              30
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20,
+              19,
+              15,
+              17,
+              15,
+              24
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7,
+              6,
+              20,
+              16,
+              22,
+              30
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            2
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19,
+              6,
+              23,
+              4,
+              9,
+              11
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34,
+              32,
+              33,
+              33,
+              18,
+              30
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20,
+              19,
+              15,
+              17,
+              15,
+              24
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7,
+              6,
+              20,
+              16,
+              22,
+              30
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              11,
+              30
+            ],
+            [
+              11
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 3,
+          "round_wind": 0,
+          "wall_left": 23
+        }
+      },
+      "candidates": [
+        8,
+        9,
+        11,
+        13,
+        16,
+        19,
+        21,
+        22,
+        24,
+        25,
+        33
+      ],
+      "truth": [],
+      "state_index": 323,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            8,
+            8,
+            11,
+            13,
+            16,
+            16,
+            19,
+            21,
+            21,
+            22,
+            24,
+            25,
+            33
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19,
+              6,
+              23,
+              4,
+              9,
+              11,
+              9
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34,
+              32,
+              33,
+              33,
+              18,
+              30,
+              9
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20,
+              19,
+              15,
+              17,
+              15,
+              24,
+              18
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7,
+              6,
+              20,
+              16,
+              22,
+              30,
+              28
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            2
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19,
+              6,
+              23,
+              4,
+              9,
+              11,
+              9
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34,
+              32,
+              33,
+              33,
+              18,
+              30,
+              9
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20,
+              19,
+              15,
+              17,
+              15,
+              24,
+              18
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7,
+              6,
+              20,
+              16,
+              22,
+              30,
+              28
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              9,
+              28
+            ],
+            [
+              9
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 3,
+          "round_wind": 0,
+          "wall_left": 19
+        }
+      },
+      "candidates": [
+        6,
+        8,
+        11,
+        13,
+        16,
+        19,
+        21,
+        22,
+        24,
+        25,
+        33
+      ],
+      "truth": [],
+      "state_index": 331,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            8,
+            8,
+            11,
+            13,
+            16,
+            16,
+            21,
+            21,
+            22,
+            24,
+            25,
+            28,
+            33
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19,
+              6,
+              23,
+              4,
+              9,
+              11,
+              9,
+              17
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34,
+              32,
+              33,
+              33,
+              18,
+              30,
+              9,
+              19
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20,
+              19,
+              15,
+              17,
+              15,
+              24,
+              18,
+              34
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7,
+              6,
+              20,
+              16,
+              22,
+              30,
+              28,
+              4
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            2
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              1,
+              30,
+              32,
+              23,
+              31,
+              34,
+              19,
+              6,
+              23,
+              4,
+              9,
+              11,
+              9,
+              17
+            ],
+            [
+              10,
+              27,
+              27,
+              28,
+              34,
+              34,
+              32,
+              33,
+              33,
+              18,
+              30,
+              9,
+              19
+            ],
+            [
+              29,
+              33,
+              26,
+              17,
+              32,
+              20,
+              19,
+              15,
+              17,
+              15,
+              24,
+              18,
+              34
+            ],
+            [
+              9,
+              10,
+              20,
+              27,
+              17,
+              15,
+              7,
+              6,
+              20,
+              16,
+              22,
+              30,
+              28,
+              4
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              4,
+              17
+            ],
+            [
+              17
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 3,
+          "round_wind": 0,
+          "wall_left": 15
+        }
+      },
+      "candidates": [
+        6,
+        8,
+        11,
+        13,
+        16,
+        21,
+        22,
+        24,
+        25,
+        28,
+        33
+      ],
+      "truth": [
+        11
+      ],
+      "state_index": 339,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            2,
+            3,
+            10,
+            10,
+            11,
+            12,
+            12,
+            14,
+            15,
+            19,
+            23,
+            34,
+            34,
+            23
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              27
+            ],
+            [],
+            [],
+            [
+              10
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            30
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              27
+            ],
+            [],
+            [],
+            [
+              10
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              10,
+              27
+            ],
+            [
+              27
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 3,
+          "round_wind": 0,
+          "wall_left": 67
+        }
+      },
+      "candidates": [
+        2,
+        3,
+        10,
+        11,
+        12,
+        14,
+        15,
+        19,
+        23,
+        34
+      ],
+      "truth": [],
+      "state_index": 380,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            2,
+            3,
+            10,
+            10,
+            11,
+            12,
+            12,
+            14,
+            15,
+            23,
+            25,
+            34,
+            34,
+            23
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              27,
+              28
+            ],
+            [
+              19
+            ],
+            [
+              1
+            ],
+            [
+              10,
+              19
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            30
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              27,
+              28
+            ],
+            [
+              19
+            ],
+            [
+              1
+            ],
+            [
+              10,
+              19
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              19,
+              28
+            ],
+            [
+              28
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 3,
+          "round_wind": 0,
+          "wall_left": 63
+        }
+      },
+      "candidates": [
+        2,
+        3,
+        10,
+        11,
+        12,
+        14,
+        15,
+        23,
+        25,
+        34
+      ],
+      "truth": [],
+      "state_index": 388,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            2,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15,
+            21,
+            23,
+            25,
+            34,
+            34,
+            23
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            10
+          ],
+          "rivers": [
+            [
+              27,
+              28,
+              32,
+              33
+            ],
+            [
+              19,
+              10,
+              12
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              19,
+              28,
+              18
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            [
+              6,
+              7,
+              8
+            ]
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            30
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "discard_history": [
+            [
+              27,
+              28,
+              32,
+              33
+            ],
+            [
+              19,
+              10,
+              12
+            ],
+            [
+              1,
+              1,
+              7
+            ],
+            [
+              10,
+              19,
+              28,
+              18
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              18,
+              33
+            ],
+            [
+              33
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 3,
+          "round_wind": 0,
+          "wall_left": 56
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12,
+        14,
+        15,
+        21,
+        23,
+        25,
+        34
+      ],
+      "truth": [
+        21
+      ],
+      "state_index": 404,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            10,
+            11,
+            13,
+            14,
+            16,
+            20,
+            28,
+            32,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              18,
+              28
+            ],
+            [
+              30
+            ],
+            [
+              31
+            ],
+            [
+              30
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            19
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              18,
+              28
+            ],
+            [
+              30
+            ],
+            [
+              31
+            ],
+            [
+              30
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              28,
+              30
+            ],
+            [
+              28
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 64
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        10,
+        11,
+        13,
+        14,
+        16,
+        20,
+        28,
+        32
+      ],
+      "truth": [],
+      "state_index": 417,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            13,
+            14,
+            16,
+            20,
+            32,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              18,
+              28,
+              32
+            ],
+            [
+              30,
+              28
+            ],
+            [
+              31,
+              30
+            ],
+            [
+              30,
+              1
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            19
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              18,
+              28,
+              32
+            ],
+            [
+              30,
+              28
+            ],
+            [
+              31,
+              30
+            ],
+            [
+              30,
+              1
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              1,
+              32
+            ],
+            [
+              32
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 60
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        10,
+        11,
+        13,
+        14,
+        16,
+        20,
+        32
+      ],
+      "truth": [],
+      "state_index": 425,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            20,
+            32,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              18,
+              28,
+              32,
+              28
+            ],
+            [
+              30,
+              28,
+              9
+            ],
+            [
+              31,
+              30,
+              27
+            ],
+            [
+              30,
+              1,
+              26
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            19
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              18,
+              28,
+              32,
+              28
+            ],
+            [
+              30,
+              28,
+              9
+            ],
+            [
+              31,
+              30,
+              27
+            ],
+            [
+              30,
+              1,
+              26
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              26,
+              28
+            ],
+            [
+              28
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 56
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        20,
+        32
+      ],
+      "truth": [],
+      "state_index": 433,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            8,
+            11,
+            13,
+            14,
+            15,
+            16,
+            20,
+            33,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            19
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              1,
+              9
+            ],
+            [
+              9
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 48
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        11,
+        13,
+        14,
+        15,
+        16,
+        20,
+        33
+      ],
+      "truth": [],
+      "state_index": 449,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            8,
+            11,
+            13,
+            14,
+            15,
+            16,
+            19,
+            20,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9,
+              8
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10,
+              33
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29,
+              33
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1,
+              24
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            19
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9,
+              8
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10,
+              33
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29,
+              33
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1,
+              24
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              8,
+              24
+            ],
+            [
+              8
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 44
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        11,
+        13,
+        14,
+        15,
+        16,
+        19,
+        20
+      ],
+      "truth": [],
+      "state_index": 457,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            8,
+            13,
+            14,
+            15,
+            16,
+            19,
+            20,
+            25,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9,
+              8,
+              12
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10,
+              33,
+              11
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29,
+              33,
+              18
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1,
+              24,
+              23
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            19
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9,
+              8,
+              12
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10,
+              33,
+              11
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29,
+              33,
+              18
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1,
+              24,
+              23
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              12,
+              23
+            ],
+            [
+              12
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 40
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        13,
+        14,
+        15,
+        16,
+        19,
+        20,
+        25
+      ],
+      "truth": [],
+      "state_index": 465,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            6,
+            8,
+            13,
+            14,
+            15,
+            16,
+            19,
+            20,
+            14
+          ],
+          "concealed_sizes": [
+            10,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9,
+              8,
+              12,
+              27
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10,
+              33,
+              11
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29,
+              33,
+              18
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1,
+              24,
+              23
+            ]
+          ],
+          "meld_tiles": [
+            [
+              25,
+              25,
+              25
+            ],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            19
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9,
+              8,
+              12,
+              27
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10,
+              33,
+              11,
+              25
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29,
+              33,
+              18
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1,
+              24,
+              23
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              12,
+              23,
+              25,
+              27
+            ],
+            [
+              12,
+              25,
+              27
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 39
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        13,
+        14,
+        15,
+        16,
+        19,
+        20
+      ],
+      "truth": [
+        4
+      ],
+      "state_index": 469,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            13,
+            14,
+            15,
+            16,
+            19,
+            20,
+            14
+          ],
+          "concealed_sizes": [
+            10,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9,
+              8,
+              12,
+              27,
+              23
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10,
+              33,
+              11,
+              8
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29,
+              33,
+              18,
+              26
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1,
+              24,
+              23,
+              33
+            ]
+          ],
+          "meld_tiles": [
+            [
+              25,
+              25,
+              25
+            ],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            19
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9,
+              8,
+              12,
+              27,
+              23
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10,
+              33,
+              11,
+              25,
+              8
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29,
+              33,
+              18,
+              26
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1,
+              24,
+              23,
+              33
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              23,
+              33
+            ],
+            [
+              23
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 35
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13,
+        14,
+        15,
+        16,
+        19,
+        20
+      ],
+      "truth": [
+        4
+      ],
+      "state_index": 477,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            13,
+            13,
+            14,
+            15,
+            16,
+            31,
+            14
+          ],
+          "concealed_sizes": [
+            10,
+            14,
+            13,
+            10
+          ],
+          "rivers": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9,
+              8,
+              12,
+              27,
+              23,
+              11,
+              27,
+              5
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10,
+              33,
+              11,
+              8,
+              19,
+              9,
+              20
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29,
+              33,
+              18,
+              26,
+              17,
+              34
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1,
+              24,
+              23,
+              33,
+              14,
+              32,
+              11
+            ]
+          ],
+          "meld_tiles": [
+            [
+              25,
+              25,
+              25
+            ],
+            [],
+            [],
+            [
+              16,
+              17,
+              18
+            ]
+          ],
+          "meld_counts": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            19
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            [],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "discard_history": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9,
+              8,
+              12,
+              27,
+              23,
+              11,
+              27,
+              5
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10,
+              33,
+              11,
+              25,
+              8,
+              19,
+              9,
+              20
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29,
+              33,
+              18,
+              26,
+              17,
+              17,
+              34
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1,
+              24,
+              23,
+              33,
+              14,
+              32,
+              11
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              5,
+              11
+            ],
+            [
+              5
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 24
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13,
+        14,
+        15,
+        16,
+        31
+      ],
+      "truth": [
+        4
+      ],
+      "state_index": 501,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            13,
+            13,
+            14,
+            15,
+            16,
+            16,
+            14
+          ],
+          "concealed_sizes": [
+            10,
+            14,
+            13,
+            7
+          ],
+          "rivers": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9,
+              8,
+              12,
+              27,
+              23,
+              11,
+              27,
+              5,
+              5
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10,
+              33,
+              11,
+              8,
+              19,
+              9,
+              20
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29,
+              33,
+              18,
+              26,
+              17,
+              34
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1,
+              24,
+              23,
+              33,
+              14,
+              32,
+              11,
+              9
+            ]
+          ],
+          "meld_tiles": [
+            [
+              25,
+              25,
+              25
+            ],
+            [],
+            [],
+            [
+              16,
+              17,
+              18,
+              31,
+              31,
+              31
+            ]
+          ],
+          "meld_counts": [
+            1,
+            0,
+            0,
+            2
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            19
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [
+              5,
+              0,
+              0
+            ],
+            [],
+            [],
+            [
+              6,
+              0,
+              0,
+              5,
+              0,
+              0
+            ]
+          ],
+          "discard_history": [
+            [
+              18,
+              28,
+              32,
+              28,
+              34,
+              9,
+              8,
+              12,
+              27,
+              23,
+              11,
+              27,
+              5,
+              5
+            ],
+            [
+              30,
+              28,
+              9,
+              32,
+              10,
+              33,
+              11,
+              25,
+              8,
+              19,
+              9,
+              20,
+              31
+            ],
+            [
+              31,
+              30,
+              27,
+              18,
+              29,
+              33,
+              18,
+              26,
+              17,
+              17,
+              34
+            ],
+            [
+              30,
+              1,
+              26,
+              32,
+              1,
+              24,
+              23,
+              33,
+              14,
+              32,
+              11,
+              9
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              5,
+              9,
+              11,
+              31
+            ],
+            [
+              5
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 22
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13,
+        14,
+        15,
+        16
+      ],
+      "truth": [
+        4
+      ],
+      "state_index": 507,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            2,
+            6,
+            6,
+            8,
+            9,
+            10,
+            15,
+            15,
+            17,
+            26,
+            27,
+            27,
+            23
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              30,
+              29
+            ],
+            [
+              30
+            ],
+            [
+              31
+            ],
+            [
+              29
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              30,
+              29
+            ],
+            [
+              30
+            ],
+            [
+              31
+            ],
+            [
+              29
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              29
+            ],
+            [
+              29
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 64
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        6,
+        8,
+        9,
+        10,
+        15,
+        17,
+        23,
+        26,
+        27
+      ],
+      "truth": [],
+      "state_index": 534,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            2,
+            6,
+            6,
+            7,
+            8,
+            9,
+            15,
+            15,
+            17,
+            26,
+            27,
+            27,
+            23
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              30,
+              29,
+              1
+            ],
+            [
+              30,
+              10
+            ],
+            [
+              31,
+              29
+            ],
+            [
+              29,
+              33
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              30,
+              29,
+              1
+            ],
+            [
+              30,
+              10
+            ],
+            [
+              31,
+              29
+            ],
+            [
+              29,
+              33
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              1,
+              33
+            ],
+            [
+              1
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 60
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        9,
+        15,
+        17,
+        23,
+        26,
+        27
+      ],
+      "truth": [],
+      "state_index": 542,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            2,
+            6,
+            6,
+            7,
+            8,
+            9,
+            15,
+            15,
+            17,
+            26,
+            27,
+            27,
+            28,
+            23
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              30,
+              29,
+              1,
+              17
+            ],
+            [
+              30,
+              10,
+              1
+            ],
+            [
+              31,
+              29,
+              27
+            ],
+            [
+              29,
+              33,
+              10
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              30,
+              29,
+              1,
+              17
+            ],
+            [
+              30,
+              10,
+              1
+            ],
+            [
+              31,
+              29,
+              27
+            ],
+            [
+              29,
+              33,
+              10
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              10,
+              17
+            ],
+            [
+              17
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 56
+        }
+      },
+      "candidates": [
+        2,
+        6,
+        7,
+        8,
+        9,
+        15,
+        17,
+        23,
+        26,
+        27,
+        28
+      ],
+      "truth": [],
+      "state_index": 550,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            6,
+            7,
+            8,
+            9,
+            15,
+            15,
+            17,
+            18,
+            26,
+            27,
+            27,
+            28,
+            23
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              30,
+              29,
+              1,
+              17,
+              18
+            ],
+            [
+              30,
+              10,
+              1,
+              2
+            ],
+            [
+              31,
+              29,
+              27,
+              10
+            ],
+            [
+              29,
+              33,
+              10,
+              2
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              30,
+              29,
+              1,
+              17,
+              18
+            ],
+            [
+              30,
+              10,
+              1,
+              2
+            ],
+            [
+              31,
+              29,
+              27,
+              10
+            ],
+            [
+              29,
+              33,
+              10,
+              2
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              2,
+              18
+            ],
+            [
+              18
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 52
+        }
+      },
+      "candidates": [
+        6,
+        7,
+        8,
+        9,
+        15,
+        17,
+        18,
+        23,
+        26,
+        27,
+        28
+      ],
+      "truth": [],
+      "state_index": 558,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            6,
+            7,
+            8,
+            9,
+            15,
+            15,
+            17,
+            18,
+            26,
+            27,
+            27,
+            33,
+            23
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              30,
+              29,
+              1,
+              17,
+              18,
+              11
+            ],
+            [
+              30,
+              10,
+              1,
+              2,
+              28
+            ],
+            [
+              31,
+              29,
+              27,
+              10,
+              8
+            ],
+            [
+              29,
+              33,
+              10,
+              2,
+              28
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              30,
+              29,
+              1,
+              17,
+              18,
+              11
+            ],
+            [
+              30,
+              10,
+              1,
+              2,
+              28
+            ],
+            [
+              31,
+              29,
+              27,
+              10,
+              8
+            ],
+            [
+              29,
+              33,
+              10,
+              2,
+              28
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              11,
+              28
+            ],
+            [
+              11
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 48
+        }
+      },
+      "candidates": [
+        6,
+        7,
+        8,
+        9,
+        15,
+        17,
+        18,
+        23,
+        26,
+        27,
+        33
+      ],
+      "truth": [],
+      "state_index": 566,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            6,
+            7,
+            8,
+            9,
+            15,
+            15,
+            17,
+            18,
+            19,
+            26,
+            27,
+            27,
+            23
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              30,
+              29,
+              1,
+              17,
+              18,
+              11,
+              21
+            ],
+            [
+              30,
+              10,
+              1,
+              2,
+              28,
+              33
+            ],
+            [
+              31,
+              29,
+              27,
+              10,
+              8,
+              21
+            ],
+            [
+              29,
+              33,
+              10,
+              2,
+              28,
+              32
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              30,
+              29,
+              1,
+              17,
+              18,
+              11,
+              21
+            ],
+            [
+              30,
+              10,
+              1,
+              2,
+              28,
+              33
+            ],
+            [
+              31,
+              29,
+              27,
+              10,
+              8,
+              21
+            ],
+            [
+              29,
+              33,
+              10,
+              2,
+              28,
+              32
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              21,
+              32
+            ],
+            [
+              21
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 44
+        }
+      },
+      "candidates": [
+        6,
+        7,
+        8,
+        9,
+        15,
+        17,
+        18,
+        19,
+        23,
+        26,
+        27
+      ],
+      "truth": [],
+      "state_index": 574,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            6,
+            6,
+            7,
+            8,
+            9,
+            10,
+            15,
+            15,
+            17,
+            18,
+            26,
+            27,
+            27,
+            23
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              30,
+              29,
+              1,
+              17,
+              18,
+              11,
+              21,
+              32
+            ],
+            [
+              30,
+              10,
+              1,
+              2,
+              28,
+              33,
+              19
+            ],
+            [
+              31,
+              29,
+              27,
+              10,
+              8,
+              21,
+              33
+            ],
+            [
+              29,
+              33,
+              10,
+              2,
+              28,
+              32,
+              32
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              30,
+              29,
+              1,
+              17,
+              18,
+              11,
+              21,
+              32
+            ],
+            [
+              30,
+              10,
+              1,
+              2,
+              28,
+              33,
+              19
+            ],
+            [
+              31,
+              29,
+              27,
+              10,
+              8,
+              21,
+              33
+            ],
+            [
+              29,
+              33,
+              10,
+              2,
+              28,
+              32,
+              32
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              32
+            ],
+            [
+              32
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 40
+        }
+      },
+      "candidates": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        15,
+        17,
+        18,
+        23,
+        26,
+        27
+      ],
+      "truth": [],
+      "state_index": 582,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            3,
+            6,
+            6,
+            7,
+            8,
+            9,
+            15,
+            15,
+            16,
+            17,
+            18,
+            26,
+            27,
+            27
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            10
+          ],
+          "rivers": [
+            [
+              30,
+              29,
+              1,
+              17,
+              18,
+              11,
+              21,
+              32,
+              25,
+              31,
+              3
+            ],
+            [
+              30,
+              10,
+              1,
+              2,
+              28,
+              33,
+              19,
+              10,
+              23,
+              30
+            ],
+            [
+              31,
+              29,
+              27,
+              10,
+              8,
+              21,
+              33,
+              9,
+              28
+            ],
+            [
+              29,
+              33,
+              10,
+              2,
+              28,
+              32,
+              32,
+              13,
+              26,
+              19
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            [
+              15,
+              16,
+              17
+            ]
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "riichi": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "discard_history": [
+            [
+              30,
+              29,
+              1,
+              17,
+              18,
+              11,
+              21,
+              32,
+              25,
+              31,
+              3
+            ],
+            [
+              30,
+              10,
+              1,
+              2,
+              28,
+              33,
+              19,
+              10,
+              23,
+              30
+            ],
+            [
+              31,
+              29,
+              27,
+              10,
+              8,
+              21,
+              33,
+              9,
+              28,
+              17
+            ],
+            [
+              29,
+              33,
+              10,
+              2,
+              28,
+              32,
+              32,
+              13,
+              26,
+              19
+            ]
+          ],
+          "passed": [
+            [
+              17,
+              19,
+              30
+            ],
+            [],
+            [
+              3,
+              19
+            ],
+            [
+              3
+            ]
+          ],
+          "riichi_bits": 1,
+          "dealer": 0,
+          "round_wind": 1,
+          "wall_left": 29
+        }
+      },
+      "candidates": [
+        3,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        26,
+        27
+      ],
+      "truth": [
+        6,
+        15
+      ],
+      "state_index": 608,
+      "action": 1,
+      "riichi_threat": true
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            1,
+            2,
+            3,
+            4,
+            10,
+            14,
+            15,
+            17,
+            19,
+            21,
+            27,
+            33,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "passed": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "riichi_bits": 0,
+          "dealer": 1,
+          "round_wind": 1,
+          "wall_left": 69
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        14,
+        15,
+        17,
+        19,
+        21,
+        27,
+        33
+      ],
+      "truth": [],
+      "state_index": 614,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            1,
+            2,
+            3,
+            4,
+            10,
+            14,
+            15,
+            16,
+            17,
+            19,
+            21,
+            31,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              9,
+              17
+            ],
+            [
+              9
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 1,
+          "round_wind": 1,
+          "wall_left": 49
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        14,
+        15,
+        16,
+        17,
+        19,
+        21,
+        31
+      ],
+      "truth": [],
+      "state_index": 654,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            1,
+            2,
+            3,
+            4,
+            10,
+            14,
+            15,
+            16,
+            17,
+            19,
+            21,
+            28,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              8,
+              22
+            ],
+            [
+              8
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 1,
+          "round_wind": 1,
+          "wall_left": 45
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        14,
+        15,
+        16,
+        17,
+        19,
+        21,
+        28
+      ],
+      "truth": [],
+      "state_index": 662,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            1,
+            2,
+            3,
+            4,
+            10,
+            14,
+            15,
+            16,
+            17,
+            21,
+            22,
+            31,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8,
+              34,
+              19
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31,
+              28,
+              19
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18,
+              23,
+              17
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22,
+              34,
+              8
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8,
+              34,
+              19
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31,
+              28,
+              19
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18,
+              23,
+              17
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22,
+              34,
+              8
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              8,
+              19
+            ],
+            [
+              19
+            ]
+          ],
+          "riichi_bits": 0,
+          "dealer": 1,
+          "round_wind": 1,
+          "wall_left": 37
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        14,
+        15,
+        16,
+        17,
+        21,
+        22,
+        31
+      ],
+      "truth": [],
+      "state_index": 678,
+      "action": 1,
+      "riichi_threat": false
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            1,
+            2,
+            3,
+            4,
+            8,
+            14,
+            15,
+            16,
+            17,
+            18,
+            21,
+            22,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8,
+              34,
+              19,
+              21,
+              29,
+              28
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31,
+              28,
+              19,
+              31,
+              10,
+              28
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18,
+              23,
+              17,
+              29,
+              34,
+              7
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22,
+              34,
+              8,
+              1,
+              30,
+              32
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8,
+              34,
+              19,
+              21,
+              29,
+              28
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31,
+              28,
+              19,
+              31,
+              10,
+              28
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18,
+              23,
+              17,
+              29,
+              34,
+              7
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22,
+              34,
+              8,
+              1,
+              30,
+              32
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              28,
+              32
+            ],
+            [
+              28
+            ]
+          ],
+          "riichi_bits": 68,
+          "dealer": 1,
+          "round_wind": 1,
+          "wall_left": 25
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        22
+      ],
+      "truth": [
+        3,
+        4
+      ],
+      "state_index": 704,
+      "action": 1,
+      "riichi_threat": true
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            1,
+            2,
+            3,
+            3,
+            4,
+            14,
+            15,
+            16,
+            17,
+            18,
+            21,
+            22,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8,
+              34,
+              19,
+              21,
+              29,
+              28,
+              15
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31,
+              28,
+              19,
+              31,
+              10,
+              28,
+              8
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18,
+              23,
+              17,
+              29,
+              34,
+              7,
+              15
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22,
+              34,
+              8,
+              1,
+              30,
+              32,
+              32
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8,
+              34,
+              19,
+              21,
+              29,
+              28,
+              15
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31,
+              28,
+              19,
+              31,
+              10,
+              28,
+              8
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18,
+              23,
+              17,
+              29,
+              34,
+              7,
+              15
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22,
+              34,
+              8,
+              1,
+              30,
+              32,
+              32
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              8,
+              15,
+              28,
+              32
+            ],
+            [
+              15
+            ]
+          ],
+          "riichi_bits": 4,
+          "dealer": 1,
+          "round_wind": 1,
+          "wall_left": 21
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        22
+      ],
+      "truth": [
+        3,
+        4
+      ],
+      "state_index": 712,
+      "action": 1,
+      "riichi_threat": true
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            1,
+            2,
+            3,
+            3,
+            4,
+            14,
+            15,
+            16,
+            16,
+            17,
+            21,
+            22,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8,
+              34,
+              19,
+              21,
+              29,
+              28,
+              15,
+              20
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31,
+              28,
+              19,
+              31,
+              10,
+              28,
+              8,
+              18
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18,
+              23,
+              17,
+              29,
+              34,
+              7,
+              15,
+              26
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22,
+              34,
+              8,
+              1,
+              30,
+              32,
+              32,
+              30
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8,
+              34,
+              19,
+              21,
+              29,
+              28,
+              15,
+              20
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31,
+              28,
+              19,
+              31,
+              10,
+              28,
+              8,
+              18
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18,
+              23,
+              17,
+              29,
+              34,
+              7,
+              15,
+              26
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22,
+              34,
+              8,
+              1,
+              30,
+              32,
+              32,
+              30
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              8,
+              15,
+              18,
+              20,
+              28,
+              30,
+              32
+            ],
+            [
+              20
+            ]
+          ],
+          "riichi_bits": 4,
+          "dealer": 1,
+          "round_wind": 1,
+          "wall_left": 17
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        14,
+        15,
+        16,
+        17,
+        21,
+        22
+      ],
+      "truth": [
+        3,
+        4
+      ],
+      "state_index": 720,
+      "action": 1,
+      "riichi_threat": true
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            1,
+            2,
+            3,
+            3,
+            4,
+            14,
+            15,
+            16,
+            17,
+            21,
+            22,
+            32,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "rivers": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8,
+              34,
+              19,
+              21,
+              29,
+              28,
+              15,
+              20,
+              13
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31,
+              28,
+              19,
+              31,
+              10,
+              28,
+              8,
+              18,
+              16
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18,
+              23,
+              17,
+              29,
+              34,
+              7,
+              15,
+              26,
+              24
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22,
+              34,
+              8,
+              1,
+              30,
+              32,
+              32,
+              30,
+              11
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "riichi": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "discard_history": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8,
+              34,
+              19,
+              21,
+              29,
+              28,
+              15,
+              20,
+              13
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31,
+              28,
+              19,
+              31,
+              10,
+              28,
+              8,
+              18,
+              16
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18,
+              23,
+              17,
+              29,
+              34,
+              7,
+              15,
+              26,
+              24
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22,
+              34,
+              8,
+              1,
+              30,
+              32,
+              32,
+              30,
+              11
+            ]
+          ],
+          "passed": [
+            [],
+            [],
+            [
+              8,
+              11,
+              13,
+              15,
+              16,
+              18,
+              20,
+              28,
+              30,
+              32
+            ],
+            [
+              13
+            ]
+          ],
+          "riichi_bits": 21,
+          "dealer": 1,
+          "round_wind": 1,
+          "wall_left": 13
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        14,
+        15,
+        16,
+        17,
+        21,
+        22,
+        32
+      ],
+      "truth": [
+        1,
+        3,
+        4
+      ],
+      "state_index": 730,
+      "action": 1,
+      "riichi_threat": true
+    },
+    {
+      "request": {
+        "observation": {
+          "schema": "pifw-mahjong-observation-v2",
+          "observer": 1,
+          "own_hand": [
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4,
+            14,
+            15,
+            16,
+            17,
+            21,
+            22,
+            14
+          ],
+          "concealed_sizes": [
+            13,
+            14,
+            13,
+            10
+          ],
+          "rivers": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8,
+              34,
+              19,
+              21,
+              29,
+              28,
+              15,
+              20,
+              13,
+              22
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31,
+              28,
+              19,
+              31,
+              10,
+              28,
+              8,
+              18,
+              16,
+              32
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18,
+              23,
+              17,
+              29,
+              34,
+              7,
+              15,
+              26,
+              24
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22,
+              34,
+              8,
+              1,
+              30,
+              32,
+              32,
+              30,
+              11,
+              13
+            ]
+          ],
+          "meld_tiles": [
+            [],
+            [],
+            [],
+            [
+              19,
+              20,
+              21
+            ]
+          ],
+          "meld_counts": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "riichi": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "dora_indicators": [
+            11
+          ]
+        },
+        "public_context": {
+          "meld_flags": [
+            [],
+            [],
+            [],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "discard_history": [
+            [
+              27,
+              30,
+              33,
+              31,
+              9,
+              8,
+              34,
+              19,
+              21,
+              29,
+              28,
+              15,
+              20,
+              13,
+              22
+            ],
+            [
+              27,
+              34,
+              9,
+              33,
+              32,
+              31,
+              28,
+              19,
+              31,
+              10,
+              28,
+              8,
+              18,
+              16,
+              32
+            ],
+            [
+              20,
+              19,
+              18,
+              17,
+              14,
+              18,
+              23,
+              17,
+              29,
+              34,
+              7,
+              15,
+              26,
+              24,
+              20
+            ],
+            [
+              28,
+              33,
+              7,
+              7,
+              17,
+              22,
+              34,
+              8,
+              1,
+              30,
+              32,
+              32,
+              30,
+              11,
+              13
+            ]
+          ],
+          "passed": [
+            [
+              13,
+              20,
+              32
+            ],
+            [],
+            [
+              8,
+              11,
+              13,
+              15,
+              16,
+              18,
+              20,
+              22,
+              28,
+              30,
+              32
+            ],
+            [
+              22
+            ]
+          ],
+          "riichi_bits": 5,
+          "dealer": 1,
+          "round_wind": 1,
+          "wall_left": 10
+        }
+      },
+      "candidates": [
+        1,
+        2,
+        3,
+        4,
+        14,
+        15,
+        16,
+        17,
+        21,
+        22
+      ],
+      "truth": [
+        1,
+        3,
+        4
+      ],
+      "state_index": 738,
+      "action": 1,
+      "riichi_threat": true
+    }
+  ],
+  "label_version": 4,
+  "npz_sha256": "01abab26f60a5d416bd8b98a9a96bca288483367eeb24240d5e2d5b58dd76a63"
+}

@@ -1,0 +1,92 @@
+このフォルダは研究専用です。GUI/engine・現行モデルは変更しません。
+
+再開コマンド（WSL Ubuntu、リポジトリ直下）:
+/home/p-user/WSL/venv/bin/python -B tenhou_data/experiments/history_joint2000/run.py
+
+まず pipeline_status.json と /proc の実行中プロセスを確認してください。
+すでに run.py が動いている場合は重複起動せず、その処理を監視します。
+pipeline.lock と各学習モデルの training.lock も重複実行を防ぎます。
+約1分ごとにモデル・AdamWの状態・乱数状態・処理済みバッチを保存します。
+state.json 内の checkpoint が最後にコミットされた再開点です。
+TensorFlowの「latest_checkpoint」ではなくコミット済みパスから復元します。
+
+学習/選択/評価:
+過去使用1308対局を除外。新規2700対局を選び、IDとXMLハッシュで重複除外。
+train=2000、development=200、calibration=100、threshold=100、final=300。
+trainは229509局面。打牌可能局面、1対局128局面まで。評価は64局面まで。
+finalは model_selection.json に補正・閾値・重みが固定されるまで開きません。
+今回の最終300対局を後の研究で再び最終判定に流用しないでください。
+
+モデル:
+counts_aux500: 公開枚数/公開状態のみ、500対局、テンパイ/合法ロン補助学習。
+counts_aux: 同じ構成、2000対局。学習量の比較。
+history_joint: 履歴Transformer2層・幅64、GRUによる3人分カウントの自己回帰。
+history_joint_aux: 同じ構成にシャンテン数・合法ロン・少なくとも1人のロンを補助学習。
+current: 現行の色入れ替え＋局面別確率補正を読み取り専用で比較。
+現行以外の重みは models/<ID>/best.weights.h5 と saved_model に保存。
+実手牌は教師ラベルと答え合わせにのみ使用。予測署名に実手牌はありません。
+学習時の自己回帰の正解prefixは尤度学習用で、生成時は自分の生成結果だけを使います。
+
+正解判定は oracle.py のラベル版4です。学習前に以下の実牌譜回帰を修正:
+・捨て牌フリテン中の和了形牌を追加の見逃しとして残さない。
+・最終嶺上牌の打牌への河底ロンは可能（嶺上ツモと海底ツモの複合不可とは別）。
+・上家のチー/ポンによる通常手番の打牌で同巡フリテンを解除。逆巡ポンでは保持。
+元の pifw_ron_arrow_audit.py と本番コードは変更せず、研究内で継承修正しています。
+全教師データは実際に記録されたロンも正解判定できることを確認して生成しています。
+
+検査:
+tests_complete.json: 未来XML切断不変、相手ツモ非公開、物理制約、因果的decoder、
+  モデル/optimizer/RNG再開一致、shuffle/bucket/色入替の途中再開一致、SavedModel一致。
+smoke_inference_complete.json: 現行との期待枚数一致、新推論経路、補正optimizerの検査。
+prior_audit_label_revision.json: 別プロセスで旧評価200対局の正解修正影響を確認した記録。
+checks/prior_audit_labels.py は補助検査で、新しい最終300対局には触れません。
+
+protocol.json が作られた後はトップレベルの *.py のハッシュを照合しています。
+学習開始後に無断でモデル/入力/評価ソースを変えないでください。
+実装不具合の修正が必要なら、変更前ソースを保存し、最終評価を使わずに修正範囲と
+再開の同値性を記録したうえでプロトコル変更を明示する必要があります。
+
+計算環境:
+TensorFlow CPU 2.21.0、NumPy 2.5.3、mahjong 2.1.0。SciPyは不要。
+温度補正はgolden-section、Platt補正は2変数Newton法（合成データで検証済み）。
+bounded.py は今回の子プロセス群だけを4GiBのメモリ基準で停止します。
+OSのメモリ設定、ページファイル、他のアプリの終了は行いません。
+巨大CSVを生成せず、対局ごとの圧縮NPZと小さなチェックポイントを使います。
+
+完了時は final_summary.json、比較結果.txt、completion.json が生成されます。
+最終報告では手牌の平均一致枚数/一致率、NLL、局面別、手牌生成の整合性、
+合法ロンの確率誤差、固定済み警告閾値の成績を分けて説明してください。
+1学習seedでの結果で、対局ブートストラップは学習seedのばらつきを含みません。
+
+2026-12-11の再開時に、ターミナル切断へ備えて実行方式を追加しました。
+学習・評価のトップレベルソース、重みの選択方法、対局分割は変更していません。
+checks/launch_detached.py は実行とログ保存だけの補助ツールです。
+保存済みのモデル・optimizer・乱数状態からの再開を確認しています。
+controlled_restart.json に切り替え前のチェックポイントと対象PIDを記録しました。
+
+ターミナルから独立した推奨再開コマンド（run.pyが動いていない場合のみ）:
+/home/p-user/WSL/venv/bin/python -B tenhou_data/experiments/history_joint2000/checks/launch_detached.py
+
+runtime_resume.json: 起動したパイプラインと補助学習プロセスのPID。
+logs/pipeline_detached.log: 全体の処理ログ（各ステージの個別ログも従来どおり保存）。
+logs/train_history_joint_aux_detached.log: 並行実行する履歴＋補助学習モデルのログ。
+補助学習モデルがすでに実行中なら重複起動しません。学習ごとのロックも維持します。
+WSL自体の停止・PC再起動後の自動起動は行いません。その場合は状態を確認して再開します。
+
+2026-12-12 完了:
+新モデル4種類の学習、補正・閾値の固定、未使用300対局の比較評価まで完了しました。
+最終評価は18932局面、56796相手手牌、190605候補牌種です。
+手牌一致枚数の最良モデルはhistory_joint（5.864枚）。同じ対局での現行は5.769枚。
+差は+0.09485枚、対局単位の対応あり95%区間は[0.07895,0.11060]枚。
+今回の全モデル・事前指定15閾値で、警告的中率80%以上かつ100警告以上は未達です。
+現行モデル・GUI/engineは変更していません。
+
+結果まとめ.txt: 結論、モデル比較、指標の意味、警告条件と今後の優先方向。
+比較結果.txt / final_summary.json: 元の凍結済み集計手順による全結果。
+補足検証.txt / artifact_integrity.json: 2700教師データ・2500予測キャッシュの整合性と、立直局面だけの候補確保率。
+計算時間実測.txt / timing_summary.json: 同じ300局面で、手牌配分と必要な128組を含めた計算時間の実測。
+research_complete.json: 上記報告のハッシュと完了記録。
+
+checks/launch_detached.py は完了済みの報告ハッシュを確認すると、再起動せずに終了します。
+checks/final_audit.py、checks/timing_check.py、checks/summarize_results.py は追加の検査・報告用で、凍結済み学習・評価ソースの変更ではありません。
+今後この300対局をモデル選択に使った場合、次の確証的評価には別の未使用対局を用意してください。

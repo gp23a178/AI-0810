@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "within_one_hour": true,
+  "task_elapsed_seconds": 793.2965347766876,
+  "training_seconds": 184.83144409999989,
+  "execution_seconds": 381.12913489341736,
+  "trained_models": 9,
+  "prediction_sets": 14,
+  "seeds": [
+    2026121301,
+    2026121302,
+    2026121303
+  ],
+  "test_games": 100,
+  "test_positions": 3197,
+  "opponent_hands": 9591,
+  "size_limit_violations": 0,
+  "best_mean_matches": "rank_cnn24",
+  "best_mean_nll": "rank_cnn24",
+  "confirmed_positive_contrasts": [],
+  "confirmed_negative_contrasts": [],
+  "selected_actual_model": {
+    "config": "rank_cnn24",
+    "seed": 2026121302,
+    "epoch": 25
+  },
+  "excluded_prior_games": 4608,
+  "next_excluded_games": 4708,
+  "production_unchanged": true,
+  "previous_studies_unchanged": true,
+  "file_sha256": {
+    "run.py": "c1cd2b0aeed7c7110691a172c470aa3782fe62a0da15b58ff0f5a155dddb5ff0",
+    "rank_models.py": "226254382533450a1778fc649b7620458023274eef44b449c9fcf019e67a497e",
+    "results.json": "916fdca2d73a1cdb2d2671217b8aa72064e7093ad72e8c5e4158d89dc368517d",
+    "比較結果.txt": "175ed3bbad240414bab4291cc0822351116990b15ce806611c316fa933c2c776",
+    "結果の要点.txt": "4e75720ca28754a9ebed9dcb669b3af93b47db569465cce4b74689601e091a26",
+    "integrity.json": "64edcc61e7c39cfd3f07fe1cb508114bacadf677e94d0bd991ff6683e0c02cb9",
+    "model_card.json": "d38e09e3b1ad3a94032e7f1c16e40b11afb68974c638e06fba1b0d410a8f73f9"
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "display_name": "CNN＋逐次候補更新128",
+  "config": "sequential",
+  "seed": 2026121302,
+  "epoch": 18,
+  "fusion_saved_model": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/quick_sequential_candidates100/models/sequential/2026121302/saved_model",
+  "weights_sha256": "fc167bb00479576477f8a27e7156f397aec91c7f4e576473073d375758822d5c",
+  "cnn_saved_model": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/quick_rank_cnn100/models/rank_cnn24/2026121302/saved_model",
+  "cnn_weights_sha256": "a7e111bbd5f4b99b0c574b512464874b0fa3e451fc0d3b0f3bf69efafd87ca79",
+  "frozen_backbone": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/history_joint2000/models/history_joint/saved_model",
+  "frozen_backbone_weights_sha256": "00af561a3cbbc62c63074735a9ed05329f0821a6c85bad2572db11aea2adb70b",
+  "base_temperature": 1.0367464379460136,
+  "temperature_applies_to": "raw frozen backbone probabilities before CNN only",
+  "input_pipeline": "base public_forward -> one backbone temperature -> prior CNN run.features/full_joint -> frozen CNN -> particles.game_candidates chronological public events -> run.input_features -> Fusion -> common overlap allocation",
+  "required_fusion_inputs": [
+    "cnn_probabilities",
+    "public_context",
+    "candidate_counts",
+    "candidate_scores"
+  ],
+  "public_context": [
+    "constant1",
+    "opponent last discard ordinal /24",
+    "opponent meld count /4",
+    "opponent riichi"
+  ],
+  "candidate_score": "sum log current CNN count probabilities across 3 opponents and 34 kinds, divided by 3",
+  "particles": 128,
+  "refresh_on_resample": 16,
+  "refresh_on_query": 32,
+  "full_regeneration_if_no_support": true,
+  "approximate_not_exact_bayesian_posterior": true,
+  "alpha": 0.939803957939148,
+  "gate": [
+    0.042610861361026764,
+    -0.07881158590316772,
+    -0.07392009347677231,
+    -0.04386267811059952
+  ],
+  "count_bias": [
+    0.00222686305642128,
+    0.02740216813981533,
+    0.06200138106942177,
+    0.03546445816755295
+  ],
+  "total_parameters_excluding_backbone": 4262,
+  "trainable_parameters": 9,
+  "new_training_games": 100,
+  "frozen_cnn_training_games": 100,
+  "frozen_backbone_training_games": 2000,
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "private_opponent_hand_not_an_input": true,
+  "future_observations_not_an_input": true,
+  "selection_before_final_labels": true,
+  "integer_hypothesis": "pifw_overlap_allocation.allocate_max_expected_overlap using public concealed sizes and shared remaining counts",
+  "display_never_exceeds_concealed_size": true,
+  "gui_engine_integrated": false,
+  "evaluation": {
+    "matches": {
+      "value": 5.967083333333333,
+      "ci95": [
+        5.905309895833334,
+        6.0265625
+      ]
+    },
+    "nll": {
+      "value": 0.6601646636514102,
+      "ci95": [
+        0.6547788899178598,
+        0.6655106296352312
+      ]
+    },
+    "mae": {
+      "value": 0.4176140477862733,
+      "ci95": [
+        0.4140713815204939,
+        0.42128669487367715
+      ]
+    },
+    "match_fraction": {
+      "value": 0.48859206946256917,
+      "ci95": [
+        0.4843317948313134,
+        0.4927661044985052
+      ]
+    },
+    "complete_hand_accuracy": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "over_size_count": 0,
+    "strata": {
+      "no_discards": {
+        "hands": 426,
+        "matches": {
+          "value": 4.835680751173709,
+          "ci95": [
+            4.7004762555829,
+            4.971157296650717
+          ]
+        },
+        "match_fraction": {
+          "value": 0.3719754423979776,
+          "ci95": [
+            0.3615750965833,
+            0.38239671512697826
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "early1_5": {
+        "hands": 3861,
+        "matches": {
+          "value": 5.753949753949754,
+          "ci95": [
+            5.6964699819634115,
+            5.813750641354541
+          ]
+        },
+        "match_fraction": {
+          "value": 0.45212365427274764,
+          "ci95": [
+            0.44774024495140724,
+            0.4566041077505323
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "middle6_10": {
+        "hands": 3283,
+        "matches": {
+          "value": 6.168138897349984,
+          "ci95": [
+            6.082883907055789,
+            6.250993770553286
+          ]
+        },
+        "match_fraction": {
+          "value": 0.5142334746946342,
+          "ci95": [
+            0.5082616976441131,
+            0.5199407821980965
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "late11_plus": {
+        "hands": 2030,
+        "matches": {
+          "value": 6.284729064039409,
+          "ci95": [
+            6.1526962950421655,
+            6.418574429500705
+          ]
+        },
+        "match_fraction": {
+          "value": 0.5501746517745483,
+          "ci95": [
+            0.5433898539039289,
+            0.5571074518105178
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "closed": {
+        "hands": 7763,
+        "matches": {
+          "value": 6.39404869251578,
+          "ci95": [
+            6.334052411653494,
+            6.452208411168566
+          ]
+        },
+        "match_fraction": {
+          "value": 0.49184989942429075,
+          "ci95": [
+            0.4872348008964227,
+            0.49632372393604357
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "open": {
+        "hands": 1837,
+        "matches": {
+          "value": 4.162765378334241,
+          "ci95": [
+            4.043972362889182,
+            4.283649219733114
+          ]
+        },
+        "match_fraction": {
+          "value": 0.4684513599607939,
+          "ci95": [
+            0.4577914916819827,
+            0.4788032320247112
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "riichi": {
+        "hands": 613,
+        "matches": {
+          "value": 7.127243066884176,
+          "ci95": [
+            6.895227712326359,
+            7.355313588850174
+          ]
+        },
+        "match_fraction": {
+          "value": 0.5549345865616665,
+          "ci95": [
+            0.5382094464630018,
+            0.5722493367908464
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "not_riichi": {
+        "hands": 8987,
+        "matches": {
+          "value": 5.887949260042284,
+          "ci95": [
+            5.826038062158317,
+            5.9481663273496235
+          ]
+        },
+        "match_fraction": {
+          "value": 0.48381640303556733,
+          "ci95": [
+            0.4794009724198407,
+            0.48810088608294816
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "config": "sequential",
+    "seed": 2026121302,
+    "epoch": 18,
+    "differences": {
+      "previous_cnn": {
+        "value": 0.0028125,
+        "ci95": [
+          -0.0022916666666666667,
+          0.007916666666666667
+        ]
+      }
+    }
+  }
+}

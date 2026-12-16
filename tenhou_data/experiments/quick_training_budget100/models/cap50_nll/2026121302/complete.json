@@ -1,0 +1,31 @@
+{
+  "config": "cap50_nll",
+  "seed": 2026121302,
+  "parameters": 4677,
+  "cap": 50,
+  "criterion": "nll",
+  "selected_epoch": 50,
+  "training_games": 100,
+  "training_positions": 3200,
+  "frozen_backbone_games": 2000,
+  "trajectory_epochs": 76,
+  "candidate_epochs": [
+    1,
+    5,
+    10,
+    15,
+    20,
+    23,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "development_nll": 0.659493088722229,
+  "development_matches": 5.924895833333333,
+  "weights_sha256": "42022462fd632fccc900e2b3abe4f68ef76ea51084e520fc16e5ff9fa53a8809",
+  "source_weights_sha256": "42022462fd632fccc900e2b3abe4f68ef76ea51084e520fc16e5ff9fa53a8809",
+  "export_parity": true
+}

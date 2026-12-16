@@ -1,0 +1,21 @@
+{
+  "reason": "stale PRV key in per-seed drop-from-full aggregation",
+  "replacement": {
+    "before": "single[f'PRV_{seed}']",
+    "after": "single[f'HDM_{seed}']"
+  },
+  "original_failure": {
+    "stage": "failed",
+    "utc": "2026-12-13T04:25:39.810012+00:00",
+    "elapsed_seconds": 672.1192889213562,
+    "pid": 9929,
+    "error": "KeyError('PRV_2026121301')"
+  },
+  "runner_unchanged_sha256": "6f5914a86e081e6fbc2f3399bbc87afb9561b0fb9b15029ef2141e1f8a3b26e8",
+  "recovery_source_sha256": "d3c25ca76450f459098e02929e425d99802983826694f530a340c5e1c758457d",
+  "frozen_selection_sha256": "6ce2e68e00a53da55775f0f3655cb76474ff8c5926456f0fbfa1f25cda0515c3",
+  "reused_prediction_sets": 28,
+  "retrained_models": 0,
+  "selection_changes": false,
+  "recovered_utc": "2026-12-13T04:26:57.735568+00:00"
+}

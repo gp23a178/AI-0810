@@ -1,0 +1,54 @@
+{
+  "complete": true,
+  "within_one_hour": true,
+  "task_elapsed_seconds": 958.9495339393616,
+  "training_seconds": 364.5957264590006,
+  "execution_seconds": 756.3213412761688,
+  "trained_models": 24,
+  "test_games": 100,
+  "excluded_prior_games": 4308,
+  "next_excluded_games": 4408,
+  "positive_average_groups": [
+    "相手の河"
+  ],
+  "negative_average_groups": [],
+  "best_mean_matches": "HDM",
+  "best_mean_nll": "HDM",
+  "old_v_and_matched_new_hdm_identical": true,
+  "aggregation_recovery_completed": true,
+  "selected_actual_model": {
+    "config": "HDM",
+    "seed": 2026121301,
+    "matches": {
+      "value": 5.906524466750314,
+      "ci95": [
+        5.842324543862401,
+        5.970098808030113
+      ]
+    },
+    "nll": {
+      "value": 0.667854493214588,
+      "ci95": [
+        0.6642612281593622,
+        0.6714196066951524
+      ]
+    },
+    "difference_vs_previous": {
+      "value": -0.0029276453366788857,
+      "ci95": [
+        -0.014533667921371674,
+        0.008365491078530763
+      ]
+    }
+  },
+  "production_unchanged": true,
+  "file_sha256": {
+    "run.py": "6f5914a86e081e6fbc2f3399bbc87afb9561b0fb9b15029ef2141e1f8a3b26e8",
+    "results.json": "fe86e384fee81bd98c5d565c5f1888732cb81e03055cb5bfbee0e267a48ed0e4",
+    "比較結果.txt": "14cae710c1711c39ab703f19d6efb2a5aeb7569aeef6f9c118e2ebe2e850a5ca",
+    "結果の要点.txt": "fd54aa4da9ddb25d262fcdd64823e90fe130bcb38ff33f92f02b77e892edf5ca",
+    "integrity.json": "ee97ccf138b4b6f2fb7e69a4afe7730aa923bc73ea1045cf103387cf5d5af45e",
+    "resume_analysis.py": "d3c25ca76450f459098e02929e425d99802983826694f530a340c5e1c758457d",
+    "analysis_recovery.json": "780e1aca48e06e067fb49097c14cb56c66dcdccbafe5c64b4761b7b90096dd09"
+  }
+}

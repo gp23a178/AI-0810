@@ -1,0 +1,57 @@
+{
+  "config": "calibration",
+  "seed": 2026121302,
+  "parameters": 4262,
+  "trainable_parameters": 9,
+  "frozen_cnn_parameters": 4253,
+  "training_games": 100,
+  "training_positions": 3200,
+  "frozen_backbone_games": 2000,
+  "frozen_cnn_training_games": 100,
+  "epochs": 5,
+  "best_epoch": 1,
+  "development_nll": 0.6592727899551392,
+  "training_seconds": 2.124785132999932,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.661328535079956,
+      "development_nll": 0.6592727899551392
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6613261461257934,
+      "development_nll": 0.6592701077461243
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6613255858421325,
+      "development_nll": 0.6592673659324646
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6613250803947449,
+      "development_nll": 0.6592664122581482
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6613247847557068,
+      "development_nll": 0.6592662334442139
+    }
+  ],
+  "weights_sha256": "b498f100d78bcb7933b81ea22ec100c1fdb615055c8b8c1f0809656825053578",
+  "export_parity": true,
+  "alpha": 0.9957974553108215,
+  "gate": [
+    0.15233197808265686,
+    0.0034993221051990986,
+    -0.001563329715281725,
+    0.0022251629270613194
+  ],
+  "count_bias": [
+    0.00029470855952240527,
+    0.0009397150133736432,
+    -0.002344260923564434,
+    -0.0021028942428529263
+  ]
+}

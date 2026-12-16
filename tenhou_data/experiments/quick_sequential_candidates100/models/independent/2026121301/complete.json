@@ -1,0 +1,102 @@
+{
+  "config": "independent",
+  "seed": 2026121301,
+  "parameters": 4262,
+  "trainable_parameters": 9,
+  "frozen_cnn_parameters": 4253,
+  "training_games": 100,
+  "training_positions": 3200,
+  "frozen_backbone_games": 2000,
+  "frozen_cnn_training_games": 100,
+  "epochs": 14,
+  "best_epoch": 10,
+  "development_nll": 0.659416913986206,
+  "training_seconds": 9.853189666999697,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6624357199668884,
+      "development_nll": 0.6600622534751892
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6620704460144043,
+      "development_nll": 0.6598092913627625
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6618306875228882,
+      "development_nll": 0.6596471667289734
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6616708111763,
+      "development_nll": 0.6595545411109924
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6615734386444092,
+      "development_nll": 0.6594961881637573
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6615098357200623,
+      "development_nll": 0.6594617962837219
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6614676213264465,
+      "development_nll": 0.6594421863555908
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6614415597915649,
+      "development_nll": 0.6594295501708984
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6614256143569947,
+      "development_nll": 0.6594212055206299
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6614155292510986,
+      "development_nll": 0.659416913986206
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.6614088106155396,
+      "development_nll": 0.65941321849823
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.6614036798477173,
+      "development_nll": 0.6594120264053345
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.6614003467559815,
+      "development_nll": 0.6594110131263733
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.661398994922638,
+      "development_nll": 0.6594101190567017
+    }
+  ],
+  "weights_sha256": "a5be956cdbb22177be7c471468f14a337e6504c9f7590366fd280d358660a65b",
+  "export_parity": true,
+  "alpha": 0.9359757304191589,
+  "gate": [
+    0.07620368152856827,
+    -0.0595509298145771,
+    -0.0673944428563118,
+    -0.054030582308769226
+  ],
+  "count_bias": [
+    -0.02469506487250328,
+    0.035678260028362274,
+    0.060518816113471985,
+    0.04502861946821213
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "display_name": "河タイミング補正100対局・一致枚数選択・上限100周",
+  "config": "cap100_overlap",
+  "seed": 2026121302,
+  "selected_epoch": 45,
+  "saved_model": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/quick_training_budget100/models/cap100_overlap/2026121302/saved_model",
+  "weights_sha256": "a6f96e134ed84bb2491907747d518a75458d8a8a2af97f4c31eb33a4ec6ab422",
+  "frozen_backbone": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/history_joint2000/models/history_joint/saved_model",
+  "frozen_backbone_weights_sha256": "00af561a3cbbc62c63074735a9ed05329f0821a6c85bad2572db11aea2adb70b",
+  "base_temperature": 1.0367464379460136,
+  "temperature_applies_to": "raw backbone probabilities before residual correction only",
+  "feature_builder": "run.features(public_data); same full_joint encoding as quick_river_timing100",
+  "public_data_fields": [
+    "x",
+    "extra",
+    "events",
+    "base"
+  ],
+  "opponent_true_hand_not_an_input": true,
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "parameters": 4677,
+  "additional_training_games": 100,
+  "frozen_backbone_training_games": 2000,
+  "selection_before_final_labels": true,
+  "evaluation": {
+    "config": "cap100_overlap",
+    "seed": 2026121302,
+    "epoch": 45,
+    "matches": {
+      "value": 5.8984375,
+      "ci95": [
+        5.842083333333333,
+        5.95625
+      ]
+    },
+    "nll": {
+      "value": 0.6681335688572304,
+      "ci95": [
+        0.6635805471738179,
+        0.6724757966714747
+      ]
+    },
+    "differences": {
+      "previous_river": {
+        "value": -0.0030208333333333333,
+        "ci95": [
+          -0.013854166666666667,
+          0.007919270833333296
+        ]
+      },
+      "previous_selected": {
+        "value": 0.005416666666666667,
+        "ci95": [
+          -0.005520833333333333,
+          0.016354166666666666
+        ]
+      },
+      "previous_full": {
+        "value": 0.005,
+        "ci95": [
+          -0.0077083333333333335,
+          0.017916666666666668
+        ]
+      },
+      "previous_v": {
+        "value": 0.011458333333333333,
+        "ci95": [
+          -0.00125,
+          0.0240625
+        ]
+      }
+    }
+  },
+  "clear_hand_match_improvement_confirmed": false,
+  "gui_engine_integrated": false
+}

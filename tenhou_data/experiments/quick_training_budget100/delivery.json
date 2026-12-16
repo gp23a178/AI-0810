@@ -1,0 +1,83 @@
+{
+  "complete": true,
+  "within_one_hour": true,
+  "task_elapsed_seconds": 1166.0176875591278,
+  "learning_seconds": 133.33951413600113,
+  "development_allocation_seconds": 389.80302004700053,
+  "execution_seconds": 800.418452501297,
+  "training_trajectories": 3,
+  "selected_weight_sets": 18,
+  "evaluated_prediction_sets": 23,
+  "test_games": 100,
+  "test_positions": 3200,
+  "trajectory_epochs": {
+    "2026121301": 70,
+    "2026121302": 76,
+    "2026121303": 67
+  },
+  "best_mean_matches": "cap25_nll",
+  "best_mean_nll": "cap100_nll",
+  "confirmed_positive_contrasts": [],
+  "confirmed_negative_contrasts": [],
+  "selected_actual_model": {
+    "config": "cap100_overlap",
+    "seed": 2026121302,
+    "epoch": 45,
+    "matches": {
+      "value": 5.8984375,
+      "ci95": [
+        5.842083333333333,
+        5.95625
+      ]
+    },
+    "nll": {
+      "value": 0.6681335688572304,
+      "ci95": [
+        0.6635805471738179,
+        0.6724757966714747
+      ]
+    },
+    "differences": {
+      "previous_river": {
+        "value": -0.0030208333333333333,
+        "ci95": [
+          -0.013854166666666667,
+          0.007919270833333296
+        ]
+      },
+      "previous_selected": {
+        "value": 0.005416666666666667,
+        "ci95": [
+          -0.005520833333333333,
+          0.016354166666666666
+        ]
+      },
+      "previous_full": {
+        "value": 0.005,
+        "ci95": [
+          -0.0077083333333333335,
+          0.017916666666666668
+        ]
+      },
+      "previous_v": {
+        "value": 0.011458333333333333,
+        "ci95": [
+          -0.00125,
+          0.0240625
+        ]
+      }
+    }
+  },
+  "excluded_prior_games": 4508,
+  "next_excluded_games": 4608,
+  "production_unchanged": true,
+  "previous_studies_unchanged": true,
+  "file_sha256": {
+    "run.py": "8f76ad4e18409ecd0467357e73aeefcdd6b0e7ef74de91de1de893bb30aeea44",
+    "results.json": "493c6750ab2879244c77513ed4dca20a90eb6fc8442ceb190b2cf01bf7dfa673",
+    "比較結果.txt": "de6c512800afd6ac121a43370ec980f43b33b5ee8f1090ced8c54464be188295",
+    "結果の要点.txt": "9e4b7df00d2d3eb322c997062816cc99db9bfafdbfe1de1851bf1d35b840f51e",
+    "integrity.json": "974f5cd6894b2ebdb3b4037aadc4b012dd8a42ae2312a2ea51772bfd1ff9c06f",
+    "model_card.json": "7cd481a387f1c4e4f2a1a0658e4ebac3e0fb8a94ae299420078502f70f09d831"
+  }
+}

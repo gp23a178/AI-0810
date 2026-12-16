@@ -1,0 +1,61 @@
+{
+  "complete": true,
+  "verification_source_sha256": "c6dec748122bd831f10e038e0da31b2018580bd8dc327810717b34405d7680ef",
+  "excluded_prior_games": 4608,
+  "fresh_test_games": 100,
+  "test_positions": 3197,
+  "trained_models": 9,
+  "prediction_sets": 14,
+  "parameters": {
+    "dense32": 4677,
+    "pointwise24": 4253,
+    "rank_cnn24": 4253
+  },
+  "data_splits_and_payloads_disjoint": true,
+  "same_train_and_development_as_prior": true,
+  "test_labels_after_selection": true,
+  "size_limit_violations": 0,
+  "all_hypotheses_match_public_concealed_size": true,
+  "counts_0_to_4_and_shared_remaining_limits_valid": true,
+  "independent_strata_reconstruction": true,
+  "match_fraction_and_complete_hand_accuracy_verified": true,
+  "metrics_and_cluster_intervals_recomputed": true,
+  "cnn_neighbor_kernel_norms": {
+    "pointwise24_2026121301": 0.0,
+    "pointwise24_2026121302": 0.0,
+    "pointwise24_2026121303": 0.0,
+    "rank_cnn24_2026121301": 0.7510327696800232,
+    "rank_cnn24_2026121302": 0.6579420566558838,
+    "rank_cnn24_2026121303": 0.6681884527206421
+  },
+  "old_dense_prefix_parity": {
+    "2026121301": true,
+    "2026121302": true,
+    "2026121303": true
+  },
+  "public_inputs_without_teacher": true,
+  "opponent_draws_hidden": true,
+  "predictions_match_exports_and_weights": true,
+  "seed_means_not_ensembles": true,
+  "independent_test_games": 100,
+  "production_unchanged": true,
+  "previous_studies_unchanged": true,
+  "prediction_hashes": {
+    "predictions/base.npz": "89af3681c1a3804833e1bee8e145e2c2ea0c00262f0a4b21d57d850c6a6098ef",
+    "predictions/previous_river.npz": "be7979075537e0cf00508a9a972584416f3169df93c256aa006fa3553f0b49cf",
+    "predictions/previous_budget.npz": "019d60af15f2954da91de18cae1e9d0457519ac0d60ed5223dfdf91d265b362b",
+    "predictions/previous_selected.npz": "fa3f8f5a8abcd5f97aecab07d04b8497bde06d46a5293d1a9f2e13ebd8781f3f",
+    "predictions/previous_full.npz": "ef2a0ec01933fc4e0edeca58b2c50c68cbade019e04c3fa05fcee1c06ef5ee69",
+    "predictions/dense32_2026121301.npz": "be7979075537e0cf00508a9a972584416f3169df93c256aa006fa3553f0b49cf",
+    "predictions/pointwise24_2026121301.npz": "9fb5f80fd0aa4fa6ec70864c40b7b69f0141f881aed5cdc80aa5c838d02d0803",
+    "predictions/rank_cnn24_2026121301.npz": "5aa567d104b4934c7aea577c595b8a7dbafb080e4228a99503cb11d3ac674235",
+    "predictions/dense32_2026121302.npz": "23426a4f64634647ff9826555ac259a47a0d3575e6196887bbfbd09a5ea8fa32",
+    "predictions/pointwise24_2026121302.npz": "264c7bacbd2c92fca8a64f4d0bb1624c7d17c5164d81468c219ebdfb73003e14",
+    "predictions/rank_cnn24_2026121302.npz": "1a50283387eea8cf6a4b0af7a3a9fd83d805899d7c025a044c0bf2a196b184c7",
+    "predictions/dense32_2026121303.npz": "d0863f2b19781da03f24e2875d1dca238bb9545d9115e0855815bbcc4d7a8f7f",
+    "predictions/pointwise24_2026121303.npz": "48cd76d550eebc07ec204fe2671d1877944bff79ee1075bd1491a4f0cabad1e4",
+    "predictions/rank_cnn24_2026121303.npz": "32d2f1454bf20127693bccd6e35f116da743151257e1aa64f7ac6f7b7e296daf"
+  },
+  "tensorflow": "2.21.0",
+  "numpy": "2.5.3"
+}

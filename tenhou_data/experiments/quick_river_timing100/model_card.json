@@ -1,0 +1,86 @@
+{
+  "display_name": "河タイミング連動100・全構造版",
+  "config": "full_joint",
+  "seed": 2026121301,
+  "saved_model": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/quick_river_timing100/models/full_joint/2026121301/saved_model",
+  "weights_sha256": "8cd1cdffea8f2bd196b3655c0f362c065a42ecb2ee2b4ab31adab47c2862a50e",
+  "frozen_backbone": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/history_joint2000/models/history_joint/saved_model",
+  "frozen_backbone_weights_sha256": "00af561a3cbbc62c63074735a9ed05329f0821a6c85bad2572db11aea2adb70b",
+  "base_temperature": 1.0367464379460136,
+  "temperature_applies_to": "raw frozen backbone probabilities before residual correction; do not apply again to final probabilities",
+  "feature_builder": "run.shared_features(public_data), then run.features(shared, full_joint)",
+  "public_data_fields": [
+    "x",
+    "extra",
+    "events",
+    "base"
+  ],
+  "opponent_true_hand_not_an_input": true,
+  "input_shape": [
+    null,
+    3,
+    34,
+    140
+  ],
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "allocation": "pifw_overlap_allocation.allocate_max_expected_overlap",
+  "selected_before_final_labels": true,
+  "additional_training_games": 100,
+  "frozen_backbone_training_games": 2000,
+  "final_evaluation": {
+    "config": "full_joint",
+    "seed": 2026121301,
+    "matches": {
+      "value": 5.932415519399249,
+      "ci95": [
+        5.87249373433584,
+        5.993107985075329
+      ]
+    },
+    "nll": {
+      "value": 0.6617575803210614,
+      "ci95": [
+        0.6573787044356851,
+        0.6661297249685043
+      ]
+    },
+    "differences": {
+      "previous_full": {
+        "value": 0.0038589904046725074,
+        "ci95": [
+          -0.008437764001877348,
+          0.016041666666666666
+        ]
+      },
+      "previous_selected": {
+        "value": 0.0070921985815602835,
+        "ci95": [
+          -0.004817747592127301,
+          0.018982655585563817
+        ]
+      },
+      "previous_v": {
+        "value": 0.008448060075093867,
+        "ci95": [
+          -0.005534670008354219,
+          0.0221875
+        ]
+      },
+      "previous_d": {
+        "value": 0.015644555694618274,
+        "ci95": [
+          0.001045554863738183,
+          0.030142788264988698
+        ]
+      }
+    }
+  },
+  "clear_improvement_confirmed": false,
+  "integrated_into_gui_or_engine": false
+}

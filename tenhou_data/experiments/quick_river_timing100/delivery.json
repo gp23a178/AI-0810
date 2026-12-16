@@ -1,0 +1,81 @@
+{
+  "complete": true,
+  "within_one_hour": true,
+  "task_elapsed_seconds": 1031.3334345817566,
+  "trained_models": 24,
+  "evaluated_prediction_sets": 29,
+  "seeds": [
+    2026121301,
+    2026121302,
+    2026121303
+  ],
+  "training_seconds": 366.577409112002,
+  "execution_seconds": 678.2755343914032,
+  "test_games": 100,
+  "test_positions": 3196,
+  "excluded_prior_games": 4408,
+  "next_excluded_games": 4508,
+  "best_mean_matches": "full_joint",
+  "best_mean_nll": "full_joint",
+  "confirmed_positive_contrasts": [],
+  "confirmed_negative_contrasts": [],
+  "selected_actual_model": {
+    "config": "full_joint",
+    "seed": 2026121301,
+    "matches": {
+      "value": 5.932415519399249,
+      "ci95": [
+        5.87249373433584,
+        5.993107985075329
+      ]
+    },
+    "nll": {
+      "value": 0.6617575803210614,
+      "ci95": [
+        0.6573787044356851,
+        0.6661297249685043
+      ]
+    },
+    "differences": {
+      "previous_full": {
+        "value": 0.0038589904046725074,
+        "ci95": [
+          -0.008437764001877348,
+          0.016041666666666666
+        ]
+      },
+      "previous_selected": {
+        "value": 0.0070921985815602835,
+        "ci95": [
+          -0.004817747592127301,
+          0.018982655585563817
+        ]
+      },
+      "previous_v": {
+        "value": 0.008448060075093867,
+        "ci95": [
+          -0.005534670008354219,
+          0.0221875
+        ]
+      },
+      "previous_d": {
+        "value": 0.015644555694618274,
+        "ci95": [
+          0.001045554863738183,
+          0.030142788264988698
+        ]
+      }
+    }
+  },
+  "production_unchanged": true,
+  "previous_studies_unchanged": true,
+  "file_sha256": {
+    "run.py": "87885661bf0628657e42643f72804554835887ecbbc6458b7b6c4528c8b63bc7",
+    "history_features.py": "12206d995930f0502cf6e1bb13efc474c6451bfa90eab5332ad7ff38d2fae991",
+    "比較結果.txt": "99bce0e742d1c0a97ecde7be1175b6b793eb6d4a5368b82b5a7592b34dbb1d95",
+    "results.json": "6bd9cc12edbcc7f70139ee8e64f55a9fbc5ad23230c10247a06464aaa4e78646",
+    "結果の要点.txt": "9e60e335d01484cfa673478c89036d4ae1225791ad55656afcdaf95249880765",
+    "integrity.json": "51c7b4cfaa0db0ba09bceb321def7e8620f095042425a0dec0a40f6764430f81",
+    "model_card.json": "1af6dca5cef9da0ed4166b0f6a0c99114d1131185c5523daa050e315d55598cd"
+  }
+}

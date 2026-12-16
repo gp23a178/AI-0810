@@ -1,0 +1,26 @@
+{
+  "config": "cap25_overlap",
+  "seed": 2026121301,
+  "parameters": 4677,
+  "cap": 25,
+  "criterion": "overlap",
+  "selected_epoch": 25,
+  "training_games": 100,
+  "training_positions": 3200,
+  "frozen_backbone_games": 2000,
+  "trajectory_epochs": 70,
+  "candidate_epochs": [
+    1,
+    5,
+    10,
+    15,
+    20,
+    23,
+    25
+  ],
+  "development_nll": 0.6599956750869751,
+  "development_matches": 5.908333333333333,
+  "weights_sha256": "5dd87cd05f2fbe2aa3236e9c660eb59af19bdfd2590238b0443285490af8945a",
+  "source_weights_sha256": "5dd87cd05f2fbe2aa3236e9c660eb59af19bdfd2590238b0443285490af8945a",
+  "export_parity": true
+}

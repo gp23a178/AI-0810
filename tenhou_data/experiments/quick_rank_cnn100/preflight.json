@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "source_sha256": "c1cd2b0aeed7c7110691a172c470aa3782fe62a0da15b58ff0f5a155dddb5ff0",
+  "architecture_sha256": "226254382533450a1778fc649b7620458023274eef44b449c9fcf019e67a497e",
+  "parameter_counts": {
+    "dense32": 4677,
+    "pointwise24": 4253,
+    "rank_cnn24": 4253
+  },
+  "matched_initial_weights": true,
+  "initial_probabilities_equal_backbone": true,
+  "suit_boundaries_valid": true,
+  "honors_do_not_mix": true,
+  "opponent_seats_do_not_mix": true,
+  "suit_permutation_equivariant": true,
+  "neighbor_path_changes_output": true,
+  "all_14_score_paths": true,
+  "all_3_contrasts": true,
+  "no_final_labels_opened": true,
+  "tensorflow": "2.21.0"
+}

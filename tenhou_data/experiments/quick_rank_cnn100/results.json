@@ -1,0 +1,3661 @@
+{
+  "test_games": 100,
+  "positions": 3197,
+  "opponent_hands": 9591,
+  "training_games": 100,
+  "seeds": [
+    2026121301,
+    2026121302,
+    2026121303
+  ],
+  "fits": {
+    "dense32_2026121301": {
+      "config": "dense32",
+      "seed": 2026121301,
+      "parameters": 4677,
+      "training_games": 100,
+      "training_positions": 3200,
+      "frozen_backbone_games": 2000,
+      "epochs": 25,
+      "best_epoch": 23,
+      "development_nll": 0.6599859595298767,
+      "training_seconds": 15.830770168000015,
+      "feature_variant": "dense32",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6699285435676575,
+          "development_nll": 0.6655594706535339
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6697095155715942,
+          "development_nll": 0.6653832793235779
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6694477844238281,
+          "development_nll": 0.6650735139846802
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6690281081199646,
+          "development_nll": 0.664624810218811
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6684528422355652,
+          "development_nll": 0.664135754108429
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6678204894065857,
+          "development_nll": 0.6635786294937134
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6671303868293762,
+          "development_nll": 0.6630094647407532
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6664986085891723,
+          "development_nll": 0.6625082492828369
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6659394359588623,
+          "development_nll": 0.6621536016464233
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6655250453948974,
+          "development_nll": 0.6617767810821533
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6651417326927185,
+          "development_nll": 0.6614845991134644
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6648471832275391,
+          "development_nll": 0.6613520383834839
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6645852351188659,
+          "development_nll": 0.6610094904899597
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6643372535705566,
+          "development_nll": 0.6609065532684326
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6640804195404053,
+          "development_nll": 0.6607425808906555
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.6639083886146545,
+          "development_nll": 0.6605924367904663
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6637413287162781,
+          "development_nll": 0.6605530977249146
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6636455917358398,
+          "development_nll": 0.6604188680648804
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.6634326314926148,
+          "development_nll": 0.6603066921234131
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.6633157658576966,
+          "development_nll": 0.6601418852806091
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6631816744804382,
+          "development_nll": 0.660281777381897
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.6631131482124328,
+          "development_nll": 0.6600120067596436
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.663007972240448,
+          "development_nll": 0.6599859595298767
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.6629405903816223,
+          "development_nll": 0.6600391864776611
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.6628749275207519,
+          "development_nll": 0.6599956750869751
+        }
+      ],
+      "weights_sha256": "58c7a5c8eccc09b6b7524469904eae61895fd4f433caab3faaaec37df572702e",
+      "export_parity": true
+    },
+    "pointwise24_2026121301": {
+      "config": "pointwise24",
+      "seed": 2026121301,
+      "parameters": 4253,
+      "training_games": 100,
+      "training_positions": 3200,
+      "frozen_backbone_games": 2000,
+      "epochs": 25,
+      "best_epoch": 25,
+      "development_nll": 0.6597280502319336,
+      "training_seconds": 23.182105244000013,
+      "feature_variant": "pointwise24",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6699725890159607,
+          "development_nll": 0.6655914783477783
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6696873569488525,
+          "development_nll": 0.6653513312339783
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6693069744110107,
+          "development_nll": 0.6648945212364197
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6687035822868347,
+          "development_nll": 0.664322018623352
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6679770541191101,
+          "development_nll": 0.6636935472488403
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6672491478919983,
+          "development_nll": 0.6631190776824951
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6665259647369385,
+          "development_nll": 0.6625496745109558
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6659476447105408,
+          "development_nll": 0.6622291803359985
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6654908418655395,
+          "development_nll": 0.661988377571106
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6651396179199218,
+          "development_nll": 0.661563515663147
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.664839060306549,
+          "development_nll": 0.6614147424697876
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6645926427841187,
+          "development_nll": 0.6613380908966064
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6644271326065063,
+          "development_nll": 0.6609562635421753
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6640999054908753,
+          "development_nll": 0.6608326435089111
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6638528943061829,
+          "development_nll": 0.6606636643409729
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.6636438345909119,
+          "development_nll": 0.6605226993560791
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6634909915924072,
+          "development_nll": 0.6603776812553406
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6633338975906372,
+          "development_nll": 0.6604421734809875
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.6631778001785278,
+          "development_nll": 0.6601865887641907
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.6630072140693665,
+          "development_nll": 0.6600391268730164
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6628263711929321,
+          "development_nll": 0.6601292490959167
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.6626928997039795,
+          "development_nll": 0.659895658493042
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.6626506114006042,
+          "development_nll": 0.6599256992340088
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.662487325668335,
+          "development_nll": 0.6597633957862854
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.6624685502052308,
+          "development_nll": 0.6597280502319336
+        }
+      ],
+      "weights_sha256": "2853690cfef844fcf97ab1f0557d216e3650207b5e933bbb5f3aaddad7fbc83e",
+      "export_parity": true
+    },
+    "rank_cnn24_2026121301": {
+      "config": "rank_cnn24",
+      "seed": 2026121301,
+      "parameters": 4253,
+      "training_games": 100,
+      "training_positions": 3200,
+      "frozen_backbone_games": 2000,
+      "epochs": 25,
+      "best_epoch": 25,
+      "development_nll": 0.6594657897949219,
+      "training_seconds": 22.986173399999984,
+      "feature_variant": "rank_cnn24",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.669971809387207,
+          "development_nll": 0.6655900478363037
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6696825361251831,
+          "development_nll": 0.6653439998626709
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6692917227745057,
+          "development_nll": 0.6648773550987244
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6686790227890015,
+          "development_nll": 0.6642966866493225
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6679490280151367,
+          "development_nll": 0.6636724472045898
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6672181057929992,
+          "development_nll": 0.6630942821502686
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.666479229927063,
+          "development_nll": 0.6625108122825623
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6658854007720947,
+          "development_nll": 0.6621756553649902
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6654099631309509,
+          "development_nll": 0.6619265079498291
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.66505038022995,
+          "development_nll": 0.6614922881126404
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6647396087646484,
+          "development_nll": 0.6613451838493347
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6644872355461121,
+          "development_nll": 0.661279559135437
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6643241453170776,
+          "development_nll": 0.6608823537826538
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6639817118644714,
+          "development_nll": 0.6607612371444702
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6637265253067016,
+          "development_nll": 0.6605752110481262
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.6635048651695251,
+          "development_nll": 0.66043621301651
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6633355212211609,
+          "development_nll": 0.6602721214294434
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6631622815132141,
+          "development_nll": 0.6603243947029114
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.6629753375053405,
+          "development_nll": 0.6600498557090759
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.6627791333198547,
+          "development_nll": 0.659864068031311
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6625646495819092,
+          "development_nll": 0.6599183678627014
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.6623977422714233,
+          "development_nll": 0.6596715450286865
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.6623257565498352,
+          "development_nll": 0.6597250699996948
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.6621532845497131,
+          "development_nll": 0.6595153212547302
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.6621236848831177,
+          "development_nll": 0.6594657897949219
+        }
+      ],
+      "weights_sha256": "bac1f49a74c7f8631037b5832dacf87382d4709fe12a46c1461cadec76d8cef4",
+      "export_parity": true
+    },
+    "dense32_2026121302": {
+      "config": "dense32",
+      "seed": 2026121302,
+      "parameters": 4677,
+      "training_games": 100,
+      "training_positions": 3200,
+      "frozen_backbone_games": 2000,
+      "epochs": 25,
+      "best_epoch": 25,
+      "development_nll": 0.6600441932678223,
+      "training_seconds": 15.012321805999989,
+      "feature_variant": "dense32",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6698758316040039,
+          "development_nll": 0.6653858423233032
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6694282627105713,
+          "development_nll": 0.6649946570396423
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6689810085296631,
+          "development_nll": 0.6645876169204712
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6684566402435302,
+          "development_nll": 0.6641616821289062
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6679333376884461,
+          "development_nll": 0.6636924743652344
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6673788404464722,
+          "development_nll": 0.6632358431816101
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6668661046028137,
+          "development_nll": 0.6627874970436096
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6663920426368714,
+          "development_nll": 0.6624318957328796
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6659873294830322,
+          "development_nll": 0.6621659994125366
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6656270694732666,
+          "development_nll": 0.661774218082428
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6653082418441773,
+          "development_nll": 0.6616732478141785
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6650545334815979,
+          "development_nll": 0.6613636016845703
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6648117589950562,
+          "development_nll": 0.6612224578857422
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6645522952079773,
+          "development_nll": 0.661032497882843
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6643748450279235,
+          "development_nll": 0.6609121561050415
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.6641977953910828,
+          "development_nll": 0.6608496308326721
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6640980696678161,
+          "development_nll": 0.660660982131958
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6638749647140503,
+          "development_nll": 0.6606079339981079
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.663755521774292,
+          "development_nll": 0.6604345440864563
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.6636128878593445,
+          "development_nll": 0.660524308681488
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6635322523117065,
+          "development_nll": 0.6602780222892761
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.6634004664421081,
+          "development_nll": 0.6602205634117126
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.6633303833007812,
+          "development_nll": 0.6602920889854431
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.663261935710907,
+          "development_nll": 0.6601836085319519
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.6631195282936097,
+          "development_nll": 0.6600441932678223
+        }
+      ],
+      "weights_sha256": "f877855cc57dbb442bc9637fc095fb8ada5312b2c94634a23bf3b44d817fddcb",
+      "export_parity": true
+    },
+    "pointwise24_2026121302": {
+      "config": "pointwise24",
+      "seed": 2026121302,
+      "parameters": 4253,
+      "training_games": 100,
+      "training_positions": 3200,
+      "frozen_backbone_games": 2000,
+      "epochs": 25,
+      "best_epoch": 25,
+      "development_nll": 0.6593930721282959,
+      "training_seconds": 23.16642791700002,
+      "feature_variant": "pointwise24",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6699741673469544,
+          "development_nll": 0.6655933856964111
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6697583556175232,
+          "development_nll": 0.6654285788536072
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6695115542411805,
+          "development_nll": 0.6651096940040588
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6690112781524659,
+          "development_nll": 0.6645952463150024
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6683599615097046,
+          "development_nll": 0.6640247106552124
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6676156973838806,
+          "development_nll": 0.6633864641189575
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6668555331230164,
+          "development_nll": 0.66274493932724
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6660658717155457,
+          "development_nll": 0.6621836423873901
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6653648066520691,
+          "development_nll": 0.6615115404129028
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6648006749153137,
+          "development_nll": 0.661139726638794
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6643994402885437,
+          "development_nll": 0.6610127091407776
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6641651391983032,
+          "development_nll": 0.6605561375617981
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6638081669807434,
+          "development_nll": 0.6604567170143127
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6635276055335999,
+          "development_nll": 0.6603105664253235
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6633265566825867,
+          "development_nll": 0.6601309776306152
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.6631780195236207,
+          "development_nll": 0.6599729657173157
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6630366730690003,
+          "development_nll": 0.6600191593170166
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6628933477401734,
+          "development_nll": 0.6598585247993469
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.6627631425857544,
+          "development_nll": 0.6596965193748474
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.6626236271858216,
+          "development_nll": 0.6598462462425232
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6625313782691955,
+          "development_nll": 0.6596260666847229
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.662499394416809,
+          "development_nll": 0.6596767902374268
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.6623622608184815,
+          "development_nll": 0.6595069169998169
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.6623470163345337,
+          "development_nll": 0.6595751643180847
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.6621387910842895,
+          "development_nll": 0.6593930721282959
+        }
+      ],
+      "weights_sha256": "e81e845a9e8f57111df8acfc6a492130250ced68c879caeb79a3a2bd62f84436",
+      "export_parity": true
+    },
+    "rank_cnn24_2026121302": {
+      "config": "rank_cnn24",
+      "seed": 2026121302,
+      "parameters": 4253,
+      "training_games": 100,
+      "training_positions": 3200,
+      "frozen_backbone_games": 2000,
+      "epochs": 25,
+      "best_epoch": 25,
+      "development_nll": 0.6592769622802734,
+      "training_seconds": 22.80252057299998,
+      "feature_variant": "rank_cnn24",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6699737977981567,
+          "development_nll": 0.6655932068824768
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6697560095787048,
+          "development_nll": 0.6654250621795654
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6695004153251648,
+          "development_nll": 0.665095329284668
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.668979811668396,
+          "development_nll": 0.6645677089691162
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6683067917823792,
+          "development_nll": 0.6639813184738159
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6675347590446472,
+          "development_nll": 0.6633175611495972
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6667431545257568,
+          "development_nll": 0.6626655459403992
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6659250640869141,
+          "development_nll": 0.6621282696723938
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6652083492279053,
+          "development_nll": 0.6614279747009277
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6646370458602905,
+          "development_nll": 0.6610684394836426
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6642341327667236,
+          "development_nll": 0.6609750986099243
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6640078997612,
+          "development_nll": 0.6605005264282227
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6636341142654419,
+          "development_nll": 0.6604027152061462
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6633529901504517,
+          "development_nll": 0.6602259874343872
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6631449151039124,
+          "development_nll": 0.6600637435913086
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.6629936337471009,
+          "development_nll": 0.6598906517028809
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6628487253189087,
+          "development_nll": 0.6599459052085876
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6626967573165894,
+          "development_nll": 0.6597719788551331
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.6625573515892029,
+          "development_nll": 0.6596009731292725
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.6624076437950134,
+          "development_nll": 0.6597331166267395
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6622934722900391,
+          "development_nll": 0.6595144271850586
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.6622706770896911,
+          "development_nll": 0.6595976948738098
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.662106819152832,
+          "development_nll": 0.6593947410583496
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.6620964169502258,
+          "development_nll": 0.6594066023826599
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.6618633246421814,
+          "development_nll": 0.6592769622802734
+        }
+      ],
+      "weights_sha256": "a7e111bbd5f4b99b0c574b512464874b0fa3e451fc0d3b0f3bf69efafd87ca79",
+      "export_parity": true
+    },
+    "dense32_2026121303": {
+      "config": "dense32",
+      "seed": 2026121303,
+      "parameters": 4677,
+      "training_games": 100,
+      "training_positions": 3200,
+      "frozen_backbone_games": 2000,
+      "epochs": 25,
+      "best_epoch": 25,
+      "development_nll": 0.660027265548706,
+      "training_seconds": 15.283648800999913,
+      "feature_variant": "dense32",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6698775219917298,
+          "development_nll": 0.665466845035553
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6696450209617615,
+          "development_nll": 0.6652796268463135
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6693351125717163,
+          "development_nll": 0.6649773120880127
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.668925769329071,
+          "development_nll": 0.6645883321762085
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6683832931518555,
+          "development_nll": 0.6641018986701965
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6678033924102783,
+          "development_nll": 0.6636134386062622
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6672212147712707,
+          "development_nll": 0.663159191608429
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6666735792160035,
+          "development_nll": 0.6626809239387512
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6661650252342224,
+          "development_nll": 0.6622363328933716
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6657311320304871,
+          "development_nll": 0.6620095372200012
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6653653049468994,
+          "development_nll": 0.6616126894950867
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6650481081008911,
+          "development_nll": 0.6614251136779785
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6647217535972595,
+          "development_nll": 0.6611955165863037
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6644895768165588,
+          "development_nll": 0.660992443561554
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6642759990692139,
+          "development_nll": 0.6609071493148804
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.664144937992096,
+          "development_nll": 0.6607617139816284
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6639088892936706,
+          "development_nll": 0.6606528162956238
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6637748122215271,
+          "development_nll": 0.660457193851471
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.6636275506019592,
+          "development_nll": 0.6605562567710876
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.66353933095932,
+          "development_nll": 0.6602908372879028
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6634108805656433,
+          "development_nll": 0.6602275967597961
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.6633115363121033,
+          "development_nll": 0.6602892279624939
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.6632475185394288,
+          "development_nll": 0.6602427363395691
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.6630877566337585,
+          "development_nll": 0.6600670218467712
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.6630223798751831,
+          "development_nll": 0.660027265548706
+        }
+      ],
+      "weights_sha256": "562bb571737fb76df4b15c1f8d7a81874a18bb26064a73f01373d586ef4845cc",
+      "export_parity": true
+    },
+    "pointwise24_2026121303": {
+      "config": "pointwise24",
+      "seed": 2026121303,
+      "parameters": 4253,
+      "training_games": 100,
+      "training_positions": 3200,
+      "frozen_backbone_games": 2000,
+      "epochs": 25,
+      "best_epoch": 25,
+      "development_nll": 0.6596046090126038,
+      "training_seconds": 23.246375265999973,
+      "feature_variant": "pointwise24",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6699257230758667,
+          "development_nll": 0.665493369102478
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6695670771598816,
+          "development_nll": 0.6651506423950195
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6690898966789246,
+          "development_nll": 0.6646744608879089
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6684760355949402,
+          "development_nll": 0.6641287803649902
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6678141021728515,
+          "development_nll": 0.6635611653327942
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6671701073646545,
+          "development_nll": 0.662964940071106
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6665353178977966,
+          "development_nll": 0.6625702977180481
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.665979552268982,
+          "development_nll": 0.6620092391967773
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6655118632316589,
+          "development_nll": 0.6617087721824646
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6651575589179992,
+          "development_nll": 0.6616429090499878
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6649824953079224,
+          "development_nll": 0.6612647175788879
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6646520256996155,
+          "development_nll": 0.661045491695404
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6643890380859375,
+          "development_nll": 0.6609290838241577
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6641837978363037,
+          "development_nll": 0.6607236862182617
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6640434098243714,
+          "development_nll": 0.6606268882751465
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.6638818550109863,
+          "development_nll": 0.6606470942497253
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6637322664260864,
+          "development_nll": 0.660442590713501
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6635351610183716,
+          "development_nll": 0.6602210998535156
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.6633616638183594,
+          "development_nll": 0.6602857112884521
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.6632321429252624,
+          "development_nll": 0.660049319267273
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6631567120552063,
+          "development_nll": 0.6599721312522888
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.6629769802093506,
+          "development_nll": 0.6598755121231079
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.662928249835968,
+          "development_nll": 0.659948468208313
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.6626772618293763,
+          "development_nll": 0.6596547365188599
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.6625488424301147,
+          "development_nll": 0.6596046090126038
+        }
+      ],
+      "weights_sha256": "25fcf4527dcafbfbcb40e02cdeb8fe6d25792cea853877391cde33a8e3382284",
+      "export_parity": true
+    },
+    "rank_cnn24_2026121303": {
+      "config": "rank_cnn24",
+      "seed": 2026121303,
+      "parameters": 4253,
+      "training_games": 100,
+      "training_positions": 3200,
+      "frozen_backbone_games": 2000,
+      "epochs": 25,
+      "best_epoch": 25,
+      "development_nll": 0.6593821048736572,
+      "training_seconds": 23.321100924999996,
+      "feature_variant": "rank_cnn24",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6699247646331787,
+          "development_nll": 0.6654921770095825
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6695617771148682,
+          "development_nll": 0.6651453971862793
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6690702414512635,
+          "development_nll": 0.6646584272384644
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6684482002258301,
+          "development_nll": 0.6641130447387695
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6677796173095704,
+          "development_nll": 0.6635296940803528
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6671222829818726,
+          "development_nll": 0.6629382967948914
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6664803576469421,
+          "development_nll": 0.662588357925415
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6659087729454041,
+          "development_nll": 0.6619654893875122
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6654212737083435,
+          "development_nll": 0.6616610884666443
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6650528573989868,
+          "development_nll": 0.6615875959396362
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6648699140548706,
+          "development_nll": 0.6611480116844177
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.664508810043335,
+          "development_nll": 0.6609565615653992
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6642443108558654,
+          "development_nll": 0.6608370542526245
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.664028844833374,
+          "development_nll": 0.6606154441833496
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6638794898986816,
+          "development_nll": 0.6604695916175842
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.6636971497535705,
+          "development_nll": 0.6604705452919006
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6635412693023681,
+          "development_nll": 0.6602456569671631
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.6633409118652344,
+          "development_nll": 0.660048246383667
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.663157811164856,
+          "development_nll": 0.660127580165863
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.6630108571052551,
+          "development_nll": 0.6598727703094482
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6629431438446045,
+          "development_nll": 0.659793496131897
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.6627373623847962,
+          "development_nll": 0.6596575975418091
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.6626743459701538,
+          "development_nll": 0.6596436500549316
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.6624152445793152,
+          "development_nll": 0.6594434380531311
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.6622875952720642,
+          "development_nll": 0.6593821048736572
+        }
+      ],
+      "weights_sha256": "6eba54e47e1d40e5f0d34b4b0f6737cf949a1482af230dd2bfab30b3c12c24b5",
+      "export_parity": true
+    }
+  },
+  "selected_on_development": {
+    "config": "rank_cnn24",
+    "seed": 2026121302
+  },
+  "models": {
+    "dense32": {
+      "matches": {
+        "value": 5.9287526500538705,
+        "ci95": [
+          5.863705079351604,
+          5.99552186686392
+        ]
+      },
+      "nll": {
+        "value": 0.662732100524823,
+        "ci95": [
+          0.6588809570635887,
+          0.6665099758255434
+        ]
+      },
+      "mae": {
+        "value": 0.4219329808036982,
+        "ci95": [
+          0.41950198678996725,
+          0.4243954632928187
+        ]
+      },
+      "match_fraction": {
+        "value": 0.48514736036812367,
+        "ci95": [
+          0.4810328582827385,
+          0.4892783912492964
+        ]
+      },
+      "complete_hand_accuracy": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "over_size_count": 0,
+      "strata": {
+        "no_discards": {
+          "hands": 430,
+          "matches": {
+            "value": 4.813953488372093,
+            "ci95": [
+              4.691384337597097,
+              4.9353500361845235
+            ]
+          },
+          "match_fraction": {
+            "value": 0.370304114490161,
+            "ci95": [
+              0.3608757182766998,
+              0.37964231047573255
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "early1_5": {
+          "hands": 3920,
+          "matches": {
+            "value": 5.739710884353742,
+            "ci95": [
+              5.678008428882007,
+              5.801595172265075
+            ]
+          },
+          "match_fraction": {
+            "value": 0.45110304682853153,
+            "ci95": [
+              0.44652960126800634,
+              0.45560941312678876
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "middle6_10": {
+          "hands": 3251,
+          "matches": {
+            "value": 6.18404593458423,
+            "ci95": [
+              6.0878869007252945,
+              6.279330633605517
+            ]
+          },
+          "match_fraction": {
+            "value": 0.512708694617294,
+            "ci95": [
+              0.507234313851717,
+              0.5182422206582431
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "late11_plus": {
+          "hands": 1990,
+          "matches": {
+            "value": 6.1249581239531,
+            "ci95": [
+              5.977812406793489,
+              6.27600748992395
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5410452178030304,
+            "ci95": [
+              0.5322680513128807,
+              0.5496993565711297
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "closed": {
+          "hands": 7770,
+          "matches": {
+            "value": 6.357271557271556,
+            "ci95": [
+              6.303158365477571,
+              6.411921833858589
+            ]
+          },
+          "match_fraction": {
+            "value": 0.48902088902088897,
+            "ci95": [
+              0.484858335805967,
+              0.49322475645066066
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "open": {
+          "hands": 1821,
+          "matches": {
+            "value": 4.100311184330954,
+            "ci95": [
+              3.9904922181127156,
+              4.213487707794845
+            ]
+          },
+          "match_fraction": {
+            "value": 0.46099071844580275,
+            "ci95": [
+              0.45114629645164,
+              0.4709583506866276
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "riichi": {
+          "hands": 520,
+          "matches": {
+            "value": 7.096794871794873,
+            "ci95": [
+              6.883298314162737,
+              7.316180061344008
+            ]
+          },
+          "match_fraction": {
+            "value": 0.547364778008504,
+            "ci95": [
+              0.530791833922516,
+              0.5645761981263093
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "not_riichi": {
+          "hands": 9071,
+          "matches": {
+            "value": 5.86179399551685,
+            "ci95": [
+              5.796779109034389,
+              5.927978209390353
+            ]
+          },
+          "match_fraction": {
+            "value": 0.48135005054391294,
+            "ci95": [
+              0.47736978051124546,
+              0.4854009358955977
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "name": "河タイミング・全結合32対照",
+      "parameters": 4677,
+      "per_seed_matches": [
+        5.926806380982171,
+        5.930038577833385,
+        5.929412991346053
+      ],
+      "selected_epochs": [
+        23,
+        25,
+        25
+      ]
+    },
+    "pointwise24": {
+      "matches": {
+        "value": 5.928648385639315,
+        "ci95": [
+          5.862454866692292,
+          5.996909456963586
+        ]
+      },
+      "nll": {
+        "value": 0.662130762341853,
+        "ci95": [
+          0.6582551889340564,
+          0.665939484586956
+        ]
+      },
+      "mae": {
+        "value": 0.42074637534351345,
+        "ci95": [
+          0.4183087464337256,
+          0.4232044368295277
+        ]
+      },
+      "match_fraction": {
+        "value": 0.4851388284545008,
+        "ci95": [
+          0.4809603033455412,
+          0.4893353353623995
+        ]
+      },
+      "complete_hand_accuracy": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "over_size_count": 0,
+      "strata": {
+        "no_discards": {
+          "hands": 430,
+          "matches": {
+            "value": 4.824806201550388,
+            "ci95": [
+              4.7112476062421065,
+              4.936928748925893
+            ]
+          },
+          "match_fraction": {
+            "value": 0.371138938580799,
+            "ci95": [
+              0.36240366201862356,
+              0.3797637499173764
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "early1_5": {
+          "hands": 3920,
+          "matches": {
+            "value": 5.738860544217687,
+            "ci95": [
+              5.675599601061484,
+              5.801848395497439
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4510362157574299,
+            "ci95": [
+              0.4463715486993997,
+              0.45558929750043436
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "middle6_10": {
+          "hands": 3251,
+          "matches": {
+            "value": 6.183943402030144,
+            "ci95": [
+              6.088440670116357,
+              6.280324787504098
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5127001938182189,
+            "ci95": [
+              0.507297525112315,
+              0.5181486346202808
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "late11_plus": {
+          "hands": 1990,
+          "matches": {
+            "value": 6.12395309882747,
+            "ci95": [
+              5.977875326399843,
+              6.275124255546487
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5409564393939393,
+            "ci95": [
+              0.5323216501093655,
+              0.5495469717302196
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "closed": {
+          "hands": 7770,
+          "matches": {
+            "value": 6.357057057057056,
+            "ci95": [
+              6.301746099575295,
+              6.412772439693553
+            ]
+          },
+          "match_fraction": {
+            "value": 0.489004389004389,
+            "ci95": [
+              0.48474969996733036,
+              0.49329018766873484
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "open": {
+          "hands": 1821,
+          "matches": {
+            "value": 4.10067728354384,
+            "ci95": [
+              3.990525813682877,
+              4.214274688360046
+            ]
+          },
+          "match_fraction": {
+            "value": 0.46103187833137815,
+            "ci95": [
+              0.4510928053683654,
+              0.4709592254733189
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "riichi": {
+          "hands": 520,
+          "matches": {
+            "value": 7.114743589743591,
+            "ci95": [
+              6.902286861329414,
+              7.331716871091871
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5487491347770197,
+            "ci95": [
+              0.5322487040441127,
+              0.5654422964331348
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "not_riichi": {
+          "hands": 9071,
+          "matches": {
+            "value": 5.86065483408665,
+            "ci95": [
+              5.795010841332253,
+              5.928104022920222
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4812565065857964,
+            "ci95": [
+              0.47718899151702243,
+              0.4853487314112243
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "name": "河タイミング・隣牌経路なし24対照",
+      "parameters": 4253,
+      "per_seed_matches": [
+        5.933062245855489,
+        5.923782712960067,
+        5.929100198102388
+      ],
+      "selected_epochs": [
+        25,
+        25,
+        25
+      ]
+    },
+    "rank_cnn24": {
+      "matches": {
+        "value": 5.933166510270046,
+        "ci95": [
+          5.867485587351964,
+          6.000977775759476
+        ]
+      },
+      "nll": {
+        "value": 0.6618744782237269,
+        "ci95": [
+          0.6579935694371303,
+          0.665701862898684
+        ]
+      },
+      "mae": {
+        "value": 0.4207333843217426,
+        "ci95": [
+          0.418296204656444,
+          0.4231997038097852
+        ]
+      },
+      "match_fraction": {
+        "value": 0.4855085447114934,
+        "ci95": [
+          0.4813701474024139,
+          0.4896822442217351
+        ]
+      },
+      "complete_hand_accuracy": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "over_size_count": 0,
+      "strata": {
+        "no_discards": {
+          "hands": 430,
+          "matches": {
+            "value": 4.8457364341085265,
+            "ci95": [
+              4.729636198286153,
+              4.958148828094957
+            ]
+          },
+          "match_fraction": {
+            "value": 0.37274895646988665,
+            "ci95": [
+              0.3638181690989349,
+              0.38139606369961204
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "early1_5": {
+          "hands": 3920,
+          "matches": {
+            "value": 5.738860544217688,
+            "ci95": [
+              5.6766836313511035,
+              5.800083442864852
+            ]
+          },
+          "match_fraction": {
+            "value": 0.45103621575742997,
+            "ci95": [
+              0.4464313598125594,
+              0.45554834467919453
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "middle6_10": {
+          "hands": 3251,
+          "matches": {
+            "value": 6.190710550599814,
+            "ci95": [
+              6.094928137867894,
+              6.286221195187296
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5132612465571763,
+            "ci95": [
+              0.5078676677342442,
+              0.5187472781392081
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "late11_plus": {
+          "hands": 1990,
+          "matches": {
+            "value": 6.130150753768845,
+            "ci95": [
+              5.984311668270764,
+              6.279163338392311
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5415039062500001,
+            "ci95": [
+              0.5327412155306709,
+              0.5501609414293055
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "closed": {
+          "hands": 7770,
+          "matches": {
+            "value": 6.361347061347062,
+            "ci95": [
+              6.30680870742681,
+              6.4163078551322315
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4893343893343894,
+            "ci95": [
+              0.48513913134052383,
+              0.49356214270247933
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "open": {
+          "hands": 1821,
+          "matches": {
+            "value": 4.10616877173714,
+            "ci95": [
+              3.995172702744524,
+              4.221645088709937
+            ]
+          },
+          "match_fraction": {
+            "value": 0.461649276615011,
+            "ci95": [
+              0.45166314404445135,
+              0.4715973443483803
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "riichi": {
+          "hands": 520,
+          "matches": {
+            "value": 7.11346153846154,
+            "ci95": [
+              6.9030778144695715,
+              7.327430531781353
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5486502521506973,
+            "ci95": [
+              0.5322909818985675,
+              0.565282033513178
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "not_riichi": {
+          "hands": 9071,
+          "matches": {
+            "value": 5.865505456950722,
+            "ci95": [
+              5.800127489822482,
+              5.932059976758612
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4816548227945503,
+            "ci95": [
+              0.4776245116004632,
+              0.48575308997695116
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "name": "河タイミング・同色牌連携CNN24",
+      "parameters": 4253,
+      "per_seed_matches": [
+        5.938588259826921,
+        5.927327703054948,
+        5.933583567928266
+      ],
+      "selected_epochs": [
+        25,
+        25,
+        25
+      ]
+    }
+  },
+  "references": {
+    "base": {
+      "matches": {
+        "value": 5.870190803878637,
+        "ci95": [
+          5.8016453115344415,
+          5.938949459799996
+        ]
+      },
+      "nll": {
+        "value": 0.6685863517965199,
+        "ci95": [
+          0.6646745899722142,
+          0.6724814424681557
+        ]
+      },
+      "mae": {
+        "value": 0.4238518183992794,
+        "ci95": [
+          0.42134372615147647,
+          0.4263838057216932
+        ]
+      },
+      "match_fraction": {
+        "value": 0.4803552688832578,
+        "ci95": [
+          0.4760384643312407,
+          0.4846228390705252
+        ]
+      },
+      "complete_hand_accuracy": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "over_size_count": 0,
+      "strata": {
+        "no_discards": {
+          "hands": 430,
+          "matches": {
+            "value": 4.811627906976744,
+            "ci95": [
+              4.6857126586397655,
+              4.93576122875195
+            ]
+          },
+          "match_fraction": {
+            "value": 0.37012522361359573,
+            "ci95": [
+              0.36043943527998196,
+              0.3796739406732269
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "early1_5": {
+          "hands": 3920,
+          "matches": {
+            "value": 5.67984693877551,
+            "ci95": [
+              5.614686870288197,
+              5.743377604900976
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4463981394229805,
+            "ci95": [
+              0.4416208116685911,
+              0.4510690545553235
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "middle6_10": {
+          "hands": 3251,
+          "matches": {
+            "value": 6.135342971393418,
+            "ci95": [
+              6.045468637086284,
+              6.226855784230848
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5086708150566153,
+            "ci95": [
+              0.5033925131439853,
+              0.5140659423997571
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "late11_plus": {
+          "hands": 1990,
+          "matches": {
+            "value": 6.040703517587939,
+            "ci95": [
+              5.892630986195101,
+              6.191900446282812
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5336026278409091,
+            "ci95": [
+              0.5249076008700109,
+              0.5422025616003577
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "closed": {
+          "hands": 7770,
+          "matches": {
+            "value": 6.294980694980695,
+            "ci95": [
+              6.239608731580878,
+              6.350091009624287
+            ]
+          },
+          "match_fraction": {
+            "value": 0.48422928422928424,
+            "ci95": [
+              0.4799699024292984,
+              0.4884685392018682
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "open": {
+          "hands": 1821,
+          "matches": {
+            "value": 4.057660626029654,
+            "ci95": [
+              3.946054987810396,
+              4.171588560228082
+            ]
+          },
+          "match_fraction": {
+            "value": 0.45619559177625485,
+            "ci95": [
+              0.4459369387206215,
+              0.4665882584026841
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "riichi": {
+          "hands": 520,
+          "matches": {
+            "value": 6.961538461538462,
+            "ci95": [
+              6.7306122448979595,
+              7.200009920634921
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5369326609314743,
+            "ci95": [
+              0.5188365365699863,
+              0.555585559258882
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "not_riichi": {
+          "hands": 9071,
+          "matches": {
+            "value": 5.807628706868041,
+            "ci95": [
+              5.74041310828576,
+              5.874612030642627
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4769021862128276,
+            "ci95": [
+              0.47275939292169666,
+              0.48110486756751447
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "previous_river": {
+      "matches": {
+        "value": 5.926806380982171,
+        "ci95": [
+          5.8635568851387605,
+          5.9916357571985195
+        ]
+      },
+      "nll": {
+        "value": 0.6627265777491498,
+        "ci95": [
+          0.6588721272071919,
+          0.6665011362004024
+        ]
+      },
+      "mae": {
+        "value": 0.42216853994710024,
+        "ci95": [
+          0.4197550999294261,
+          0.4246156808308731
+        ]
+      },
+      "match_fraction": {
+        "value": 0.484988097980496,
+        "ci95": [
+          0.481014177539743,
+          0.4889751059416413
+        ]
+      },
+      "complete_hand_accuracy": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "over_size_count": 0,
+      "strata": {
+        "no_discards": {
+          "hands": 430,
+          "matches": {
+            "value": 4.8023255813953485,
+            "ci95": [
+              4.671715287200362,
+              4.926626658763871
+            ]
+          },
+          "match_fraction": {
+            "value": 0.3694096601073345,
+            "ci95": [
+              0.35936271440002787,
+              0.37897128144337466
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "early1_5": {
+          "hands": 3920,
+          "matches": {
+            "value": 5.736989795918367,
+            "ci95": [
+              5.676824268470579,
+              5.796147247166649
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4508891874010065,
+            "ci95": [
+              0.4464645016732358,
+              0.4551961075982119
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "middle6_10": {
+          "hands": 3251,
+          "matches": {
+            "value": 6.185173792679175,
+            "ci95": [
+              6.090054768504996,
+              6.279606529500119
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5128022034071202,
+            "ci95": [
+              0.5074718117730789,
+              0.5182211134198493
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "late11_plus": {
+          "hands": 1990,
+          "matches": {
+            "value": 6.121608040201005,
+            "ci95": [
+              5.972564532715222,
+              6.274372599646483
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5407492897727273,
+            "ci95": [
+              0.5318290750127402,
+              0.5496750887711206
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "closed": {
+          "hands": 7770,
+          "matches": {
+            "value": 6.3557271557271555,
+            "ci95": [
+              6.3041001904370315,
+              6.407545106442453
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4889020889020889,
+            "ci95": [
+              0.4849307838797717,
+              0.4928880851109579
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "open": {
+          "hands": 1821,
+          "matches": {
+            "value": 4.096650192202087,
+            "ci95": [
+              3.9853093573784992,
+              4.211154502948987
+            ]
+          },
+          "match_fraction": {
+            "value": 0.46057911959004755,
+            "ci95": [
+              0.4506584344534409,
+              0.47057700338743225
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "riichi": {
+          "hands": 520,
+          "matches": {
+            "value": 7.0903846153846155,
+            "ci95": [
+              6.882342088126764,
+              7.304610475431149
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5468703648768911,
+            "ci95": [
+              0.5306220407311752,
+              0.5635671392054777
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "not_riichi": {
+          "hands": 9071,
+          "matches": {
+            "value": 5.860103626943006,
+            "ci95": [
+              5.796730887682422,
+              5.924045193468836
+            ]
+          },
+          "match_fraction": {
+            "value": 0.48121124338025617,
+            "ci95": [
+              0.47733619056620213,
+              0.4850862624457552
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "previous_budget": {
+      "matches": {
+        "value": 5.93462621207382,
+        "ci95": [
+          5.8681234811743845,
+          6.002605836055231
+        ]
+      },
+      "nll": {
+        "value": 0.6619486393931131,
+        "ci95": [
+          0.6580639813217556,
+          0.6657471950668151
+        ]
+      },
+      "mae": {
+        "value": 0.42134353036573585,
+        "ci95": [
+          0.4188992410536963,
+          0.4238000948001816
+        ]
+      },
+      "match_fraction": {
+        "value": 0.48562799150221403,
+        "ci95": [
+          0.48137900745044887,
+          0.4899155439277532
+        ]
+      },
+      "complete_hand_accuracy": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "over_size_count": 0,
+      "strata": {
+        "no_discards": {
+          "hands": 430,
+          "matches": {
+            "value": 4.816279069767442,
+            "ci95": [
+              4.677267412431667,
+              4.9557144290587996
+            ]
+          },
+          "match_fraction": {
+            "value": 0.3704830053667263,
+            "ci95": [
+              0.35978980095628205,
+              0.3812088022352923
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "early1_5": {
+          "hands": 3920,
+          "matches": {
+            "value": 5.743112244897959,
+            "ci95": [
+              5.678474538505139,
+              5.80882372039725
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4513703711129378,
+            "ci95": [
+              0.44649692402507163,
+              0.45610336195173534
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "middle6_10": {
+          "hands": 3251,
+          "matches": {
+            "value": 6.190402952937558,
+            "ci95": [
+              6.093496309677798,
+              6.287298940118344
+            ]
+          },
+          "match_fraction": {
+            "value": 0.513235744159951,
+            "ci95": [
+              0.5077321769718037,
+              0.5187797572772
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "late11_plus": {
+          "hands": 1990,
+          "matches": {
+            "value": 6.135678391959799,
+            "ci95": [
+              5.987529758519265,
+              6.2887017279987285
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5419921875,
+            "ci95": [
+              0.5332198946035199,
+              0.550721484380831
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "closed": {
+          "hands": 7770,
+          "matches": {
+            "value": 6.363963963963964,
+            "ci95": [
+              6.307779600858006,
+              6.419985322848719
+            ]
+          },
+          "match_fraction": {
+            "value": 0.48953568953568954,
+            "ci95": [
+              0.4852138154506158,
+              0.4938450248345168
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "open": {
+          "hands": 1821,
+          "matches": {
+            "value": 4.102690829214717,
+            "ci95": [
+              3.991373658714328,
+              4.2182020369867965
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4612582577020436,
+            "ci95": [
+              0.45118850397809396,
+              0.47134512882697743
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "riichi": {
+          "hands": 520,
+          "matches": {
+            "value": 7.140384615384615,
+            "ci95": [
+              6.9269739771434224,
+              7.35807396228505
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5507267873034708,
+            "ci95": [
+              0.5340706652563426,
+              0.5677733023332519
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "not_riichi": {
+          "hands": 9071,
+          "matches": {
+            "value": 5.865505456950722,
+            "ci95": [
+              5.799317927921713,
+              5.932717490476984
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4816548227945503,
+            "ci95": [
+              0.47755245853570405,
+              0.4858146324545981
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "previous_selected": {
+      "matches": {
+        "value": 5.918569492232301,
+        "ci95": [
+          5.850472670495988,
+          5.987388147865854
+        ]
+      },
+      "nll": {
+        "value": 0.6639229696805216,
+        "ci95": [
+          0.6601037911114164,
+          0.6677078874085028
+        ]
+      },
+      "mae": {
+        "value": 0.4229951048780292,
+        "ci95": [
+          0.4205576157077631,
+          0.4254664403504794
+        ]
+      },
+      "match_fraction": {
+        "value": 0.48431407680428645,
+        "ci95": [
+          0.4800045839319743,
+          0.4886134674205736
+        ]
+      },
+      "complete_hand_accuracy": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "over_size_count": 0,
+      "strata": {
+        "no_discards": {
+          "hands": 430,
+          "matches": {
+            "value": 4.841860465116279,
+            "ci95": [
+              4.69859729240263,
+              4.985680190930788
+            ]
+          },
+          "match_fraction": {
+            "value": 0.37245080500894456,
+            "ci95": [
+              0.3614305609540484,
+              0.38351386084082983
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "early1_5": {
+          "hands": 3920,
+          "matches": {
+            "value": 5.731632653061224,
+            "ci95": [
+              5.667845860315956,
+              5.795576127260442
+            ]
+          },
+          "match_fraction": {
+            "value": 0.45046815165306653,
+            "ci95": [
+              0.44571121370342187,
+              0.45515796513643864
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "middle6_10": {
+          "hands": 3251,
+          "matches": {
+            "value": 6.170716702553061,
+            "ci95": [
+              6.075445852930497,
+              6.265213574300067
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5116035907375294,
+            "ci95": [
+              0.5060607437626424,
+              0.5170717040435733
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "late11_plus": {
+          "hands": 1990,
+          "matches": {
+            "value": 6.1075376884422115,
+            "ci95": [
+              5.961618764602688,
+              6.256028919798937
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5395063920454546,
+            "ci95": [
+              0.5308277189946777,
+              0.5478687889029097
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "closed": {
+          "hands": 7770,
+          "matches": {
+            "value": 6.344530244530245,
+            "ci95": [
+              6.288363324189585,
+              6.4010073213341325
+            ]
+          },
+          "match_fraction": {
+            "value": 0.48804078804078804,
+            "ci95": [
+              0.48372025570689114,
+              0.492385178564164
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "open": {
+          "hands": 1821,
+          "matches": {
+            "value": 4.101043382756727,
+            "ci95": [
+              3.9850741979756394,
+              4.218663703810762
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4610730382169538,
+            "ci95": [
+              0.45076621326203326,
+              0.4713620875724294
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "riichi": {
+          "hands": 520,
+          "matches": {
+            "value": 7.0576923076923075,
+            "ci95": [
+              6.843806362802081,
+              7.272130134981578
+            ]
+          },
+          "match_fraction": {
+            "value": 0.544348857905666,
+            "ci95": [
+              0.5278171464521171,
+              0.5611912699061954
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "not_riichi": {
+          "hands": 9071,
+          "matches": {
+            "value": 5.853268658361812,
+            "ci95": [
+              5.785588919200856,
+              5.92120202902944
+            ]
+          },
+          "match_fraction": {
+            "value": 0.48064997963155753,
+            "ci95": [
+              0.47642443876785173,
+              0.4848852111190148
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "previous_full": {
+      "matches": {
+        "value": 5.919612136377855,
+        "ci95": [
+          5.851561339969522,
+          5.988114619696621
+        ]
+      },
+      "nll": {
+        "value": 0.6639331742127078,
+        "ci95": [
+          0.6601197331300128,
+          0.6677136589078826
+        ]
+      },
+      "mae": {
+        "value": 0.4233836261102851,
+        "ci95": [
+          0.42094915615936546,
+          0.4258415099330061
+        ]
+      },
+      "match_fraction": {
+        "value": 0.4843993959405155,
+        "ci95": [
+          0.48011416163008463,
+          0.4886849563293446
+        ]
+      },
+      "complete_hand_accuracy": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "over_size_count": 0,
+      "strata": {
+        "no_discards": {
+          "hands": 430,
+          "matches": {
+            "value": 4.804651162790698,
+            "ci95": [
+              4.675158134961402,
+              4.928884277940816
+            ]
+          },
+          "match_fraction": {
+            "value": 0.3695885509838998,
+            "ci95": [
+              0.35962754884318476,
+              0.3791449444569859
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "early1_5": {
+          "hands": 3920,
+          "matches": {
+            "value": 5.740051020408163,
+            "ci95": [
+              5.678146361854593,
+              5.802092839212583
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4511297792569722,
+            "ci95": [
+              0.4464928321114886,
+              0.4556622108034846
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "middle6_10": {
+          "hands": 3251,
+          "matches": {
+            "value": 6.171639495539834,
+            "ci95": [
+              6.07694126175144,
+              6.266032328527741
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5116800979292053,
+            "ci95": [
+              0.5062401572437177,
+              0.5172504905558162
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "late11_plus": {
+          "hands": 1990,
+          "matches": {
+            "value": 6.10251256281407,
+            "ci95": [
+              5.954455067790241,
+              6.254365715877628
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5390625,
+            "ci95": [
+              0.5303753782166879,
+              0.5477079020979891
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "closed": {
+          "hands": 7770,
+          "matches": {
+            "value": 6.347361647361647,
+            "ci95": [
+              6.291934686741881,
+              6.403242829325967
+            ]
+          },
+          "match_fraction": {
+            "value": 0.48825858825858826,
+            "ci95": [
+              0.4839949759032216,
+              0.49255714071738205
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "open": {
+          "hands": 1821,
+          "matches": {
+            "value": 4.094453596924766,
+            "ci95": [
+              3.97711880166999,
+              4.213393692696323
+            ]
+          },
+          "match_fraction": {
+            "value": 0.4603321602765944,
+            "ci95": [
+              0.449650869696517,
+              0.4708073707916
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "riichi": {
+          "hands": 520,
+          "matches": {
+            "value": 7.086538461538462,
+            "ci95": [
+              6.873562659331813,
+              7.302191495296993
+            ]
+          },
+          "match_fraction": {
+            "value": 0.5465737169979235,
+            "ci95": [
+              0.5300639347072436,
+              0.5634117756955691
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "not_riichi": {
+          "hands": 9071,
+          "matches": {
+            "value": 5.852717451218168,
+            "ci95": [
+              5.785223240478891,
+              5.920591188208438
+            ]
+          },
+          "match_fraction": {
+            "value": 0.48060471642601726,
+            "ci95": [
+              0.4763203431840869,
+              0.48488114934607707
+            ]
+          },
+          "complete_hand_accuracy": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "display_policy": "integer hypothesis at public concealed size; no display threshold; never more than concealed size",
+  "uncertainty": "paired whole-game bootstrap conditional on 3 executed training seeds; not probability ensembling",
+  "primary_contrasts": {
+    "cnn_vs_matched": {
+      "value": 0.004518124630730161,
+      "ci95": [
+        -0.0011458512481759735,
+        0.010053808966170013
+      ],
+      "simultaneous95": [
+        -0.0024557248168737378,
+        0.01115864858311958
+      ],
+      "comparison": [
+        "rank_cnn24",
+        "pointwise24"
+      ],
+      "per_seed_values": [
+        0.00552601397143155,
+        0.0035449900948806173,
+        0.004483369825878427
+      ]
+    },
+    "cnn_vs_standard": {
+      "value": 0.004413860216174848,
+      "ci95": [
+        -0.004098503004411082,
+        0.012964207917952782
+      ],
+      "simultaneous95": [
+        -0.005822637716647638,
+        0.014973115588875836
+      ],
+      "comparison": [
+        "rank_cnn24",
+        "dense32"
+      ],
+      "per_seed_values": [
+        0.011781878844750286,
+        -0.002710874778438119,
+        0.0041705765822124905
+      ]
+    },
+    "matched_vs_standard": {
+      "value": -0.00010426441455531227,
+      "ci95": [
+        -0.007470004908056653,
+        0.007059697058484369
+      ],
+      "simultaneous95": [
+        -0.009102911541935913,
+        0.0086710281165312
+      ],
+      "comparison": [
+        "pointwise24",
+        "dense32"
+      ],
+      "per_seed_values": [
+        0.006255864873318737,
+        -0.006255864873318737,
+        -0.00031279324366593683
+      ]
+    }
+  },
+  "vs_previous_river": {
+    "dense32": {
+      "value": 0.0019462690716991703,
+      "ci95": [
+        -0.003923641773905041,
+        0.007886873740532256
+      ],
+      "simultaneous95": [
+        -0.005245268852928934,
+        0.00914344695090147
+      ]
+    },
+    "pointwise24": {
+      "value": 0.001842004657143858,
+      "ci95": [
+        -0.008656721886970125,
+        0.012037232478258943
+      ],
+      "simultaneous95": [
+        -0.010806548096396522,
+        0.014340865549312147
+      ]
+    },
+    "rank_cnn24": {
+      "value": 0.006360129287874019,
+      "ci95": [
+        -0.004341668478803596,
+        0.017476337063964953
+      ],
+      "simultaneous95": [
+        -0.006881451360650717,
+        0.019687219201686815
+      ]
+    }
+  },
+  "vs_previous_budget": {
+    "dense32": {
+      "value": -0.00587356201994925,
+      "ci95": [
+        -0.013298715038987897,
+        0.0016688048866429677
+      ],
+      "simultaneous95": [
+        -0.014928365033395964,
+        0.003326945735539652
+      ]
+    },
+    "pointwise24": {
+      "value": -0.005977826434504562,
+      "ci95": [
+        -0.014392991239048806,
+        0.0023611295630578946
+      ],
+      "simultaneous95": [
+        -0.016419122902284478,
+        0.004305555555555594
+      ]
+    },
+    "rank_cnn24": {
+      "value": -0.0014597018037744015,
+      "ci95": [
+        -0.011125537781602005,
+        0.008338610129923615
+      ],
+      "simultaneous95": [
+        -0.013377881083963622,
+        0.010230795101995963
+      ]
+    }
+  },
+  "vs_previous_selected": {
+    "dense32": {
+      "value": 0.010183157821568839,
+      "ci95": [
+        0.0008691351864908395,
+        0.019352373010909665
+      ],
+      "simultaneous95": [
+        -0.0012745228410513405,
+        0.021105680868838777
+      ]
+    },
+    "pointwise24": {
+      "value": 0.010078893407013527,
+      "ci95": [
+        -0.0011821434620596278,
+        0.020777362155468205
+      ],
+      "simultaneous95": [
+        -0.0035246044166231654,
+        0.023158491291325613
+      ]
+    },
+    "rank_cnn24": {
+      "value": 0.014597018037743688,
+      "ci95": [
+        0.002501524390243879,
+        0.026334349742715375
+      ],
+      "simultaneous95": [
+        -0.0002084212789242855,
+        0.028840609912819993
+      ]
+    }
+  },
+  "vs_previous_full": {
+    "dense32": {
+      "value": 0.009140513676015717,
+      "ci95": [
+        -0.0011111197943801782,
+        0.019434318967553817
+      ],
+      "simultaneous95": [
+        -0.0035775068597825297,
+        0.021490499191697994
+      ]
+    },
+    "pointwise24": {
+      "value": 0.009036249261460405,
+      "ci95": [
+        -0.002779514974636864,
+        0.020326071850462094
+      ],
+      "simultaneous95": [
+        -0.005176846640261253,
+        0.022687790980473944
+      ]
+    },
+    "rank_cnn24": {
+      "value": 0.013554373892190566,
+      "ci95": [
+        0.0008346309255896742,
+        0.025726602697816688
+      ],
+      "simultaneous95": [
+        -0.001910125180177861,
+        0.02852778049299696
+      ]
+    }
+  },
+  "selected_actual_model": {
+    "matches": {
+      "value": 5.927327703054948,
+      "ci95": [
+        5.860431420881793,
+        5.995624702410507
+      ]
+    },
+    "nll": {
+      "value": 0.6616952907313296,
+      "ci95": [
+        0.6578143603770135,
+        0.6655179633110103
+      ]
+    },
+    "mae": {
+      "value": 0.42038218922205206,
+      "ci95": [
+        0.4179756586196706,
+        0.4228271906932488
+      ]
+    },
+    "match_fraction": {
+      "value": 0.4850307575486106,
+      "ci95": [
+        0.4807793920258059,
+        0.4892878108125802
+      ]
+    },
+    "complete_hand_accuracy": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "over_size_count": 0,
+    "strata": {
+      "no_discards": {
+        "hands": 430,
+        "matches": {
+          "value": 4.839534883720931,
+          "ci95": [
+            4.716627475129061,
+            4.954107334978799
+          ]
+        },
+        "match_fraction": {
+          "value": 0.37227191413237926,
+          "ci95": [
+            0.3628174980868508,
+            0.38108517961375377
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "early1_5": {
+        "hands": 3920,
+        "matches": {
+          "value": 5.730357142857143,
+          "ci95": [
+            5.667165365880019,
+            5.793052961176072
+          ]
+        },
+        "match_fraction": {
+          "value": 0.45036790504641416,
+          "ci95": [
+            0.4456745447335086,
+            0.45494264041107896
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "middle6_10": {
+        "hands": 3251,
+        "matches": {
+          "value": 6.190710550599816,
+          "ci95": [
+            6.0946218956054805,
+            6.286801077311473
+          ]
+        },
+        "match_fraction": {
+          "value": 0.5132612465571764,
+          "ci95": [
+            0.5077701835767727,
+            0.5188295382848195
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "late11_plus": {
+        "hands": 1990,
+        "matches": {
+          "value": 6.120100502512563,
+          "ci95": [
+            5.974687351941411,
+            6.269978334135773
+          ]
+        },
+        "match_fraction": {
+          "value": 0.5406161221590909,
+          "ci95": [
+            0.5319493274579725,
+            0.5492535447525317
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "closed": {
+        "hands": 7770,
+        "matches": {
+          "value": 6.355083655083655,
+          "ci95": [
+            6.298229244775771,
+            6.411564485045587
+          ]
+        },
+        "match_fraction": {
+          "value": 0.48885258885258887,
+          "ci95": [
+            0.4844791726750593,
+            0.4931972680804298
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "open": {
+        "hands": 1821,
+        "matches": {
+          "value": 4.102141680395387,
+          "ci95": [
+            3.9886301968663402,
+            4.219186712015634
+          ]
+        },
+        "match_fraction": {
+          "value": 0.4611965178736803,
+          "ci95": [
+            0.450884230679737,
+            0.4715737645577146
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "riichi": {
+        "hands": 520,
+        "matches": {
+          "value": 7.125,
+          "ci95": [
+            6.913512697808472,
+            7.338777595214021
+          ]
+        },
+        "match_fraction": {
+          "value": 0.5495401957876002,
+          "ci95": [
+            0.5331147790682378,
+            0.5662991482372473
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "not_riichi": {
+        "hands": 9071,
+        "matches": {
+          "value": 5.858670488369529,
+          "ci95": [
+            5.792463086459969,
+            5.926631014471396
+          ]
+        },
+        "match_fraction": {
+          "value": 0.4810935590458516,
+          "ci95": [
+            0.47697303771710386,
+            0.4852355001416614
+          ]
+        },
+        "complete_hand_accuracy": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "config": "rank_cnn24",
+    "seed": 2026121302,
+    "epoch": 25,
+    "differences": {
+      "previous_river": {
+        "value": 0.0005213220727765613,
+        "ci95": [
+          -0.011781878844750286,
+          0.01334177620787781
+        ]
+      },
+      "previous_budget": {
+        "value": -0.007298509018871859,
+        "ci95": [
+          -0.018761872792328174,
+          0.0042722017831427015
+        ]
+      },
+      "previous_selected": {
+        "value": 0.008758210822646231,
+        "ci95": [
+          -0.0044805668438053555,
+          0.021784618964425486
+        ]
+      },
+      "previous_full": {
+        "value": 0.007715566677093108,
+        "ci95": [
+          -0.005630322427588756,
+          0.02115972020709561
+        ]
+      }
+    }
+  },
+  "elapsed_seconds": 381.0906455516815
+}

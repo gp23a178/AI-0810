@@ -1,0 +1,107 @@
+{
+  "config": "independent",
+  "seed": 2026121303,
+  "parameters": 4262,
+  "trainable_parameters": 9,
+  "frozen_cnn_parameters": 4253,
+  "training_games": 100,
+  "training_positions": 3200,
+  "frozen_backbone_games": 2000,
+  "frozen_cnn_training_games": 100,
+  "epochs": 15,
+  "best_epoch": 11,
+  "development_nll": 0.659379780292511,
+  "training_seconds": 10.134330421999948,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6627436232566833,
+      "development_nll": 0.660062313079834
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6624413919448853,
+      "development_nll": 0.6598451137542725
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6622301983833313,
+      "development_nll": 0.6596890091896057
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6620777320861816,
+      "development_nll": 0.6595798134803772
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6619700455665588,
+      "development_nll": 0.6595035791397095
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6618929433822632,
+      "development_nll": 0.6594577431678772
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6618431735038758,
+      "development_nll": 0.6594241261482239
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6618123006820679,
+      "development_nll": 0.6594032645225525
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6617901754379273,
+      "development_nll": 0.6593923568725586
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6617780327796936,
+      "development_nll": 0.6593851447105408
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.6617684984207153,
+      "development_nll": 0.659379780292511
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.6617631244659424,
+      "development_nll": 0.6593763828277588
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.6617594814300537,
+      "development_nll": 0.659373939037323
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.661756899356842,
+      "development_nll": 0.6593732833862305
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.661755599975586,
+      "development_nll": 0.6593723297119141
+    }
+  ],
+  "weights_sha256": "9f49d1a9962d31bdab60f7e3aa5c2b28cd549e57296b81539e761144be4e18f2",
+  "export_parity": true,
+  "alpha": 0.9303532838821411,
+  "gate": [
+    0.0718446895480156,
+    -0.06391441822052002,
+    -0.06565617769956589,
+    -0.05770070478320122
+  ],
+  "count_bias": [
+    0.002327604917809367,
+    0.01467136386781931,
+    0.07202702015638351,
+    0.04503336548805237
+  ]
+}

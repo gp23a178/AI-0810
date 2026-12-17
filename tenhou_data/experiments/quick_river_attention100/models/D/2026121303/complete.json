@@ -1,0 +1,210 @@
+{
+  "config": "D",
+  "seed": 2026121303,
+  "parameters": 4725,
+  "active_features": 45,
+  "initial_weights_sha256": "b40723c8c393f3b1857f6d001053c0f1468dad93233868aa5322a69b034430d3",
+  "training_games": 100,
+  "training_positions": 3200,
+  "frozen_backbone_games": 2000,
+  "epochs": 25,
+  "best_epoch": 25,
+  "development_nll": 0.661797821521759,
+  "training_seconds": 23.285410347999914,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6699064564704895,
+      "development_nll": 0.6655213832855225
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6696939086914062,
+      "development_nll": 0.6653626561164856
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6694743537902832,
+      "development_nll": 0.6651837229728699
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6692150354385376,
+      "development_nll": 0.6649282574653625
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.668882246017456,
+      "development_nll": 0.6646230816841125
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6685264921188354,
+      "development_nll": 0.6643011569976807
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6681700491905213,
+      "development_nll": 0.6639503836631775
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6678043675422668,
+      "development_nll": 0.6636336445808411
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6674702334403991,
+      "development_nll": 0.6633267402648926
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6671903014183045,
+      "development_nll": 0.6631073951721191
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.6669532537460328,
+      "development_nll": 0.6629232168197632
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.6667785882949829,
+      "development_nll": 0.6626847982406616
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.6665663695335389,
+      "development_nll": 0.6625475883483887
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.6664409565925599,
+      "development_nll": 0.6624433994293213
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.6663381695747376,
+      "development_nll": 0.6623526215553284
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.6662095165252686,
+      "development_nll": 0.6622832417488098
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.6661303973197937,
+      "development_nll": 0.6622299551963806
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.6660483360290528,
+      "development_nll": 0.6621533036231995
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.6659766817092896,
+      "development_nll": 0.6621614694595337
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.66592294216156,
+      "development_nll": 0.6620261669158936
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.6658819532394409,
+      "development_nll": 0.6619707942008972
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.665742793083191,
+      "development_nll": 0.6619828343391418
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.6657202911376953,
+      "development_nll": 0.66192227602005
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.6656463646888733,
+      "development_nll": 0.6618349552154541
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.6655844521522521,
+      "development_nll": 0.661797821521759
+    }
+  ],
+  "history_kernel": [
+    [
+      0.13730502128601074,
+      -0.11930565536022186,
+      0.14000418782234192,
+      -0.2271796464920044,
+      0.14436744153499603,
+      -0.2607905864715576
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "query_rows_active": 1,
+  "weights_sha256": "5d2f343a04cdb939f89e1f7a0cc0f71bd094ff31a3e98c112017abcadf6d0a72",
+  "export_parity": true
+}

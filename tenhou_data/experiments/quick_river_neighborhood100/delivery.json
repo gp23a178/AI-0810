@@ -1,0 +1,48 @@
+{
+  "complete": true,
+  "within_one_hour": true,
+  "task_elapsed_seconds": 875.7178218364716,
+  "training_seconds": 138.74823739799967,
+  "execution_seconds": 502.2963171005249,
+  "trained_models": 9,
+  "probability_sets": 13,
+  "decoded_prediction_sets": 26,
+  "test_games": 200,
+  "test_positions": 6400,
+  "opponent_hands": 19200,
+  "size_limit_violations": 0,
+  "best_ABC_mean_matches": "C",
+  "best_ABC_mean_nll": "C",
+  "best_mean_matches_including_cnn": "cnn",
+  "primary_verdicts": {
+    "neighbors": "改善を確認",
+    "center": "改善・低下は未確定",
+    "decoder": "改善を確認"
+  },
+  "confirmed_positive_contrasts": [
+    "neighbors",
+    "decoder"
+  ],
+  "confirmed_negative_contrasts": [],
+  "selected_actual_model": {
+    "config": "C",
+    "seed": 2026121301,
+    "epoch": 25
+  },
+  "excluded_prior_games": 4808,
+  "next_excluded_games": 5008,
+  "production_unchanged": true,
+  "previous_studies_unchanged": true,
+  "file_sha256": {
+    "run.py": "2969cfa7eedec477f9bad8d00a68f22cd1378fa909a34c0006dafe9e1415bce7",
+    "head.py": "41bd7ae2ff0a4791415849afd87dfe8f5ad54e6bcb511cab6273cd30eca6abe7",
+    "analysis.py": "2473b186e2c1fee31575cb479368f21e2c350e2f14ae7b7f3f9024ac634bd447",
+    "verify.py": "f87d4528971865becbd706b01e8c827c6980409bf473088d151af1ce2da174c0",
+    "summarize.py": "12f2db97e3028e96cdec4f51ed35eddb5d1cd319523e325dbbf36d783de8ae74",
+    "results.json": "49992adddcf8fa0274766ef9f3cb91f97eb9a9cec85ecc676a9a26e5dc3b67c6",
+    "比較結果.txt": "6186ec6a9e26ee3430c44c68baeb8c10496de0a72835c154ec3eb4cea54aac80",
+    "結果の要点.txt": "0f5ecb22484fc459bedb4cffc31523246ad99ab0fc2e061d08489a3f5dac8ff8",
+    "integrity.json": "9aa11b7f7865278b8e05eeeac190aef2512cec9a39217ca5d75d3ea2f1258eda",
+    "model_card.json": "6d921d7466688ffba977c3dec4ffee436a2aabef9b8e6ac4e5aa279e4ff47f6e"
+  }
+}

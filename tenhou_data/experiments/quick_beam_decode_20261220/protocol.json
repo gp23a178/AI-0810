@@ -1,0 +1,56 @@
+{
+  "start": 1797800866.9652252,
+  "deadline": 1797804466.9652252,
+  "report_reserve_seconds": 420,
+  "final_games": 50,
+  "max_positions_per_game": 32,
+  "widths": [
+    1,
+    4,
+    8
+  ],
+  "batch": 32,
+  "no_training": true,
+  "primary_contrasts": [
+    [
+      "beam1",
+      "allocation"
+    ],
+    [
+      "beam4",
+      "allocation"
+    ],
+    [
+      "beam8",
+      "allocation"
+    ]
+  ],
+  "uncertainty": "10000 paired whole-game bootstrap, simultaneous95 for 3 comparisons",
+  "selection": "best cumulative joint log probability at step102; no length penalty, no shanten/riichi filter, fixed seat1-3 and tile1-34 order",
+  "baseline": "maximum expected overlap allocation of calibrated marginal head of same history_joint2000; CNN corrected allocation fixed reference only",
+  "scope": "beam widths isolate search width; allocation-versus-beam also changes marginal output to existing autoregressive joint output and objective",
+  "candidate": "K joint three-opponent hand hypotheses, not K per-player combinations; output top one only",
+  "sources": {
+    "tenhou_data/experiments/quick_beam_decode_20261220/beam.py": "4befc2663b5e7128fc6f3fecba2ecaf5559216e2ff47440dc4b4634456d8fabf",
+    "tenhou_data/experiments/quick_beam_decode_20261220/benchmark.py": "9fce274655109c66e6af0272c13918ee2b04752e2e52a7b58f9bcf41b10f585a",
+    "tenhou_data/experiments/quick_beam_decode_20261220/score.py": "d3b6b6eeab22dc90ac664e82e0eedf4cea9a61db08d44b365dd33c4f49a46738",
+    "tenhou_data/experiments/quick_beam_decode_20261220/prepare.py": "db1d35a4a3539574b8b419ece8e4406fcfb122d648834151507a5c171f720d1f",
+    "tenhou_data/experiments/history_joint2000/models.py": "19d37398187beebce711127769b5d330e30c6a4ce706cfcae2c65da8b565ce82"
+  },
+  "model_weights_sha256": "00af561a3cbbc62c63074735a9ed05329f0821a6c85bad2572db11aea2adb70b",
+  "temperature": 1.0367464379460136,
+  "reference_cnn_seed": 2026121302,
+  "timing": "warmup on known development example; exclude compilation, batch-average times, shared encoding counted for each policy",
+  "dependencies": {
+    "tenhou_data/experiments/history_joint2000/normalization.json": "415de970a1b6113dc864acea21d7596bf720d3892908f903f3a1e73abca43180",
+    "tenhou_data/experiments/history_joint2000/probability_calibration.json": "f9fd4776ffe8e58c9094ceeb9369cc680c84dd079c08f7609ba18ce2fc438845",
+    "pifw_overlap_allocation.py": "16099031e6ba203e2a1f78fffe2e8a568ba06b9ee399f8c36dc982683c79cf7e",
+    "moderu_jikko.py": "9c9b831fdd7c1a9eece91dbc696eb87b05bf3f4443643a9784fda26a1f5d4d36"
+  },
+  "reference_hashes": {
+    "tenhou_data/experiments/quick_rank_cnn100/models/rank_cnn24/2026121302/saved_model/fingerprint.pb": "0a1543a97ffee4f649f19fe12e8c1207851d6053291a81a5702384f5c588e2aa",
+    "tenhou_data/experiments/quick_rank_cnn100/models/rank_cnn24/2026121302/saved_model/saved_model.pb": "97a452b973e6bc3960d2947baddd5b83d28d460dc050218d698b1fc21e49e3e8",
+    "tenhou_data/experiments/quick_rank_cnn100/models/rank_cnn24/2026121302/saved_model/variables/variables.data-00000-of-00001": "2a79761ba7a785be82ed80a60c45598647dc01f9647e391ef54fe32efe88d402",
+    "tenhou_data/experiments/quick_rank_cnn100/models/rank_cnn24/2026121302/saved_model/variables/variables.index": "c5426d858695d2a7267e891f09f6c14f4a9f3fa8f4fcecaf6124bbccef535aaf"
+  }
+}

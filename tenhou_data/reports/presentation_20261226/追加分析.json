@@ -1,0 +1,592 @@
+{
+  "analysis_type": "post_hoc_exploratory_on_already_opened_100_games",
+  "new_training": false,
+  "new_final_evaluation": false,
+  "games": 100,
+  "positions": 3200,
+  "opponent_hands": 9600,
+  "mean_concealed_size": 12.245312499999999,
+  "shape_tenpai_true_count": 1463,
+  "shape_tenpai_definition": "concealed hand structure has shanten0; yaku/furiten/ron legality are NOT evaluated by this endpoint",
+  "intervals": "whole-game paired bootstrap10000, score means over3 seeds, sparse endpoints have limited support",
+  "models": {
+    "A_squared": {
+      "match_count": {
+        "value": 5.928125,
+        "ci95": [
+          5.8669435763888895,
+          5.9903828125
+        ]
+      },
+      "match_fraction": {
+        "value": 0.4841138190634171,
+        "ci95": [
+          0.4798633183004318,
+          0.4883347241895253
+        ]
+      },
+      "integer_mae": {
+        "value": 0.37159926470588234,
+        "ci95": [
+          0.3683250612745098,
+          0.3749184538398693
+        ]
+      },
+      "integer_mse": {
+        "value": 0.42737132352941176,
+        "ci95": [
+          0.42260825163398696,
+          0.43230198120915037
+        ]
+      },
+      "soft_mae": {
+        "value": 0.42014805497746044,
+        "ci95": [
+          0.4173531504420608,
+          0.42298368262654296
+        ]
+      },
+      "soft_mse": {
+        "value": 0.3230640818507658,
+        "ci95": [
+          0.31909209961993745,
+          0.3271768804538998
+        ]
+      },
+      "shanten_mae": {
+        "value": 1.0063194444444445,
+        "ci95": [
+          0.9815954861111111,
+          1.031634548611111
+        ]
+      },
+      "shanten_exact": {
+        "value": 0.2980555555555556,
+        "ci95": [
+          0.288125,
+          0.30826388888888884
+        ]
+      },
+      "shape_tenpai_precision": {
+        "value": 0.2835051546391752,
+        "ci95": [
+          0.230097904864844,
+          0.33900448989935084
+        ]
+      },
+      "shape_tenpai_recall": {
+        "value": 0.06265664160401002,
+        "ci95": [
+          0.04787702531280631,
+          0.07863035639824377
+        ]
+      },
+      "shape_tenpai_tp_mean": 91.66666666666666,
+      "shape_tenpai_fp_mean": 231.66666666666666,
+      "shape_tenpai_fn_mean": 1371.3333333333333,
+      "shape_tenpai_tn_mean": 7905.333333333333,
+      "per_seed": [
+        {
+          "seed": 2026121701,
+          "tp": 92,
+          "fp": 226,
+          "fn": 1371,
+          "tn": 7911
+        },
+        {
+          "seed": 2026121702,
+          "tp": 92,
+          "fp": 236,
+          "fn": 1371,
+          "tn": 7901
+        },
+        {
+          "seed": 2026121703,
+          "tp": 91,
+          "fp": 233,
+          "fn": 1372,
+          "tn": 7904
+        }
+      ],
+      "whole_hand_exact": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "A_overlap": {
+      "match_count": {
+        "value": 5.9665625,
+        "ci95": [
+          5.903435763888889,
+          6.029376736111111
+        ]
+      },
+      "match_fraction": {
+        "value": 0.48725277529666966,
+        "ci95": [
+          0.48294437344626506,
+          0.4915103288393024
+        ]
+      },
+      "integer_mae": {
+        "value": 0.3693382352941176,
+        "ci95": [
+          0.36605989583333337,
+          0.372696129493464
+        ]
+      },
+      "integer_mse": {
+        "value": 0.43145629084967324,
+        "ci95": [
+          0.42642356004901966,
+          0.43659114583333325
+        ]
+      },
+      "soft_mae": {
+        "value": 0.42014805497746044,
+        "ci95": [
+          0.4173531504420608,
+          0.42298368262654296
+        ]
+      },
+      "soft_mse": {
+        "value": 0.3230640818507658,
+        "ci95": [
+          0.31909209961993745,
+          0.3271768804538998
+        ]
+      },
+      "shanten_mae": {
+        "value": 0.9314930555555558,
+        "ci95": [
+          0.9112144097222221,
+          0.9521536458333335
+        ]
+      },
+      "shanten_exact": {
+        "value": 0.31711805555555556,
+        "ci95": [
+          0.3065277777777778,
+          0.32760416666666664
+        ]
+      },
+      "shape_tenpai_precision": {
+        "value": 0.30923076923076925,
+        "ci95": [
+          0.26890697090561133,
+          0.35064002326397836
+        ]
+      },
+      "shape_tenpai_recall": {
+        "value": 0.13738892686261106,
+        "ci95": [
+          0.11577647102111792,
+          0.16009249937626985
+        ]
+      },
+      "shape_tenpai_tp_mean": 201.0,
+      "shape_tenpai_fp_mean": 448.9999999999999,
+      "shape_tenpai_fn_mean": 1261.9999999999998,
+      "shape_tenpai_tn_mean": 7688.000000000002,
+      "per_seed": [
+        {
+          "seed": 2026121701,
+          "tp": 203,
+          "fp": 451,
+          "fn": 1260,
+          "tn": 7686
+        },
+        {
+          "seed": 2026121702,
+          "tp": 201,
+          "fp": 444,
+          "fn": 1262,
+          "tn": 7693
+        },
+        {
+          "seed": 2026121703,
+          "tp": 199,
+          "fp": 452,
+          "fn": 1264,
+          "tn": 7685
+        }
+      ],
+      "whole_hand_exact": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "C_squared": {
+      "match_count": {
+        "value": 5.948506944444445,
+        "ci95": [
+          5.888712673611111,
+          6.008962673611111
+        ]
+      },
+      "match_fraction": {
+        "value": 0.48577828817716534,
+        "ci95": [
+          0.48163814657533577,
+          0.48996552273833904
+        ]
+      },
+      "integer_mae": {
+        "value": 0.3704003267973856,
+        "ci95": [
+          0.3671261744281046,
+          0.37369898897058823
+        ]
+      },
+      "integer_mse": {
+        "value": 0.4257393790849673,
+        "ci95": [
+          0.42100260416666674,
+          0.4306169832516339
+        ]
+      },
+      "soft_mae": {
+        "value": 0.41885412627165086,
+        "ci95": [
+          0.41603601788731126,
+          0.4216978202694088
+        ]
+      },
+      "soft_mse": {
+        "value": 0.3219248458976251,
+        "ci95": [
+          0.31798378895151536,
+          0.32603104256603777
+        ]
+      },
+      "shanten_mae": {
+        "value": 0.9976388888888892,
+        "ci95": [
+          0.9739210069444446,
+          1.0219791666666667
+        ]
+      },
+      "shanten_exact": {
+        "value": 0.3047916666666666,
+        "ci95": [
+          0.2945833333333333,
+          0.3150355902777778
+        ]
+      },
+      "shape_tenpai_precision": {
+        "value": 0.27348066298342544,
+        "ci95": [
+          0.22057402542500829,
+          0.3288109242010599
+        ]
+      },
+      "shape_tenpai_recall": {
+        "value": 0.06766917293233084,
+        "ci95": [
+          0.05263157894736842,
+          0.08350352874847726
+        ]
+      },
+      "shape_tenpai_tp_mean": 99.00000000000001,
+      "shape_tenpai_fp_mean": 263.0,
+      "shape_tenpai_fn_mean": 1363.9999999999998,
+      "shape_tenpai_tn_mean": 7874.000000000001,
+      "per_seed": [
+        {
+          "seed": 2026121701,
+          "tp": 102,
+          "fp": 263,
+          "fn": 1361,
+          "tn": 7874
+        },
+        {
+          "seed": 2026121702,
+          "tp": 101,
+          "fp": 263,
+          "fn": 1362,
+          "tn": 7874
+        },
+        {
+          "seed": 2026121703,
+          "tp": 94,
+          "fp": 263,
+          "fn": 1369,
+          "tn": 7874
+        }
+      ],
+      "whole_hand_exact": {
+        "value": 0.0001388888888888889,
+        "ci95": [
+          0.0,
+          0.0004166666666666667
+        ]
+      }
+    },
+    "C_overlap": {
+      "match_count": {
+        "value": 5.990833333333334,
+        "ci95": [
+          5.9288541666666665,
+          6.0520494791666675
+        ]
+      },
+      "match_fraction": {
+        "value": 0.4892348262515419,
+        "ci95": [
+          0.48498619205628135,
+          0.49342473238860035
+        ]
+      },
+      "integer_mae": {
+        "value": 0.36791053921568617,
+        "ci95": [
+          0.3646506842320261,
+          0.3712336601307189
+        ]
+      },
+      "integer_mse": {
+        "value": 0.42981617647058823,
+        "ci95": [
+          0.42480182802287586,
+          0.43497758374182993
+        ]
+      },
+      "soft_mae": {
+        "value": 0.41885412627165086,
+        "ci95": [
+          0.41603601788731126,
+          0.4216978202694088
+        ]
+      },
+      "soft_mse": {
+        "value": 0.3219248458976251,
+        "ci95": [
+          0.31798378895151536,
+          0.32603104256603777
+        ]
+      },
+      "shanten_mae": {
+        "value": 0.9285416666666668,
+        "ci95": [
+          0.9088888888888887,
+          0.9490286458333335
+        ]
+      },
+      "shanten_exact": {
+        "value": 0.32395833333333335,
+        "ci95": [
+          0.3131597222222222,
+          0.334375
+        ]
+      },
+      "shape_tenpai_precision": {
+        "value": 0.2931912922649375,
+        "ci95": [
+          0.25559945695471287,
+          0.3313317661673909
+        ]
+      },
+      "shape_tenpai_recall": {
+        "value": 0.1442241968557758,
+        "ci95": [
+          0.12233755083954487,
+          0.16723958370698788
+        ]
+      },
+      "shape_tenpai_tp_mean": 211.0,
+      "shape_tenpai_fp_mean": 508.66666666666674,
+      "shape_tenpai_fn_mean": 1252.0,
+      "shape_tenpai_tn_mean": 7628.333333333333,
+      "per_seed": [
+        {
+          "seed": 2026121701,
+          "tp": 206,
+          "fp": 509,
+          "fn": 1257,
+          "tn": 7628
+        },
+        {
+          "seed": 2026121702,
+          "tp": 215,
+          "fp": 517,
+          "fn": 1248,
+          "tn": 7620
+        },
+        {
+          "seed": 2026121703,
+          "tp": 212,
+          "fp": 500,
+          "fn": 1251,
+          "tn": 7637
+        }
+      ],
+      "whole_hand_exact": {
+        "value": 3.472222222222222e-05,
+        "ci95": [
+          0.0,
+          0.00010416666666666667
+        ]
+      }
+    }
+  },
+  "differences": {
+    "shanten_mae": {
+      "value": -0.07777777777777778,
+      "ci95": [
+        -0.09590364583333333,
+        -0.059895833333333336
+      ]
+    },
+    "shanten_exact": {
+      "value": 0.025902777777777778,
+      "ci95": [
+        0.015659722222222224,
+        0.03607638888888889
+      ]
+    }
+  },
+  "secondary_contrasts": {
+    "package": {
+      "comparison": [
+        "C_overlap",
+        "A_squared"
+      ],
+      "metrics": {
+        "shanten_mae": {
+          "value": -0.07777777777777772,
+          "ci95": [
+            -0.09590364583333355,
+            -0.05989583333333337
+          ]
+        },
+        "shanten_exact": {
+          "value": 0.025902777777777775,
+          "ci95": [
+            0.015659722222222228,
+            0.03607638888888881
+          ]
+        },
+        "shape_tenpai_precision": {
+          "value": 0.009686137625762314,
+          "ci95": [
+            -0.034126022452350066,
+            0.0539527640244798
+          ]
+        },
+        "shape_tenpai_recall": {
+          "value": 0.08156755525176579,
+          "ci95": [
+            0.06233869483534895,
+            0.10202273138294173
+          ]
+        }
+      },
+      "interpretation": "exploratory multiple endpoints; no confirmatory familywise claim"
+    },
+    "local_features": {
+      "comparison": [
+        "C_overlap",
+        "A_overlap"
+      ],
+      "metrics": {
+        "shanten_mae": {
+          "value": -0.002951388888889017,
+          "ci95": [
+            -0.011840277777777634,
+            0.00565972222222211
+          ]
+        },
+        "shanten_exact": {
+          "value": 0.006840277777777792,
+          "ci95": [
+            0.00024305555555553666,
+            0.013194444444444455
+          ]
+        },
+        "shape_tenpai_precision": {
+          "value": -0.016039476965831745,
+          "ci95": [
+            -0.04223993800882767,
+            0.009883758404219171
+          ]
+        },
+        "shape_tenpai_recall": {
+          "value": 0.00683526999316475,
+          "ci95": [
+            -0.007854280373364348,
+            0.02118482535089819
+          ]
+        }
+      },
+      "interpretation": "exploratory multiple endpoints; no confirmatory familywise claim"
+    },
+    "allocation": {
+      "comparison": [
+        "C_overlap",
+        "C_squared"
+      ],
+      "metrics": {
+        "shanten_mae": {
+          "value": -0.06909722222222237,
+          "ci95": [
+            -0.08600694444444434,
+            -0.05291666666666661
+          ]
+        },
+        "shanten_exact": {
+          "value": 0.01916666666666672,
+          "ci95": [
+            0.010104166666666636,
+            0.02809027777777773
+          ]
+        },
+        "shape_tenpai_precision": {
+          "value": 0.01971062928151207,
+          "ci95": [
+            -0.02471651625050461,
+            0.06360533164436487
+          ]
+        },
+        "shape_tenpai_recall": {
+          "value": 0.07655502392344497,
+          "ci95": [
+            0.0586701216560877,
+            0.09549062638222583
+          ]
+        }
+      },
+      "interpretation": "exploratory multiple endpoints; no confirmatory familywise claim"
+    }
+  },
+  "explanation_example": {
+    "synthetic": true,
+    "actual": "123萬 123筒 123索 東東 白白",
+    "predicted": "123萬 123筒 123索 東東 白發",
+    "actual_size": 13,
+    "predicted_size": 13,
+    "matching_tiles": 12,
+    "actual_shanten": 0,
+    "predicted_shanten": 1
+  },
+  "source_hashes": {
+    "tenhou_data/experiments/quick_random_rank_20261217/predictions/A_2026121701_scored.npz": "c5978558f3c2cf23b113bf09f5e639884426a611b11c4d50ce34dd44981643a2",
+    "tenhou_data/experiments/quick_random_rank_20261217/predictions/A_2026121701.npz": "d36afe05b95e8dc1977f0f4132f946d126232d2dd5d53245aee42142afab8145",
+    "tenhou_data/experiments/quick_random_rank_20261217/predictions/A_2026121702_scored.npz": "c9749e6bb2fd81044a61bda64821672c696b6bbf774c2658423a043c77751895",
+    "tenhou_data/experiments/quick_random_rank_20261217/predictions/A_2026121702.npz": "f702f9f956324b8b9e6f2e8bc3a483a0e53a9c2ec0df808c97d453669a548058",
+    "tenhou_data/experiments/quick_random_rank_20261217/predictions/A_2026121703_scored.npz": "7bdbd2a5e62c0a5146c32d0d131486cdaa651247e3757ea06c7adfbf3ddf1a54",
+    "tenhou_data/experiments/quick_random_rank_20261217/predictions/A_2026121703.npz": "218b4815f08a22d7d3a4d9944b5247f513511957ed810af478c8e97fc2a056be",
+    "tenhou_data/experiments/quick_random_rank_20261217/predictions/C_2026121701_scored.npz": "c948a90a4ac4997e30d24a7a5988737edb6b6f91701050dc1a8d9cedf34c19f6",
+    "tenhou_data/experiments/quick_random_rank_20261217/predictions/C_2026121701.npz": "5ef2efe80d8f6c9e049279604906df56f65273a058f615cbe7fe0ae7cc26e23e",
+    "tenhou_data/experiments/quick_random_rank_20261217/predictions/C_2026121702_scored.npz": "47db8868933f8fb2a6228955084958d610c5f11f8abca6dc35424836b991dbb5",
+    "tenhou_data/experiments/quick_random_rank_20261217/predictions/C_2026121702.npz": "81831a3561d515fc1802eaf3749e14b73c29bcc834f541ee9fc190280dd7d30b",
+    "tenhou_data/experiments/quick_random_rank_20261217/predictions/C_2026121703_scored.npz": "96b0c204a14c098d369e976d6f3a2418c311ebdad6a0c9008a0402de56432fce",
+    "tenhou_data/experiments/quick_random_rank_20261217/predictions/C_2026121703.npz": "61fbb0ca20009f0bc2203d5dfad06882a5489e08c92161beababe618ccea46d4"
+  },
+  "seconds": 12.705077949999804
+}

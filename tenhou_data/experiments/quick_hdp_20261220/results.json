@@ -1,0 +1,4080 @@
+{
+  "games": 50,
+  "positions": 1600,
+  "opponent_hands": 4800,
+  "nonriichi_opponent_hands": 4500,
+  "shape_tenpai_positives_nonriichi": 365,
+  "candidate_pairs": 16034,
+  "legal_ron_positive_pairs": 404,
+  "mean_concealed_size": 12.27750015258789,
+  "primary_comparison": "P-D",
+  "interval_method": "paired whole-game bootstrap 2000; seed-average metrics, not probability ensemble",
+  "representative_seed": 2026122001,
+  "models": {
+    "H": {
+      "tenpai_AP": {
+        "value": 0.2903527674317714,
+        "ci95": [
+          0.24170176375404703,
+          0.33905570501943205
+        ],
+        "seed_values": [
+          0.28294746172149987,
+          0.27933307841775606,
+          0.3087777621560584
+        ]
+      },
+      "legal_ron_AP": {
+        "value": 0.031317270864481384,
+        "ci95": [
+          0.026694732670591487,
+          0.03752194066285189
+        ],
+        "seed_values": [
+          0.031115238878259784,
+          0.02928334062243019,
+          0.033553233092754174
+        ]
+      },
+      "shanten_MAE_nonriichi": {
+        "value": 0.9657777777777778,
+        "ci95": [
+          0.9435173180177509,
+          0.9908250747370464
+        ],
+        "seed_values": [
+          0.9697777777777777,
+          0.9513333333333334,
+          0.9762222222222222
+        ]
+      },
+      "shanten_exact_nonriichi": {
+        "value": 0.3094814814814815,
+        "ci95": [
+          0.29930717885373875,
+          0.3195132771736865
+        ],
+        "seed_values": [
+          0.30844444444444447,
+          0.3171111111111111,
+          0.3028888888888889
+        ]
+      },
+      "tenpai_Brier_nonriichi": {
+        "value": 0.07861400010850694,
+        "ci95": [
+          0.06732662937254091,
+          0.09040669944076361
+        ],
+        "seed_values": [
+          0.07870559353298612,
+          0.07876645236545139,
+          0.07836995442708333
+        ]
+      },
+      "legal_ron_Brier": {
+        "value": 0.024471580719982147,
+        "ci95": [
+          0.021150828647230585,
+          0.027698254751128266
+        ],
+        "seed_values": [
+          0.024458461322143136,
+          0.02449904977627079,
+          0.02445723106153251
+        ]
+      },
+      "legal_ron_Brier_raw": {
+        "value": 0.025155546640309917,
+        "ci95": [
+          0.02163989635298094,
+          0.02857962265548016
+        ],
+        "seed_values": [
+          0.02515436405402192,
+          0.025161832619355742,
+          0.025150443247552078
+        ]
+      },
+      "legal_ron_NLL": {
+        "value": 0.11642821694908079,
+        "ci95": [
+          0.10370730671444764,
+          0.1287597593038356
+        ],
+        "seed_values": [
+          0.11625611606706061,
+          0.11675650131868591,
+          0.11627203346149585
+        ]
+      },
+      "hand_matches": {
+        "value": 4.570208333333333,
+        "ci95": [
+          4.495694444444445,
+          4.641324652777778
+        ],
+        "seed_values": [
+          4.583333333333333,
+          4.602708333333333,
+          4.524583333333333
+        ]
+      },
+      "hand_match_fraction": {
+        "value": 0.37224258467386134,
+        "ci95": [
+          0.3675403323470932,
+          0.37654200427428447
+        ],
+        "seed_values": [
+          0.3733116133849182,
+          0.37488970338695443,
+          0.3685264372497115
+        ]
+      },
+      "hand_NLL": {
+        "value": 1.0008200288909712,
+        "ci95": [
+          0.9904538074223435,
+          1.01084132993494
+        ],
+        "seed_values": [
+          0.997083858017828,
+          1.003589831427032,
+          1.001786397228054
+        ]
+      },
+      "representative_warning_policies": {
+        "fpr_0.005": {
+          "threshold": 0.07674829776770825,
+          "tp": 4,
+          "fp": 44,
+          "fn": 400,
+          "tn": 15586,
+          "warnings": 48,
+          "warning_positions": 37,
+          "positions": 1600,
+          "candidates": 16034,
+          "warning_games": 28,
+          "positive_games": 48,
+          "precision": {
+            "value": 0.08333333333333333,
+            "ci95": [
+              0.0,
+              0.22038606403013156
+            ]
+          },
+          "recall": {
+            "value": 0.009900990099009901,
+            "ci95": [
+              0.0,
+              0.028109231270672847
+            ]
+          },
+          "false_positive_rate": {
+            "value": 0.0028150991682661546,
+            "ci95": [
+              0.0018867776242192736,
+              0.003815590577458232
+            ]
+          },
+          "warning_position_fraction": {
+            "value": 0.023125,
+            "ci95": [
+              0.01625,
+              0.03
+            ]
+          },
+          "warning_candidate_fraction": {
+            "value": 0.0029936385181489333,
+            "ci95": [
+              0.0020321166956511773,
+              0.004025233236428585
+            ]
+          },
+          "counts_ci95": {
+            "tp": [
+              0.0,
+              12.0
+            ],
+            "fp": [
+              30.0,
+              59.0
+            ],
+            "fn": [
+              344.0,
+              456.0
+            ],
+            "tn": [
+              15144.975,
+              15998.074999999999
+            ],
+            "warning_positions": [
+              26.0,
+              48.0
+            ]
+          },
+          "target_point_pass": false,
+          "target_lower_ci_pass": false
+        },
+        "fpr_0.01": {
+          "threshold": 0.07674829776770825,
+          "tp": 4,
+          "fp": 44,
+          "fn": 400,
+          "tn": 15586,
+          "warnings": 48,
+          "warning_positions": 37,
+          "positions": 1600,
+          "candidates": 16034,
+          "warning_games": 28,
+          "positive_games": 48,
+          "precision": {
+            "value": 0.08333333333333333,
+            "ci95": [
+              0.0,
+              0.22038606403013156
+            ]
+          },
+          "recall": {
+            "value": 0.009900990099009901,
+            "ci95": [
+              0.0,
+              0.028109231270672847
+            ]
+          },
+          "false_positive_rate": {
+            "value": 0.0028150991682661546,
+            "ci95": [
+              0.0018867776242192736,
+              0.003815590577458232
+            ]
+          },
+          "warning_position_fraction": {
+            "value": 0.023125,
+            "ci95": [
+              0.01625,
+              0.03
+            ]
+          },
+          "warning_candidate_fraction": {
+            "value": 0.0029936385181489333,
+            "ci95": [
+              0.0020321166956511773,
+              0.004025233236428585
+            ]
+          },
+          "counts_ci95": {
+            "tp": [
+              0.0,
+              12.0
+            ],
+            "fp": [
+              30.0,
+              59.0
+            ],
+            "fn": [
+              344.0,
+              456.0
+            ],
+            "tn": [
+              15144.975,
+              15998.074999999999
+            ],
+            "warning_positions": [
+              26.0,
+              48.0
+            ]
+          },
+          "target_point_pass": false,
+          "target_lower_ci_pass": false
+        },
+        "fpr_0.02": {
+          "threshold": 0.07674829776770825,
+          "tp": 4,
+          "fp": 44,
+          "fn": 400,
+          "tn": 15586,
+          "warnings": 48,
+          "warning_positions": 37,
+          "positions": 1600,
+          "candidates": 16034,
+          "warning_games": 28,
+          "positive_games": 48,
+          "precision": {
+            "value": 0.08333333333333333,
+            "ci95": [
+              0.0,
+              0.22038606403013156
+            ]
+          },
+          "recall": {
+            "value": 0.009900990099009901,
+            "ci95": [
+              0.0,
+              0.028109231270672847
+            ]
+          },
+          "false_positive_rate": {
+            "value": 0.0028150991682661546,
+            "ci95": [
+              0.0018867776242192736,
+              0.003815590577458232
+            ]
+          },
+          "warning_position_fraction": {
+            "value": 0.023125,
+            "ci95": [
+              0.01625,
+              0.03
+            ]
+          },
+          "warning_candidate_fraction": {
+            "value": 0.0029936385181489333,
+            "ci95": [
+              0.0020321166956511773,
+              0.004025233236428585
+            ]
+          },
+          "counts_ci95": {
+            "tp": [
+              0.0,
+              12.0
+            ],
+            "fp": [
+              30.0,
+              59.0
+            ],
+            "fn": [
+              344.0,
+              456.0
+            ],
+            "tn": [
+              15144.975,
+              15998.074999999999
+            ],
+            "warning_positions": [
+              26.0,
+              48.0
+            ]
+          },
+          "target_point_pass": false,
+          "target_lower_ci_pass": false
+        },
+        "precision_goal": {
+          "threshold": 0.07674829776770825,
+          "tp": 4,
+          "fp": 44,
+          "fn": 400,
+          "tn": 15586,
+          "warnings": 48,
+          "warning_positions": 37,
+          "positions": 1600,
+          "candidates": 16034,
+          "warning_games": 28,
+          "positive_games": 48,
+          "precision": {
+            "value": 0.08333333333333333,
+            "ci95": [
+              0.0,
+              0.22038606403013156
+            ]
+          },
+          "recall": {
+            "value": 0.009900990099009901,
+            "ci95": [
+              0.0,
+              0.028109231270672847
+            ]
+          },
+          "false_positive_rate": {
+            "value": 0.0028150991682661546,
+            "ci95": [
+              0.0018867776242192736,
+              0.003815590577458232
+            ]
+          },
+          "warning_position_fraction": {
+            "value": 0.023125,
+            "ci95": [
+              0.01625,
+              0.03
+            ]
+          },
+          "warning_candidate_fraction": {
+            "value": 0.0029936385181489333,
+            "ci95": [
+              0.0020321166956511773,
+              0.004025233236428585
+            ]
+          },
+          "counts_ci95": {
+            "tp": [
+              0.0,
+              12.0
+            ],
+            "fp": [
+              30.0,
+              59.0
+            ],
+            "fn": [
+              344.0,
+              456.0
+            ],
+            "tn": [
+              15144.975,
+              15998.074999999999
+            ],
+            "warning_positions": [
+              26.0,
+              48.0
+            ]
+          },
+          "target_point_pass": false,
+          "target_lower_ci_pass": false,
+          "development_selection": {
+            "threshold": 0.07674829776770825,
+            "development_target_met": false,
+            "development_precision": 0.104,
+            "development_warnings": 125
+          }
+        }
+      },
+      "all_seed_warning_policies": {
+        "2026122001": {
+          "warnings": {
+            "fpr_0.005": {
+              "threshold": 0.07674829776770825,
+              "tp": 4,
+              "fp": 44,
+              "fn": 400,
+              "tn": 15586,
+              "warnings": 48,
+              "warning_positions": 37,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 28,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.08333333333333333,
+                "ci95": [
+                  0.0,
+                  0.22038606403013156
+                ]
+              },
+              "recall": {
+                "value": 0.009900990099009901,
+                "ci95": [
+                  0.0,
+                  0.028109231270672847
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.0028150991682661546,
+                "ci95": [
+                  0.0018867776242192736,
+                  0.003815590577458232
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.023125,
+                "ci95": [
+                  0.01625,
+                  0.03
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.0029936385181489333,
+                "ci95": [
+                  0.0020321166956511773,
+                  0.004025233236428585
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  0.0,
+                  12.0
+                ],
+                "fp": [
+                  30.0,
+                  59.0
+                ],
+                "fn": [
+                  344.0,
+                  456.0
+                ],
+                "tn": [
+                  15144.975,
+                  15998.074999999999
+                ],
+                "warning_positions": [
+                  26.0,
+                  48.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.01": {
+              "threshold": 0.07674829776770825,
+              "tp": 4,
+              "fp": 44,
+              "fn": 400,
+              "tn": 15586,
+              "warnings": 48,
+              "warning_positions": 37,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 28,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.08333333333333333,
+                "ci95": [
+                  0.0,
+                  0.22038606403013156
+                ]
+              },
+              "recall": {
+                "value": 0.009900990099009901,
+                "ci95": [
+                  0.0,
+                  0.028109231270672847
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.0028150991682661546,
+                "ci95": [
+                  0.0018867776242192736,
+                  0.003815590577458232
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.023125,
+                "ci95": [
+                  0.01625,
+                  0.03
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.0029936385181489333,
+                "ci95": [
+                  0.0020321166956511773,
+                  0.004025233236428585
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  0.0,
+                  12.0
+                ],
+                "fp": [
+                  30.0,
+                  59.0
+                ],
+                "fn": [
+                  344.0,
+                  456.0
+                ],
+                "tn": [
+                  15144.975,
+                  15998.074999999999
+                ],
+                "warning_positions": [
+                  26.0,
+                  48.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.02": {
+              "threshold": 0.07674829776770825,
+              "tp": 4,
+              "fp": 44,
+              "fn": 400,
+              "tn": 15586,
+              "warnings": 48,
+              "warning_positions": 37,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 28,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.08333333333333333,
+                "ci95": [
+                  0.0,
+                  0.22038606403013156
+                ]
+              },
+              "recall": {
+                "value": 0.009900990099009901,
+                "ci95": [
+                  0.0,
+                  0.028109231270672847
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.0028150991682661546,
+                "ci95": [
+                  0.0018867776242192736,
+                  0.003815590577458232
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.023125,
+                "ci95": [
+                  0.01625,
+                  0.03
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.0029936385181489333,
+                "ci95": [
+                  0.0020321166956511773,
+                  0.004025233236428585
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  0.0,
+                  12.0
+                ],
+                "fp": [
+                  30.0,
+                  59.0
+                ],
+                "fn": [
+                  344.0,
+                  456.0
+                ],
+                "tn": [
+                  15144.975,
+                  15998.074999999999
+                ],
+                "warning_positions": [
+                  26.0,
+                  48.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "precision_goal": {
+              "threshold": 0.07674829776770825,
+              "tp": 4,
+              "fp": 44,
+              "fn": 400,
+              "tn": 15586,
+              "warnings": 48,
+              "warning_positions": 37,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 28,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.08333333333333333,
+                "ci95": [
+                  0.0,
+                  0.22038606403013156
+                ]
+              },
+              "recall": {
+                "value": 0.009900990099009901,
+                "ci95": [
+                  0.0,
+                  0.028109231270672847
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.0028150991682661546,
+                "ci95": [
+                  0.0018867776242192736,
+                  0.003815590577458232
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.023125,
+                "ci95": [
+                  0.01625,
+                  0.03
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.0029936385181489333,
+                "ci95": [
+                  0.0020321166956511773,
+                  0.004025233236428585
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  0.0,
+                  12.0
+                ],
+                "fp": [
+                  30.0,
+                  59.0
+                ],
+                "fn": [
+                  344.0,
+                  456.0
+                ],
+                "tn": [
+                  15144.975,
+                  15998.074999999999
+                ],
+                "warning_positions": [
+                  26.0,
+                  48.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false,
+              "development_selection": {
+                "threshold": 0.07674829776770825,
+                "development_target_met": false,
+                "development_precision": 0.104,
+                "development_warnings": 125
+              }
+            }
+          }
+        },
+        "2026122002": {
+          "warnings": {
+            "fpr_0.005": {
+              "threshold": 0.07548627675834232,
+              "tp": 4,
+              "fp": 41,
+              "fn": 400,
+              "tn": 15589,
+              "warnings": 45,
+              "warning_positions": 32,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 25,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.08888888888888889,
+                "ci95": [
+                  0.02039795918367347,
+                  0.18181818181818182
+                ]
+              },
+              "recall": {
+                "value": 0.009900990099009901,
+                "ci95": [
+                  0.0023639268031580354,
+                  0.020005050505050477
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.0026231605886116445,
+                "ci95": [
+                  0.0015532956623347102,
+                  0.0038542648548165336
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.02,
+                "ci95": [
+                  0.013125,
+                  0.0275
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.002806536110764625,
+                "ci95": [
+                  0.001694782283822622,
+                  0.0040748086139287855
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  1.0,
+                  8.0
+                ],
+                "fp": [
+                  24.0,
+                  60.0
+                ],
+                "fn": [
+                  343.0,
+                  454.02499999999986
+                ],
+                "tn": [
+                  15155.0,
+                  15995.025
+                ],
+                "warning_positions": [
+                  21.0,
+                  44.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.01": {
+              "threshold": 0.07548627675834232,
+              "tp": 4,
+              "fp": 41,
+              "fn": 400,
+              "tn": 15589,
+              "warnings": 45,
+              "warning_positions": 32,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 25,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.08888888888888889,
+                "ci95": [
+                  0.02039795918367347,
+                  0.18181818181818182
+                ]
+              },
+              "recall": {
+                "value": 0.009900990099009901,
+                "ci95": [
+                  0.0023639268031580354,
+                  0.020005050505050477
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.0026231605886116445,
+                "ci95": [
+                  0.0015532956623347102,
+                  0.0038542648548165336
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.02,
+                "ci95": [
+                  0.013125,
+                  0.0275
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.002806536110764625,
+                "ci95": [
+                  0.001694782283822622,
+                  0.0040748086139287855
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  1.0,
+                  8.0
+                ],
+                "fp": [
+                  24.0,
+                  60.0
+                ],
+                "fn": [
+                  343.0,
+                  454.02499999999986
+                ],
+                "tn": [
+                  15155.0,
+                  15995.025
+                ],
+                "warning_positions": [
+                  21.0,
+                  44.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.02": {
+              "threshold": 0.07548627675834232,
+              "tp": 4,
+              "fp": 41,
+              "fn": 400,
+              "tn": 15589,
+              "warnings": 45,
+              "warning_positions": 32,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 25,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.08888888888888889,
+                "ci95": [
+                  0.02039795918367347,
+                  0.18181818181818182
+                ]
+              },
+              "recall": {
+                "value": 0.009900990099009901,
+                "ci95": [
+                  0.0023639268031580354,
+                  0.020005050505050477
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.0026231605886116445,
+                "ci95": [
+                  0.0015532956623347102,
+                  0.0038542648548165336
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.02,
+                "ci95": [
+                  0.013125,
+                  0.0275
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.002806536110764625,
+                "ci95": [
+                  0.001694782283822622,
+                  0.0040748086139287855
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  1.0,
+                  8.0
+                ],
+                "fp": [
+                  24.0,
+                  60.0
+                ],
+                "fn": [
+                  343.0,
+                  454.02499999999986
+                ],
+                "tn": [
+                  15155.0,
+                  15995.025
+                ],
+                "warning_positions": [
+                  21.0,
+                  44.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "precision_goal": {
+              "threshold": 0.07064518685298644,
+              "tp": 33,
+              "fp": 434,
+              "fn": 371,
+              "tn": 15196,
+              "warnings": 467,
+              "warning_positions": 303,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 50,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.07066381156316917,
+                "ci95": [
+                  0.043102959574634454,
+                  0.09936607881501713
+                ]
+              },
+              "recall": {
+                "value": 0.08168316831683169,
+                "ci95": [
+                  0.04913922648297648,
+                  0.11839029689495863
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.027767114523352527,
+                "ci95": [
+                  0.02415112431110835,
+                  0.031945826744753186
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.189375,
+                "ci95": [
+                  0.17,
+                  0.209375
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.029125608082824,
+                "ci95": [
+                  0.02531644100544802,
+                  0.03341423472154289
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  19.0,
+                  48.0
+                ],
+                "fp": [
+                  377.0,
+                  499.0499999999997
+                ],
+                "fn": [
+                  317.0,
+                  423.0
+                ],
+                "tn": [
+                  14757.975,
+                  15603.05
+                ],
+                "warning_positions": [
+                  272.0,
+                  335.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false,
+              "development_selection": {
+                "threshold": 0.07064518685298644,
+                "development_target_met": false,
+                "development_precision": 0.07115009746588694,
+                "development_warnings": 1026
+              }
+            }
+          }
+        },
+        "2026122003": {
+          "warnings": {
+            "fpr_0.005": {
+              "threshold": 0.08055299596902918,
+              "tp": 5,
+              "fp": 37,
+              "fn": 399,
+              "tn": 15593,
+              "warnings": 42,
+              "warning_positions": 34,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 23,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.11904761904761904,
+                "ci95": [
+                  0.03225806451612903,
+                  0.20833333333333334
+                ]
+              },
+              "recall": {
+                "value": 0.012376237623762377,
+                "ci95": [
+                  0.002638348840438828,
+                  0.02386634844868735
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.00236724248240563,
+                "ci95": [
+                  0.0015046856709740595,
+                  0.0033798927047956223
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.02125,
+                "ci95": [
+                  0.01375,
+                  0.029375
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.0026194337033803167,
+                "ci95": [
+                  0.001650402835551783,
+                  0.0037427234989111605
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  1.0,
+                  10.0
+                ],
+                "fp": [
+                  24.0,
+                  52.0
+                ],
+                "fn": [
+                  341.975,
+                  453.0
+                ],
+                "tn": [
+                  15154.975,
+                  16000.0
+                ],
+                "warning_positions": [
+                  22.0,
+                  47.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.01": {
+              "threshold": 0.08055299596902918,
+              "tp": 5,
+              "fp": 37,
+              "fn": 399,
+              "tn": 15593,
+              "warnings": 42,
+              "warning_positions": 34,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 23,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.11904761904761904,
+                "ci95": [
+                  0.03225806451612903,
+                  0.20833333333333334
+                ]
+              },
+              "recall": {
+                "value": 0.012376237623762377,
+                "ci95": [
+                  0.002638348840438828,
+                  0.02386634844868735
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.00236724248240563,
+                "ci95": [
+                  0.0015046856709740595,
+                  0.0033798927047956223
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.02125,
+                "ci95": [
+                  0.01375,
+                  0.029375
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.0026194337033803167,
+                "ci95": [
+                  0.001650402835551783,
+                  0.0037427234989111605
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  1.0,
+                  10.0
+                ],
+                "fp": [
+                  24.0,
+                  52.0
+                ],
+                "fn": [
+                  341.975,
+                  453.0
+                ],
+                "tn": [
+                  15154.975,
+                  16000.0
+                ],
+                "warning_positions": [
+                  22.0,
+                  47.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.02": {
+              "threshold": 0.08055299596902918,
+              "tp": 5,
+              "fp": 37,
+              "fn": 399,
+              "tn": 15593,
+              "warnings": 42,
+              "warning_positions": 34,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 23,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.11904761904761904,
+                "ci95": [
+                  0.03225806451612903,
+                  0.20833333333333334
+                ]
+              },
+              "recall": {
+                "value": 0.012376237623762377,
+                "ci95": [
+                  0.002638348840438828,
+                  0.02386634844868735
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.00236724248240563,
+                "ci95": [
+                  0.0015046856709740595,
+                  0.0033798927047956223
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.02125,
+                "ci95": [
+                  0.01375,
+                  0.029375
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.0026194337033803167,
+                "ci95": [
+                  0.001650402835551783,
+                  0.0037427234989111605
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  1.0,
+                  10.0
+                ],
+                "fp": [
+                  24.0,
+                  52.0
+                ],
+                "fn": [
+                  341.975,
+                  453.0
+                ],
+                "tn": [
+                  15154.975,
+                  16000.0
+                ],
+                "warning_positions": [
+                  22.0,
+                  47.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "precision_goal": {
+              "threshold": 0.08055299596902918,
+              "tp": 5,
+              "fp": 37,
+              "fn": 399,
+              "tn": 15593,
+              "warnings": 42,
+              "warning_positions": 34,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 23,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.11904761904761904,
+                "ci95": [
+                  0.03225806451612903,
+                  0.20833333333333334
+                ]
+              },
+              "recall": {
+                "value": 0.012376237623762377,
+                "ci95": [
+                  0.002638348840438828,
+                  0.02386634844868735
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.00236724248240563,
+                "ci95": [
+                  0.0015046856709740595,
+                  0.0033798927047956223
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.02125,
+                "ci95": [
+                  0.01375,
+                  0.029375
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.0026194337033803167,
+                "ci95": [
+                  0.001650402835551783,
+                  0.0037427234989111605
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  1.0,
+                  10.0
+                ],
+                "fp": [
+                  24.0,
+                  52.0
+                ],
+                "fn": [
+                  341.975,
+                  453.0
+                ],
+                "tn": [
+                  15154.975,
+                  16000.0
+                ],
+                "warning_positions": [
+                  22.0,
+                  47.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false,
+              "development_selection": {
+                "threshold": 0.08055299596902918,
+                "development_target_met": false,
+                "development_precision": 0.16806722689075632,
+                "development_warnings": 119
+              }
+            }
+          }
+        }
+      }
+    },
+    "D": {
+      "tenpai_AP": {
+        "value": 0.29689986596114565,
+        "ci95": [
+          0.24227910625214813,
+          0.3652276124222031
+        ],
+        "seed_values": [
+          0.2570467247169055,
+          0.35277319748435537,
+          0.2808796756821762
+        ]
+      },
+      "legal_ron_AP": {
+        "value": 0.08322543880110221,
+        "ci95": [
+          0.0691814261200955,
+          0.10294968663867898
+        ],
+        "seed_values": [
+          0.08460996615530611,
+          0.08694768391735687,
+          0.07811866633064365
+        ]
+      },
+      "shanten_MAE_nonriichi": {
+        "value": 0.8502222222222221,
+        "ci95": [
+          0.82090106133696,
+          0.88440535781596
+        ],
+        "seed_values": [
+          0.8604444444444445,
+          0.84,
+          0.8502222222222222
+        ]
+      },
+      "shanten_exact_nonriichi": {
+        "value": 0.3604444444444444,
+        "ci95": [
+          0.3470007936507937,
+          0.3731693962435822
+        ],
+        "seed_values": [
+          0.3566666666666667,
+          0.364,
+          0.3606666666666667
+        ]
+      },
+      "tenpai_Brier_nonriichi": {
+        "value": 0.10900875274736553,
+        "ci95": [
+          0.09612922133578397,
+          0.12220101721974712
+        ],
+        "seed_values": [
+          0.1098035741636178,
+          0.10518450852657656,
+          0.1120381755519022
+        ]
+      },
+      "legal_ron_Brier": {
+        "value": 0.02386696107892569,
+        "ci95": [
+          0.020613770860521106,
+          0.027063471780609052
+        ],
+        "seed_values": [
+          0.023853474786533282,
+          0.02382873893608985,
+          0.023918669514153952
+        ]
+      },
+      "legal_ron_Brier_raw": {
+        "value": 0.026061459544327027,
+        "ci95": [
+          0.022465877632298813,
+          0.029686520369666944
+        ],
+        "seed_values": [
+          0.025895955853445507,
+          0.026215768052183713,
+          0.026072654727351853
+        ]
+      },
+      "legal_ron_NLL": {
+        "value": 0.10613504859745243,
+        "ci95": [
+          0.09377285476607451,
+          0.11896071419094807
+        ],
+        "seed_values": [
+          0.10669956486692637,
+          0.10554031571317292,
+          0.10616526521225801
+        ]
+      },
+      "representative_warning_policies": {
+        "fpr_0.005": {
+          "threshold": 0.15141019303854317,
+          "tp": 13,
+          "fp": 66,
+          "fn": 391,
+          "tn": 15564,
+          "warnings": 79,
+          "warning_positions": 58,
+          "positions": 1600,
+          "candidates": 16034,
+          "warning_games": 28,
+          "positive_games": 48,
+          "precision": {
+            "value": 0.16455696202531644,
+            "ci95": [
+              0.08333333333333333,
+              0.25
+            ]
+          },
+          "recall": {
+            "value": 0.03217821782178218,
+            "ci95": [
+              0.013664493706440482,
+              0.05543045932768795
+            ]
+          },
+          "false_positive_rate": {
+            "value": 0.004222648752399232,
+            "ci95": [
+              0.002657169043070944,
+              0.006046903465562346
+            ]
+          },
+          "warning_position_fraction": {
+            "value": 0.03625,
+            "ci95": [
+              0.025,
+              0.048125
+            ]
+          },
+          "warning_candidate_fraction": {
+            "value": 0.00492703006112012,
+            "ci95": [
+              0.0032097130151034657,
+              0.006945439508000195
+            ]
+          },
+          "counts_ci95": {
+            "tp": [
+              6.0,
+              22.0
+            ],
+            "fp": [
+              42.0,
+              94.0
+            ],
+            "fn": [
+              335.0,
+              445.0
+            ],
+            "tn": [
+              15125.95,
+              15975.025
+            ],
+            "warning_positions": [
+              40.0,
+              77.0
+            ]
+          },
+          "target_point_pass": false,
+          "target_lower_ci_pass": false
+        },
+        "fpr_0.01": {
+          "threshold": 0.12565366419034513,
+          "tp": 19,
+          "fp": 125,
+          "fn": 385,
+          "tn": 15505,
+          "warnings": 144,
+          "warning_positions": 100,
+          "positions": 1600,
+          "candidates": 16034,
+          "warning_games": 40,
+          "positive_games": 48,
+          "precision": {
+            "value": 0.13194444444444445,
+            "ci95": [
+              0.07257772323515663,
+              0.19526742788461537
+            ]
+          },
+          "recall": {
+            "value": 0.04702970297029703,
+            "ci95": [
+              0.023640196571173284,
+              0.07767051122953013
+            ]
+          },
+          "false_positive_rate": {
+            "value": 0.00799744081893794,
+            "ci95": [
+              0.005831699141092841,
+              0.010301012759957992
+            ]
+          },
+          "warning_position_fraction": {
+            "value": 0.0625,
+            "ci95": [
+              0.049375,
+              0.07625
+            ]
+          },
+          "warning_candidate_fraction": {
+            "value": 0.0089809155544468,
+            "ci95": [
+              0.006640681740815854,
+              0.011427193255003588
+            ]
+          },
+          "counts_ci95": {
+            "tp": [
+              9.0,
+              31.0
+            ],
+            "fp": [
+              91.0,
+              160.02499999999986
+            ],
+            "fn": [
+              328.975,
+              439.0
+            ],
+            "tn": [
+              15066.975,
+              15906.125
+            ],
+            "warning_positions": [
+              79.0,
+              122.0
+            ]
+          },
+          "target_point_pass": false,
+          "target_lower_ci_pass": false
+        },
+        "fpr_0.02": {
+          "threshold": 0.0981766211368038,
+          "tp": 52,
+          "fp": 325,
+          "fn": 352,
+          "tn": 15305,
+          "warnings": 377,
+          "warning_positions": 234,
+          "positions": 1600,
+          "candidates": 16034,
+          "warning_games": 50,
+          "positive_games": 48,
+          "precision": {
+            "value": 0.13793103448275862,
+            "ci95": [
+              0.09024132600480934,
+              0.18481226925105484
+            ]
+          },
+          "recall": {
+            "value": 0.12871287128712872,
+            "ci95": [
+              0.08293159557661926,
+              0.18090946860285678
+            ]
+          },
+          "false_positive_rate": {
+            "value": 0.020793346129238645,
+            "ci95": [
+              0.01710092275029321,
+              0.024664422068809335
+            ]
+          },
+          "warning_position_fraction": {
+            "value": 0.14625,
+            "ci95": [
+              0.126875,
+              0.165
+            ]
+          },
+          "warning_candidate_fraction": {
+            "value": 0.02351253586129475,
+            "ci95": [
+              0.0195810290458007,
+              0.02759360765664235
+            ]
+          },
+          "counts_ci95": {
+            "tp": [
+              33.0,
+              72.0
+            ],
+            "fp": [
+              269.0,
+              385.0
+            ],
+            "fn": [
+              297.0,
+              407.0
+            ],
+            "tn": [
+              14861.95,
+              15708.025
+            ],
+            "warning_positions": [
+              203.0,
+              264.0
+            ]
+          },
+          "target_point_pass": false,
+          "target_lower_ci_pass": false
+        },
+        "precision_goal": {
+          "threshold": 0.17421193791485703,
+          "tp": 7,
+          "fp": 42,
+          "fn": 397,
+          "tn": 15588,
+          "warnings": 49,
+          "warning_positions": 40,
+          "positions": 1600,
+          "candidates": 16034,
+          "warning_games": 23,
+          "positive_games": 48,
+          "precision": {
+            "value": 0.14285714285714285,
+            "ci95": [
+              0.05,
+              0.2564285714285713
+            ]
+          },
+          "recall": {
+            "value": 0.017326732673267328,
+            "ci95": [
+              0.005154639175257732,
+              0.03325021312872974
+            ]
+          },
+          "false_positive_rate": {
+            "value": 0.002687140115163148,
+            "ci95": [
+              0.0016107475029944977,
+              0.0038782333027590895
+            ]
+          },
+          "warning_position_fraction": {
+            "value": 0.025,
+            "ci95": [
+              0.01625,
+              0.03376562499999992
+            ]
+          },
+          "warning_candidate_fraction": {
+            "value": 0.0030560059872770363,
+            "ci95": [
+              0.0019593536385839245,
+              0.0042744708403612
+            ]
+          },
+          "counts_ci95": {
+            "tp": [
+              2.0,
+              13.0
+            ],
+            "fp": [
+              25.0,
+              60.0
+            ],
+            "fn": [
+              339.975,
+              451.02499999999986
+            ],
+            "tn": [
+              15149.975,
+              16001.0
+            ],
+            "warning_positions": [
+              26.0,
+              54.024999999999864
+            ]
+          },
+          "target_point_pass": false,
+          "target_lower_ci_pass": false,
+          "development_selection": {
+            "threshold": 0.17421193791485703,
+            "development_target_met": false,
+            "development_precision": 0.16346153846153846,
+            "development_warnings": 104
+          }
+        }
+      },
+      "all_seed_warning_policies": {
+        "2026122001": {
+          "warnings": {
+            "fpr_0.005": {
+              "threshold": 0.15141019303854317,
+              "tp": 13,
+              "fp": 66,
+              "fn": 391,
+              "tn": 15564,
+              "warnings": 79,
+              "warning_positions": 58,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 28,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.16455696202531644,
+                "ci95": [
+                  0.08333333333333333,
+                  0.25
+                ]
+              },
+              "recall": {
+                "value": 0.03217821782178218,
+                "ci95": [
+                  0.013664493706440482,
+                  0.05543045932768795
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.004222648752399232,
+                "ci95": [
+                  0.002657169043070944,
+                  0.006046903465562346
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.03625,
+                "ci95": [
+                  0.025,
+                  0.048125
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.00492703006112012,
+                "ci95": [
+                  0.0032097130151034657,
+                  0.006945439508000195
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  6.0,
+                  22.0
+                ],
+                "fp": [
+                  42.0,
+                  94.0
+                ],
+                "fn": [
+                  335.0,
+                  445.0
+                ],
+                "tn": [
+                  15125.95,
+                  15975.025
+                ],
+                "warning_positions": [
+                  40.0,
+                  77.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.01": {
+              "threshold": 0.12565366419034513,
+              "tp": 19,
+              "fp": 125,
+              "fn": 385,
+              "tn": 15505,
+              "warnings": 144,
+              "warning_positions": 100,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 40,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.13194444444444445,
+                "ci95": [
+                  0.07257772323515663,
+                  0.19526742788461537
+                ]
+              },
+              "recall": {
+                "value": 0.04702970297029703,
+                "ci95": [
+                  0.023640196571173284,
+                  0.07767051122953013
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.00799744081893794,
+                "ci95": [
+                  0.005831699141092841,
+                  0.010301012759957992
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.0625,
+                "ci95": [
+                  0.049375,
+                  0.07625
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.0089809155544468,
+                "ci95": [
+                  0.006640681740815854,
+                  0.011427193255003588
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  9.0,
+                  31.0
+                ],
+                "fp": [
+                  91.0,
+                  160.02499999999986
+                ],
+                "fn": [
+                  328.975,
+                  439.0
+                ],
+                "tn": [
+                  15066.975,
+                  15906.125
+                ],
+                "warning_positions": [
+                  79.0,
+                  122.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.02": {
+              "threshold": 0.0981766211368038,
+              "tp": 52,
+              "fp": 325,
+              "fn": 352,
+              "tn": 15305,
+              "warnings": 377,
+              "warning_positions": 234,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 50,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.13793103448275862,
+                "ci95": [
+                  0.09024132600480934,
+                  0.18481226925105484
+                ]
+              },
+              "recall": {
+                "value": 0.12871287128712872,
+                "ci95": [
+                  0.08293159557661926,
+                  0.18090946860285678
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.020793346129238645,
+                "ci95": [
+                  0.01710092275029321,
+                  0.024664422068809335
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.14625,
+                "ci95": [
+                  0.126875,
+                  0.165
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.02351253586129475,
+                "ci95": [
+                  0.0195810290458007,
+                  0.02759360765664235
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  33.0,
+                  72.0
+                ],
+                "fp": [
+                  269.0,
+                  385.0
+                ],
+                "fn": [
+                  297.0,
+                  407.0
+                ],
+                "tn": [
+                  14861.95,
+                  15708.025
+                ],
+                "warning_positions": [
+                  203.0,
+                  264.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "precision_goal": {
+              "threshold": 0.17421193791485703,
+              "tp": 7,
+              "fp": 42,
+              "fn": 397,
+              "tn": 15588,
+              "warnings": 49,
+              "warning_positions": 40,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 23,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.14285714285714285,
+                "ci95": [
+                  0.05,
+                  0.2564285714285713
+                ]
+              },
+              "recall": {
+                "value": 0.017326732673267328,
+                "ci95": [
+                  0.005154639175257732,
+                  0.03325021312872974
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.002687140115163148,
+                "ci95": [
+                  0.0016107475029944977,
+                  0.0038782333027590895
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.025,
+                "ci95": [
+                  0.01625,
+                  0.03376562499999992
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.0030560059872770363,
+                "ci95": [
+                  0.0019593536385839245,
+                  0.0042744708403612
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  2.0,
+                  13.0
+                ],
+                "fp": [
+                  25.0,
+                  60.0
+                ],
+                "fn": [
+                  339.975,
+                  451.02499999999986
+                ],
+                "tn": [
+                  15149.975,
+                  16001.0
+                ],
+                "warning_positions": [
+                  26.0,
+                  54.024999999999864
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false,
+              "development_selection": {
+                "threshold": 0.17421193791485703,
+                "development_target_met": false,
+                "development_precision": 0.16346153846153846,
+                "development_warnings": 104
+              }
+            }
+          }
+        },
+        "2026122002": {
+          "warnings": {
+            "fpr_0.005": {
+              "threshold": 0.171232046507301,
+              "tp": 14,
+              "fp": 80,
+              "fn": 390,
+              "tn": 15550,
+              "warnings": 94,
+              "warning_positions": 77,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 33,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.14893617021276595,
+                "ci95": [
+                  0.047045143638850886,
+                  0.2755102040816326
+                ]
+              },
+              "recall": {
+                "value": 0.034653465346534656,
+                "ci95": [
+                  0.010599280512415548,
+                  0.06357195203413903
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.005118362124120281,
+                "ci95": [
+                  0.003484649421806406,
+                  0.0069480620077198895
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.048125,
+                "ci95": [
+                  0.035625,
+                  0.061875
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.005862542098041662,
+                "ci95": [
+                  0.004218861811348187,
+                  0.007651285317797913
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  4.0,
+                  25.0
+                ],
+                "fp": [
+                  55.0,
+                  109.0
+                ],
+                "fn": [
+                  335.0,
+                  444.0
+                ],
+                "tn": [
+                  15108.95,
+                  15957.099999999999
+                ],
+                "warning_positions": [
+                  57.0,
+                  99.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.01": {
+              "threshold": 0.13934492130635265,
+              "tp": 27,
+              "fp": 158,
+              "fn": 377,
+              "tn": 15472,
+              "warnings": 185,
+              "warning_positions": 136,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 42,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.14594594594594595,
+                "ci95": [
+                  0.08196130201765447,
+                  0.22223731884057962
+                ]
+              },
+              "recall": {
+                "value": 0.06683168316831684,
+                "ci95": [
+                  0.03755488040462225,
+                  0.09973063508570863
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.010108765195137556,
+                "ci95": [
+                  0.007453107558308774,
+                  0.012937187429479996
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.085,
+                "ci95": [
+                  0.0675,
+                  0.103125
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.011537981788699015,
+                "ci95": [
+                  0.008839061636940095,
+                  0.014252162532403023
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  15.0,
+                  40.0
+                ],
+                "fp": [
+                  117.0,
+                  201.02499999999986
+                ],
+                "fn": [
+                  321.975,
+                  431.0
+                ],
+                "tn": [
+                  15034.975,
+                  15876.05
+                ],
+                "warning_positions": [
+                  108.0,
+                  165.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.02": {
+              "threshold": 0.1098551547776332,
+              "tp": 49,
+              "fp": 311,
+              "fn": 355,
+              "tn": 15319,
+              "warnings": 360,
+              "warning_positions": 224,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 48,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.1361111111111111,
+                "ci95": [
+                  0.09002319830840207,
+                  0.1880392156862745
+                ]
+              },
+              "recall": {
+                "value": 0.12128712871287128,
+                "ci95": [
+                  0.07777397260273973,
+                  0.17007308328736898
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.019897632757517596,
+                "ci95": [
+                  0.015668469652167945,
+                  0.0239885733111503
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.14,
+                "ci95": [
+                  0.1175,
+                  0.1618906249999999
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.022452288886117,
+                "ci95": [
+                  0.018295605644163566,
+                  0.02653602989594339
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  31.0,
+                  68.0
+                ],
+                "fp": [
+                  247.0,
+                  374.0
+                ],
+                "fn": [
+                  300.0,
+                  411.02499999999986
+                ],
+                "tn": [
+                  14878.975,
+                  15729.0
+                ],
+                "warning_positions": [
+                  188.0,
+                  259.02499999999986
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "precision_goal": {
+              "threshold": 0.17605786893027914,
+              "tp": 14,
+              "fp": 76,
+              "fn": 390,
+              "tn": 15554,
+              "warnings": 90,
+              "warning_positions": 75,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 32,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.15555555555555556,
+                "ci95": [
+                  0.04878048780487805,
+                  0.2857142857142857
+                ]
+              },
+              "recall": {
+                "value": 0.034653465346534656,
+                "ci95": [
+                  0.010599280512415548,
+                  0.06357195203413903
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.004862444017914268,
+                "ci95": [
+                  0.0033197816711743157,
+                  0.006585841013334972
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.046875,
+                "ci95": [
+                  0.034375,
+                  0.060625
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.00561307222152925,
+                "ci95": [
+                  0.004049572728621318,
+                  0.007316629040723086
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  4.0,
+                  25.0
+                ],
+                "fp": [
+                  52.0,
+                  103.0
+                ],
+                "fn": [
+                  335.0,
+                  444.0
+                ],
+                "tn": [
+                  15114.95,
+                  15961.099999999999
+                ],
+                "warning_positions": [
+                  55.0,
+                  97.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false,
+              "development_selection": {
+                "threshold": 0.17605786893027914,
+                "development_target_met": false,
+                "development_precision": 0.11409395973154363,
+                "development_warnings": 149
+              }
+            }
+          }
+        },
+        "2026122003": {
+          "warnings": {
+            "fpr_0.005": {
+              "threshold": 0.15861331498615822,
+              "tp": 9,
+              "fp": 77,
+              "fn": 395,
+              "tn": 15553,
+              "warnings": 86,
+              "warning_positions": 71,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 32,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.10465116279069768,
+                "ci95": [
+                  0.045454545454545456,
+                  0.1839156079854809
+                ]
+              },
+              "recall": {
+                "value": 0.022277227722772276,
+                "ci95": [
+                  0.009366589694458548,
+                  0.038743270880838745
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.004926423544465771,
+                "ci95": [
+                  0.003140724819902903,
+                  0.007046082446415522
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.044375,
+                "ci95": [
+                  0.031875,
+                  0.0575
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.005363602345016839,
+                "ci95": [
+                  0.003571322405299813,
+                  0.007469714622003517
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  4.0,
+                  16.0
+                ],
+                "fp": [
+                  49.0,
+                  111.0
+                ],
+                "fn": [
+                  338.0,
+                  449.02499999999986
+                ],
+                "tn": [
+                  15122.975,
+                  15956.0
+                ],
+                "warning_positions": [
+                  51.0,
+                  92.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.01": {
+              "threshold": 0.12936209188772388,
+              "tp": 21,
+              "fp": 141,
+              "fn": 383,
+              "tn": 15489,
+              "warnings": 162,
+              "warning_positions": 128,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 44,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.12962962962962962,
+                "ci95": [
+                  0.07006210191082803,
+                  0.19875776397515527
+                ]
+              },
+              "recall": {
+                "value": 0.05198019801980198,
+                "ci95": [
+                  0.027091931833311145,
+                  0.0800916720357246
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.009021113243761996,
+                "ci95": [
+                  0.006787986156517672,
+                  0.011542387724977631
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.08,
+                "ci95": [
+                  0.065,
+                  0.095625
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.01010352999875265,
+                "ci95": [
+                  0.0077342882051454395,
+                  0.012704610098921426
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  10.0,
+                  33.0
+                ],
+                "fp": [
+                  106.0,
+                  181.02499999999986
+                ],
+                "fn": [
+                  329.0,
+                  436.02499999999986
+                ],
+                "tn": [
+                  15057.95,
+                  15883.074999999999
+                ],
+                "warning_positions": [
+                  104.0,
+                  153.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.02": {
+              "threshold": 0.10442329631569425,
+              "tp": 41,
+              "fp": 289,
+              "fn": 363,
+              "tn": 15341,
+              "warnings": 330,
+              "warning_positions": 228,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 48,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.12424242424242424,
+                "ci95": [
+                  0.08281920291526361,
+                  0.1723133802816901
+                ]
+              },
+              "recall": {
+                "value": 0.10148514851485149,
+                "ci95": [
+                  0.06418698034769464,
+                  0.14321019228947618
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.018490083173384516,
+                "ci95": [
+                  0.01464632185644044,
+                  0.02258598089959631
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.1425,
+                "ci95": [
+                  0.120625,
+                  0.16375
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.020581264812273917,
+                "ci95": [
+                  0.016657119101651147,
+                  0.024875137039536754
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  25.0,
+                  58.0
+                ],
+                "fp": [
+                  229.0,
+                  354.0
+                ],
+                "fn": [
+                  308.0,
+                  417.0
+                ],
+                "tn": [
+                  14908.975,
+                  15746.074999999999
+                ],
+                "warning_positions": [
+                  193.0,
+                  262.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "precision_goal": {
+              "threshold": 0.18247834509806848,
+              "tp": 6,
+              "fp": 43,
+              "fn": 398,
+              "tn": 15587,
+              "warnings": 49,
+              "warning_positions": 41,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 26,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.12244897959183673,
+                "ci95": [
+                  0.04345513413506013,
+                  0.23915217391304336
+                ]
+              },
+              "recall": {
+                "value": 0.01485148514851485,
+                "ci95": [
+                  0.0049748157475649046,
+                  0.027777777777777776
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.0027511196417146513,
+                "ci95": [
+                  0.0016431594875224416,
+                  0.004021749384801374
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.025625,
+                "ci95": [
+                  0.0175,
+                  0.035
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.0030560059872770363,
+                "ci95": [
+                  0.0019826333774935682,
+                  0.0043143317236430745
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  2.0,
+                  11.0
+                ],
+                "fp": [
+                  26.0,
+                  63.0
+                ],
+                "fn": [
+                  341.0,
+                  452.02499999999986
+                ],
+                "tn": [
+                  15149.975,
+                  15996.025
+                ],
+                "warning_positions": [
+                  28.0,
+                  56.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false,
+              "development_selection": {
+                "threshold": 0.18247834509806848,
+                "development_target_met": false,
+                "development_precision": 0.16,
+                "development_warnings": 100
+              }
+            }
+          }
+        }
+      }
+    },
+    "P": {
+      "tenpai_AP": {
+        "value": 0.27642446979945623,
+        "ci95": [
+          0.225031145044362,
+          0.3432040818962515
+        ],
+        "seed_values": [
+          0.2583743103767666,
+          0.3032678746237647,
+          0.2676312243978374
+        ]
+      },
+      "legal_ron_AP": {
+        "value": 0.08143347820492058,
+        "ci95": [
+          0.06804445975298395,
+          0.10081742514149247
+        ],
+        "seed_values": [
+          0.07898256636305276,
+          0.07887836329448276,
+          0.08643950495722623
+        ]
+      },
+      "shanten_MAE_nonriichi": {
+        "value": 0.857925925925926,
+        "ci95": [
+          0.8286579378133861,
+          0.8899217122719101
+        ],
+        "seed_values": [
+          0.86,
+          0.8491111111111111,
+          0.8646666666666667
+        ]
+      },
+      "shanten_exact_nonriichi": {
+        "value": 0.3579259259259259,
+        "ci95": [
+          0.3445401250003461,
+          0.3706945149895061
+        ],
+        "seed_values": [
+          0.35644444444444445,
+          0.3611111111111111,
+          0.3562222222222222
+        ]
+      },
+      "tenpai_Brier_nonriichi": {
+        "value": 0.11125188944084012,
+        "ci95": [
+          0.09863638524504674,
+          0.12429653263616403
+        ],
+        "seed_values": [
+          0.11089661865762328,
+          0.10773570089091074,
+          0.1151233487739863
+        ]
+      },
+      "legal_ron_Brier": {
+        "value": 0.02389028529554385,
+        "ci95": [
+          0.020667902152825438,
+          0.02706020611447805
+        ],
+        "seed_values": [
+          0.023932841105292542,
+          0.023940368579938247,
+          0.023797646201400766
+        ]
+      },
+      "legal_ron_Brier_raw": {
+        "value": 0.02615961494666774,
+        "ci95": [
+          0.02260140762618064,
+          0.029663932653359825
+        ],
+        "seed_values": [
+          0.026152736161790865,
+          0.026377160640353062,
+          0.02594894803785928
+        ]
+      },
+      "legal_ron_NLL": {
+        "value": 0.10609984912996336,
+        "ci95": [
+          0.09381711224367305,
+          0.11884738209510334
+        ],
+        "seed_values": [
+          0.107704558043268,
+          0.10612548280019012,
+          0.10446950654643195
+        ]
+      },
+      "hand_matches": {
+        "value": 4.852986111111111,
+        "ci95": [
+          4.776583333333333,
+          4.923555555555556
+        ],
+        "seed_values": [
+          4.811875,
+          4.872083333333333,
+          4.875
+        ]
+      },
+      "hand_match_fraction": {
+        "value": 0.3952747799723975,
+        "ci95": [
+          0.39053450217768865,
+          0.3998127544013802
+        ],
+        "seed_values": [
+          0.3919262879250662,
+          0.39683024502816805,
+          0.39706780696395844
+        ]
+      },
+      "hand_NLL": {
+        "value": 0.7558329943504208,
+        "ci95": [
+          0.7507611944864387,
+          0.760907668881167
+        ],
+        "seed_values": [
+          0.756604287928226,
+          0.7559606180237789,
+          0.7549340770992579
+        ]
+      },
+      "representative_warning_policies": {
+        "fpr_0.005": {
+          "threshold": 0.15065226375876575,
+          "tp": 11,
+          "fp": 85,
+          "fn": 393,
+          "tn": 15545,
+          "warnings": 96,
+          "warning_positions": 76,
+          "positions": 1600,
+          "candidates": 16034,
+          "warning_games": 35,
+          "positive_games": 48,
+          "precision": {
+            "value": 0.11458333333333333,
+            "ci95": [
+              0.043006912442396315,
+              0.1973792654713707
+            ]
+          },
+          "recall": {
+            "value": 0.027227722772277228,
+            "ci95": [
+              0.009301248923341946,
+              0.05422096239944671
+            ]
+          },
+          "false_positive_rate": {
+            "value": 0.005438259756877799,
+            "ci95": [
+              0.00385039955306048,
+              0.00733500232020371
+            ]
+          },
+          "warning_position_fraction": {
+            "value": 0.0475,
+            "ci95": [
+              0.03625,
+              0.059375
+            ]
+          },
+          "warning_candidate_fraction": {
+            "value": 0.005987277036297867,
+            "ci95": [
+              0.004325066102066414,
+              0.008110426481374989
+            ]
+          },
+          "counts_ci95": {
+            "tp": [
+              4.0,
+              22.0
+            ],
+            "fp": [
+              60.0,
+              114.02499999999986
+            ],
+            "fn": [
+              335.0,
+              447.0
+            ],
+            "tn": [
+              15109.0,
+              15955.025
+            ],
+            "warning_positions": [
+              58.0,
+              95.0
+            ]
+          },
+          "target_point_pass": false,
+          "target_lower_ci_pass": false
+        },
+        "fpr_0.01": {
+          "threshold": 0.1243262579424661,
+          "tp": 20,
+          "fp": 156,
+          "fn": 384,
+          "tn": 15474,
+          "warnings": 176,
+          "warning_positions": 120,
+          "positions": 1600,
+          "candidates": 16034,
+          "warning_games": 43,
+          "positive_games": 48,
+          "precision": {
+            "value": 0.11363636363636363,
+            "ci95": [
+              0.06249190414507772,
+              0.1694915254237288
+            ]
+          },
+          "recall": {
+            "value": 0.04950495049504951,
+            "ci95": [
+              0.02550902305366591,
+              0.08080808080808081
+            ]
+          },
+          "false_positive_rate": {
+            "value": 0.009980806142034549,
+            "ci95": [
+              0.007473133723494284,
+              0.012738816630957538
+            ]
+          },
+          "warning_position_fraction": {
+            "value": 0.075,
+            "ci95": [
+              0.060625,
+              0.09
+            ]
+          },
+          "warning_candidate_fraction": {
+            "value": 0.01097667456654609,
+            "ci95": [
+              0.00838446198067709,
+              0.013775820949124136
+            ]
+          },
+          "counts_ci95": {
+            "tp": [
+              10.0,
+              32.0
+            ],
+            "fp": [
+              117.0,
+              198.0
+            ],
+            "fn": [
+              327.975,
+              439.0
+            ],
+            "tn": [
+              15038.975,
+              15880.025
+            ],
+            "warning_positions": [
+              97.0,
+              144.0
+            ]
+          },
+          "target_point_pass": false,
+          "target_lower_ci_pass": false
+        },
+        "fpr_0.02": {
+          "threshold": 0.09886399228175571,
+          "tp": 44,
+          "fp": 334,
+          "fn": 360,
+          "tn": 15296,
+          "warnings": 378,
+          "warning_positions": 240,
+          "positions": 1600,
+          "candidates": 16034,
+          "warning_games": 50,
+          "positive_games": 48,
+          "precision": {
+            "value": 0.1164021164021164,
+            "ci95": [
+              0.07799349297630814,
+              0.15609072826814757
+            ]
+          },
+          "recall": {
+            "value": 0.10891089108910891,
+            "ci95": [
+              0.0718221787648378,
+              0.15405444688874922
+            ]
+          },
+          "false_positive_rate": {
+            "value": 0.021369161868202174,
+            "ci95": [
+              0.01743068224204759,
+              0.025556479219899814
+            ]
+          },
+          "warning_position_fraction": {
+            "value": 0.15,
+            "ci95": [
+              0.130609375,
+              0.170625
+            ]
+          },
+          "warning_candidate_fraction": {
+            "value": 0.02357490333042285,
+            "ci95": [
+              0.01946516187560866,
+              0.028001502366585208
+            ]
+          },
+          "counts_ci95": {
+            "tp": [
+              29.0,
+              62.0
+            ],
+            "fp": [
+              274.0,
+              397.02499999999986
+            ],
+            "fn": [
+              304.975,
+              414.0
+            ],
+            "tn": [
+              14844.85,
+              15705.05
+            ],
+            "warning_positions": [
+              208.975,
+              273.0
+            ]
+          },
+          "target_point_pass": false,
+          "target_lower_ci_pass": false
+        },
+        "precision_goal": {
+          "threshold": 0.1751350709634986,
+          "tp": 7,
+          "fp": 44,
+          "fn": 397,
+          "tn": 15586,
+          "warnings": 51,
+          "warning_positions": 43,
+          "positions": 1600,
+          "candidates": 16034,
+          "warning_games": 28,
+          "positive_games": 48,
+          "precision": {
+            "value": 0.13725490196078433,
+            "ci95": [
+              0.03389830508474576,
+              0.2539749798224374
+            ]
+          },
+          "recall": {
+            "value": 0.017326732673267328,
+            "ci95": [
+              0.002879436153901728,
+              0.039158103000236234
+            ]
+          },
+          "false_positive_rate": {
+            "value": 0.0028150991682661546,
+            "ci95": [
+              0.0018147588285508734,
+              0.00398382265660053
+            ]
+          },
+          "warning_position_fraction": {
+            "value": 0.026875,
+            "ci95": [
+              0.019375,
+              0.035
+            ]
+          },
+          "warning_candidate_fraction": {
+            "value": 0.0031807409255332417,
+            "ci95": [
+              0.002080341129262792,
+              0.004527472734794754
+            ]
+          },
+          "counts_ci95": {
+            "tp": [
+              1.0,
+              15.0
+            ],
+            "fp": [
+              28.975,
+              63.0
+            ],
+            "fn": [
+              339.975,
+              452.0
+            ],
+            "tn": [
+              15149.0,
+              15995.0
+            ],
+            "warning_positions": [
+              31.0,
+              56.0
+            ]
+          },
+          "target_point_pass": false,
+          "target_lower_ci_pass": false,
+          "development_selection": {
+            "threshold": 0.1751350709634986,
+            "development_target_met": false,
+            "development_precision": 0.14285714285714285,
+            "development_warnings": 105
+          }
+        }
+      },
+      "all_seed_warning_policies": {
+        "2026122001": {
+          "warnings": {
+            "fpr_0.005": {
+              "threshold": 0.15065226375876575,
+              "tp": 11,
+              "fp": 85,
+              "fn": 393,
+              "tn": 15545,
+              "warnings": 96,
+              "warning_positions": 76,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 35,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.11458333333333333,
+                "ci95": [
+                  0.043006912442396315,
+                  0.1973792654713707
+                ]
+              },
+              "recall": {
+                "value": 0.027227722772277228,
+                "ci95": [
+                  0.009301248923341946,
+                  0.05422096239944671
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.005438259756877799,
+                "ci95": [
+                  0.00385039955306048,
+                  0.00733500232020371
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.0475,
+                "ci95": [
+                  0.03625,
+                  0.059375
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.005987277036297867,
+                "ci95": [
+                  0.004325066102066414,
+                  0.008110426481374989
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  4.0,
+                  22.0
+                ],
+                "fp": [
+                  60.0,
+                  114.02499999999986
+                ],
+                "fn": [
+                  335.0,
+                  447.0
+                ],
+                "tn": [
+                  15109.0,
+                  15955.025
+                ],
+                "warning_positions": [
+                  58.0,
+                  95.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.01": {
+              "threshold": 0.1243262579424661,
+              "tp": 20,
+              "fp": 156,
+              "fn": 384,
+              "tn": 15474,
+              "warnings": 176,
+              "warning_positions": 120,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 43,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.11363636363636363,
+                "ci95": [
+                  0.06249190414507772,
+                  0.1694915254237288
+                ]
+              },
+              "recall": {
+                "value": 0.04950495049504951,
+                "ci95": [
+                  0.02550902305366591,
+                  0.08080808080808081
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.009980806142034549,
+                "ci95": [
+                  0.007473133723494284,
+                  0.012738816630957538
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.075,
+                "ci95": [
+                  0.060625,
+                  0.09
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.01097667456654609,
+                "ci95": [
+                  0.00838446198067709,
+                  0.013775820949124136
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  10.0,
+                  32.0
+                ],
+                "fp": [
+                  117.0,
+                  198.0
+                ],
+                "fn": [
+                  327.975,
+                  439.0
+                ],
+                "tn": [
+                  15038.975,
+                  15880.025
+                ],
+                "warning_positions": [
+                  97.0,
+                  144.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.02": {
+              "threshold": 0.09886399228175571,
+              "tp": 44,
+              "fp": 334,
+              "fn": 360,
+              "tn": 15296,
+              "warnings": 378,
+              "warning_positions": 240,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 50,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.1164021164021164,
+                "ci95": [
+                  0.07799349297630814,
+                  0.15609072826814757
+                ]
+              },
+              "recall": {
+                "value": 0.10891089108910891,
+                "ci95": [
+                  0.0718221787648378,
+                  0.15405444688874922
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.021369161868202174,
+                "ci95": [
+                  0.01743068224204759,
+                  0.025556479219899814
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.15,
+                "ci95": [
+                  0.130609375,
+                  0.170625
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.02357490333042285,
+                "ci95": [
+                  0.01946516187560866,
+                  0.028001502366585208
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  29.0,
+                  62.0
+                ],
+                "fp": [
+                  274.0,
+                  397.02499999999986
+                ],
+                "fn": [
+                  304.975,
+                  414.0
+                ],
+                "tn": [
+                  14844.85,
+                  15705.05
+                ],
+                "warning_positions": [
+                  208.975,
+                  273.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "precision_goal": {
+              "threshold": 0.1751350709634986,
+              "tp": 7,
+              "fp": 44,
+              "fn": 397,
+              "tn": 15586,
+              "warnings": 51,
+              "warning_positions": 43,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 28,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.13725490196078433,
+                "ci95": [
+                  0.03389830508474576,
+                  0.2539749798224374
+                ]
+              },
+              "recall": {
+                "value": 0.017326732673267328,
+                "ci95": [
+                  0.002879436153901728,
+                  0.039158103000236234
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.0028150991682661546,
+                "ci95": [
+                  0.0018147588285508734,
+                  0.00398382265660053
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.026875,
+                "ci95": [
+                  0.019375,
+                  0.035
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.0031807409255332417,
+                "ci95": [
+                  0.002080341129262792,
+                  0.004527472734794754
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  1.0,
+                  15.0
+                ],
+                "fp": [
+                  28.975,
+                  63.0
+                ],
+                "fn": [
+                  339.975,
+                  452.0
+                ],
+                "tn": [
+                  15149.0,
+                  15995.0
+                ],
+                "warning_positions": [
+                  31.0,
+                  56.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false,
+              "development_selection": {
+                "threshold": 0.1751350709634986,
+                "development_target_met": false,
+                "development_precision": 0.14285714285714285,
+                "development_warnings": 105
+              }
+            }
+          }
+        },
+        "2026122002": {
+          "warnings": {
+            "fpr_0.005": {
+              "threshold": 0.17661228727707312,
+              "tp": 10,
+              "fp": 79,
+              "fn": 394,
+              "tn": 15551,
+              "warnings": 89,
+              "warning_positions": 75,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 32,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.11235955056179775,
+                "ci95": [
+                  0.037037037037037035,
+                  0.21686746987951808
+                ]
+              },
+              "recall": {
+                "value": 0.024752475247524754,
+                "ci95": [
+                  0.007633587786259542,
+                  0.04616995073891617
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.005054382597568778,
+                "ci95": [
+                  0.003479168555018178,
+                  0.006764665046743368
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.046875,
+                "ci95": [
+                  0.03375,
+                  0.06125
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.0055507047524011475,
+                "ci95": [
+                  0.003945025158760799,
+                  0.007347765960806287
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  3.0,
+                  19.0
+                ],
+                "fp": [
+                  55.0,
+                  106.0
+                ],
+                "fn": [
+                  337.0,
+                  449.0
+                ],
+                "tn": [
+                  15116.9,
+                  15960.0
+                ],
+                "warning_positions": [
+                  54.0,
+                  98.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.01": {
+              "threshold": 0.14336952401395514,
+              "tp": 18,
+              "fp": 174,
+              "fn": 386,
+              "tn": 15456,
+              "warnings": 192,
+              "warning_positions": 139,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 43,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.09375,
+                "ci95": [
+                  0.04807587336244542,
+                  0.15265014530190496
+                ]
+              },
+              "recall": {
+                "value": 0.04455445544554455,
+                "ci95": [
+                  0.022828455790784557,
+                  0.0704624111732301
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.011132437619961612,
+                "ci95": [
+                  0.008406030839288363,
+                  0.013775560745392053
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.086875,
+                "ci95": [
+                  0.06875,
+                  0.105
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.011974554072595733,
+                "ci95": [
+                  0.009251790625606767,
+                  0.01462164014566736
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  9.0,
+                  28.0
+                ],
+                "fp": [
+                  132.975,
+                  215.0
+                ],
+                "fn": [
+                  329.0,
+                  442.02499999999986
+                ],
+                "tn": [
+                  15015.975,
+                  15868.05
+                ],
+                "warning_positions": [
+                  110.0,
+                  168.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.02": {
+              "threshold": 0.11286348234054361,
+              "tp": 36,
+              "fp": 346,
+              "fn": 368,
+              "tn": 15284,
+              "warnings": 382,
+              "warning_positions": 241,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 48,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.09424083769633508,
+                "ci95": [
+                  0.061068702290076333,
+                  0.13408242136680185
+                ]
+              },
+              "recall": {
+                "value": 0.0891089108910891,
+                "ci95": [
+                  0.05633622708115702,
+                  0.12717471381616224
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.02213691618682022,
+                "ci95": [
+                  0.01760813366768788,
+                  0.026555501453979842
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.150625,
+                "ci95": [
+                  0.128125,
+                  0.173125
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.023824373206935263,
+                "ci95": [
+                  0.0192925249237619,
+                  0.028237188589899317
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  23.0,
+                  50.0
+                ],
+                "fp": [
+                  278.0,
+                  414.0499999999997
+                ],
+                "fn": [
+                  312.0,
+                  424.02499999999986
+                ],
+                "tn": [
+                  14838.0,
+                  15692.025
+                ],
+                "warning_positions": [
+                  205.0,
+                  277.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "precision_goal": {
+              "threshold": 0.15962468653991846,
+              "tp": 16,
+              "fp": 120,
+              "fn": 388,
+              "tn": 15510,
+              "warnings": 136,
+              "warning_positions": 106,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 39,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.11764705882352941,
+                "ci95": [
+                  0.054869733924611974,
+                  0.2015519504876219
+                ]
+              },
+              "recall": {
+                "value": 0.039603960396039604,
+                "ci95": [
+                  0.01808437686344663,
+                  0.06474866738733365
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.007677543186180422,
+                "ci95": [
+                  0.005687534648254086,
+                  0.009887122814240557
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.06625,
+                "ci95": [
+                  0.05125,
+                  0.08189062499999991
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.008481975801421978,
+                "ci95": [
+                  0.0064898587097160405,
+                  0.010619864154083085
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  7.0,
+                  26.0
+                ],
+                "fp": [
+                  89.0,
+                  155.0
+                ],
+                "fn": [
+                  331.0,
+                  444.0
+                ],
+                "tn": [
+                  15073.975,
+                  15919.074999999999
+                ],
+                "warning_positions": [
+                  82.0,
+                  131.02499999999986
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false,
+              "development_selection": {
+                "threshold": 0.15962468653991846,
+                "development_target_met": false,
+                "development_precision": 0.136,
+                "development_warnings": 250
+              }
+            }
+          }
+        },
+        "2026122003": {
+          "warnings": {
+            "fpr_0.005": {
+              "threshold": 0.16320840199306294,
+              "tp": 14,
+              "fp": 85,
+              "fn": 390,
+              "tn": 15545,
+              "warnings": 99,
+              "warning_positions": 81,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 35,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.1414141414141414,
+                "ci95": [
+                  0.06741573033707865,
+                  0.21667168674698792
+                ]
+              },
+              "recall": {
+                "value": 0.034653465346534656,
+                "ci95": [
+                  0.015074432311935617,
+                  0.05583983465630996
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.005438259756877799,
+                "ci95": [
+                  0.0034570259055564526,
+                  0.007834126963313188
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.050625,
+                "ci95": [
+                  0.035625,
+                  0.066875
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.006174379443682175,
+                "ci95": [
+                  0.004027651199265703,
+                  0.008675167792652228
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  6.0,
+                  23.0
+                ],
+                "fp": [
+                  54.0,
+                  123.0
+                ],
+                "fn": [
+                  334.0,
+                  443.0
+                ],
+                "tn": [
+                  15111.975,
+                  15949.05
+                ],
+                "warning_positions": [
+                  57.0,
+                  107.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.01": {
+              "threshold": 0.13449309015090596,
+              "tp": 22,
+              "fp": 160,
+              "fn": 382,
+              "tn": 15470,
+              "warnings": 182,
+              "warning_positions": 138,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 43,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.12087912087912088,
+                "ci95": [
+                  0.06729166666666667,
+                  0.17892221953967477
+                ]
+              },
+              "recall": {
+                "value": 0.054455445544554455,
+                "ci95": [
+                  0.02902279071546021,
+                  0.08333803611738146
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.010236724248240563,
+                "ci95": [
+                  0.007365907382547376,
+                  0.01346198237189347
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.08625,
+                "ci95": [
+                  0.066875,
+                  0.1068906249999999
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.011350879381314707,
+                "ci95": [
+                  0.0083112125489028,
+                  0.01474095037126409
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  11.0,
+                  34.024999999999864
+                ],
+                "fp": [
+                  114.975,
+                  211.0
+                ],
+                "fn": [
+                  328.0,
+                  436.0
+                ],
+                "tn": [
+                  15038.0,
+                  15876.025
+                ],
+                "warning_positions": [
+                  107.0,
+                  171.02499999999986
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "fpr_0.02": {
+              "threshold": 0.10721754776830499,
+              "tp": 40,
+              "fp": 326,
+              "fn": 364,
+              "tn": 15304,
+              "warnings": 366,
+              "warning_positions": 239,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 50,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.1092896174863388,
+                "ci95": [
+                  0.07079285302039245,
+                  0.1485427564855343
+                ]
+              },
+              "recall": {
+                "value": 0.09900990099009901,
+                "ci95": [
+                  0.06284117243155093,
+                  0.1388888888888889
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.020857325655790147,
+                "ci95": [
+                  0.01657449760378043,
+                  0.02552151769964851
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.149375,
+                "ci95": [
+                  0.126875,
+                  0.1725156249999999
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.022826493700885617,
+                "ci95": [
+                  0.01836587628399475,
+                  0.027710116815073533
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  24.0,
+                  57.0
+                ],
+                "fp": [
+                  259.975,
+                  398.0
+                ],
+                "fn": [
+                  311.0,
+                  415.0
+                ],
+                "tn": [
+                  14870.95,
+                  15708.05
+                ],
+                "warning_positions": [
+                  203.0,
+                  276.02499999999986
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false
+            },
+            "precision_goal": {
+              "threshold": 0.10220249884280208,
+              "tp": 46,
+              "fp": 367,
+              "fn": 358,
+              "tn": 15263,
+              "warnings": 413,
+              "warning_positions": 260,
+              "positions": 1600,
+              "candidates": 16034,
+              "warning_games": 50,
+              "positive_games": 48,
+              "precision": {
+                "value": 0.11138014527845036,
+                "ci95": [
+                  0.07622793905541132,
+                  0.146920986180045
+                ]
+              },
+              "recall": {
+                "value": 0.11386138613861387,
+                "ci95": [
+                  0.07620506511251103,
+                  0.15508361568083165
+                ]
+              },
+              "false_positive_rate": {
+                "value": 0.023480486244401792,
+                "ci95": [
+                  0.018786077615029383,
+                  0.028745789690892573
+                ]
+              },
+              "warning_position_fraction": {
+                "value": 0.1625,
+                "ci95": [
+                  0.140625,
+                  0.185
+                ]
+              },
+              "warning_candidate_fraction": {
+                "value": 0.02575776474990645,
+                "ci95": [
+                  0.020759822303554706,
+                  0.031182981031952686
+                ]
+              },
+              "counts_ci95": {
+                "tp": [
+                  29.0,
+                  63.0
+                ],
+                "fp": [
+                  292.975,
+                  450.02499999999986
+                ],
+                "fn": [
+                  304.0,
+                  410.0
+                ],
+                "tn": [
+                  14827.95,
+                  15664.025
+                ],
+                "warning_positions": [
+                  225.0,
+                  296.0
+                ]
+              },
+              "target_point_pass": false,
+              "target_lower_ci_pass": false,
+              "development_selection": {
+                "threshold": 0.10220249884280208,
+                "development_target_met": false,
+                "development_precision": 0.11083743842364532,
+                "development_warnings": 812
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "primary_differences": {
+    "tenpai_AP": {
+      "value": -0.02047539616168942,
+      "ci95": [
+        -0.032024982309121215,
+        -0.007553987270181807
+      ],
+      "simultaneous_ci95": [
+        -0.0333535730090646,
+        -0.005123779648853846
+      ],
+      "confirmed_improvement": false
+    },
+    "legal_ron_AP": {
+      "value": -0.001791960596181627,
+      "ci95": [
+        -0.007079387897077841,
+        0.0035308730698778348
+      ],
+      "simultaneous_ci95": [
+        -0.008212328194527479,
+        0.004335810426046816
+      ],
+      "confirmed_improvement": false
+    }
+  },
+  "secondary_differences": {
+    "shanten_MAE_nonriichi": {
+      "value": 0.007703703703703879,
+      "ci95": [
+        -0.0006716903591354599,
+        0.016469250831113537
+      ],
+      "exploratory": true
+    },
+    "legal_ron_Brier": {
+      "value": 2.3324216618159088e-05,
+      "ci95": [
+        -4.398986182502455e-05,
+        8.957124852790722e-05
+      ],
+      "exploratory": true
+    },
+    "legal_ron_Brier_raw": {
+      "value": 9.81554023407119e-05,
+      "ci95": [
+        -0.0002095116662743734,
+        0.00039468685585387165
+      ],
+      "exploratory": true
+    },
+    "legal_ron_NLL": {
+      "value": -3.5199467489074876e-05,
+      "ci95": [
+        -0.0005707801044842413,
+        0.0004967716681207098
+      ],
+      "exploratory": true
+    },
+    "P_minus_H_hand_matches": {
+      "value": 0.2827777777777776,
+      "ci95": [
+        0.23700694444444442,
+        0.326946180555556
+      ],
+      "exploratory": true
+    },
+    "warning_precision": {
+      "value": -0.018308080808080815,
+      "ci95": [
+        -0.05511883650630017,
+        0.017361137552035732
+      ],
+      "representative_seed": 2026122001,
+      "exploratory": true
+    },
+    "warning_recall": {
+      "value": 0.0024752475247524774,
+      "ci95": [
+        -0.011991128251245159,
+        0.0174151119402985
+      ],
+      "representative_seed": 2026122001,
+      "exploratory": true
+    },
+    "warning_false_positive_rate": {
+      "value": 0.0019833653230966093,
+      "ci95": [
+        0.0007613174625522692,
+        0.0033060801992200652
+      ],
+      "representative_seed": 2026122001,
+      "exploratory": true
+    },
+    "warning_warning_position_fraction": {
+      "value": 0.012499999999999997,
+      "ci95": [
+        0.0037500000000000033,
+        0.020625000000000004
+      ],
+      "representative_seed": 2026122001,
+      "exploratory": true
+    }
+  },
+  "checks": {
+    "ap_ties": true,
+    "ap_zero_positive": true,
+    "paired_game_resampling": true
+  },
+  "warning_threshold_source": "development only; fixed before opening fresh final50",
+  "limitations": [
+    "50 final matches; seed-average uncertainty conditional on these three training seeds",
+    "New-game evaluation, not unseen-player evaluation.",
+    "H128 sampler uses marginal expectations and public-context hypothetical furiten; not exact posterior sampling.",
+    "Current shape shanten/tenpai and legal ron only, not future turns or reduction in actual deal-ins."
+  ],
+  "constant_legal_ron_prior": {
+    "development_probability": 0.025030391820703844,
+    "final_prevalence": 0.025196457527753523,
+    "constant_final_brier": 0.02456162363362469
+  },
+  "production_hashes_unchanged": true,
+  "time_at_analysis_seconds": 1035.3062286376953
+}

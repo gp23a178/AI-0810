@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-20T06:59:17.553453+09:00",
+  "status": "proposal_only_not_executed",
+  "meeting_date": "2026-12-26",
+  "model_name_proposed": "手牌補助型・状況予測モデル",
+  "comparison": [
+    "H: hand only",
+    "D: direct progress and legal ron",
+    "P: D plus auxiliary hand reconstruction"
+  ],
+  "primary_comparison": "P-D",
+  "data_plan": {
+    "weight_update_games": 100,
+    "development_games": 100,
+    "unseen_final_games": 50,
+    "maximum_states_per_game": 32
+  },
+  "primary_endpoints": [
+    "non_riichi_tenpai_average_precision",
+    "legal_ron_union_average_precision"
+  ],
+  "time_limit_seconds_including_preparation_and_report": 3600,
+  "seeds_proposed": 3,
+  "production_changed": false,
+  "new_training": false,
+  "new_evaluation": false,
+  "future_protocol_freeze_required": true
+}

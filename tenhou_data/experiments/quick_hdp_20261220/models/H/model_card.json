@@ -1,0 +1,25 @@
+{
+  "name": "標準手牌モデル",
+  "variant": "H",
+  "usable_serving_outputs": [
+    "count_probabilities"
+  ],
+  "unused_heads_must_not_be_used": true,
+  "parameters": 572699,
+  "training_games": 100,
+  "development_games": 100,
+  "unseen_final_games": 50,
+  "pretrained": false,
+  "feature_dimension": 4070,
+  "epochs": 25,
+  "seeds": [
+    2026122001,
+    2026122002,
+    2026122003
+  ],
+  "representative_seed": 2026122001,
+  "normalization_sha256": "ae422bc41bc09818db84ce9db085e9007ea6d8022094f9fb925b24cb2a089260",
+  "input_source": "public x390 + extra224 + ordered public river4x24x36; never actual opponent hands",
+  "warning_80_percent_and_100_not_verified": true,
+  "deployed": false
+}

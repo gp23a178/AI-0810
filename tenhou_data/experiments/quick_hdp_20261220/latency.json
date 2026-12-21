@@ -1,0 +1,60 @@
+{
+  "models": {
+    "H": {
+      "mean_ms": 4.541039769994768,
+      "median_ms": 4.262502000074164,
+      "p95_ms": 7.224528450012709,
+      "mean_ms_ci95": [
+        4.189329315753298,
+        4.966171167001164
+      ],
+      "public_encoding_mean_ms": 0.11629760999767313,
+      "forward_mean_ms": 1.5189634000080332,
+      "postprocess_mean_ms": 2.9057787599890617,
+      "measured_states": 100,
+      "games": 50,
+      "includes": "public observation count encoding and discard-slot encoding, single-state neural inference, H/P count allocation; D/P calibrated warning",
+      "excludes": "disk/archive replay, private answer generation, GUI rendering, initial TensorFlow load/warmup",
+      "H128_additional_mean_ms": 28.67293408250049,
+      "H128_additional_p95_ms": 44.0440959501302,
+      "with_H128_mean_ms": 33.21397385249526
+    },
+    "D": {
+      "mean_ms": 0.991567779981324,
+      "median_ms": 0.9185930000512599,
+      "p95_ms": 1.3586758000087684,
+      "mean_ms_ci95": [
+        0.9451569142417497,
+        1.045449401979397
+      ],
+      "public_encoding_mean_ms": 0.10513409998566203,
+      "forward_mean_ms": 0.8471626499999729,
+      "postprocess_mean_ms": 0.03927102999568888,
+      "measured_states": 100,
+      "games": 50,
+      "includes": "public observation count encoding and discard-slot encoding, single-state neural inference, H/P count allocation; D/P calibrated warning",
+      "excludes": "disk/archive replay, private answer generation, GUI rendering, initial TensorFlow load/warmup"
+    },
+    "P": {
+      "mean_ms": 4.001440189992991,
+      "median_ms": 3.8438639999185398,
+      "p95_ms": 5.594537500030581,
+      "mean_ms_ci95": [
+        3.811718851247235,
+        4.230659669244517
+      ],
+      "public_encoding_mean_ms": 0.12251986999672226,
+      "forward_mean_ms": 1.2789916400129187,
+      "postprocess_mean_ms": 2.59992867998335,
+      "measured_states": 100,
+      "games": 50,
+      "includes": "public observation count encoding and discard-slot encoding, single-state neural inference, H/P count allocation; D/P calibrated warning",
+      "excludes": "disk/archive replay, private answer generation, GUI rendering, initial TensorFlow load/warmup"
+    }
+  },
+  "tensorflow": "2.21.0",
+  "threads": 2,
+  "device": "CPU",
+  "batch_size": 1,
+  "representative_seed": 2026122001
+}

@@ -1,0 +1,30 @@
+{
+  "training_games": 100,
+  "positions": 3200,
+  "total_pairs": 51200,
+  "positions_with_pairs": 3200,
+  "max_per_position": 16,
+  "mean_possible_pairs": 151.958125,
+  "within_seat_pairs": 34569,
+  "cross_seat_pairs": 16631,
+  "teacher_gains": {
+    "1": 49326,
+    "2": 1874
+  },
+  "training_data_only": true,
+  "synthetic": {
+    "within_seat_swap": true,
+    "cross_seat_shared_supply": true,
+    "positive_teacher_gain": true,
+    "correct_hand_has_no_pairs": true
+  },
+  "score_delta_verified": true,
+  "pairs_sha256": "0da08a74a5863318fa55250472d70e64e9be0f40dbc53f0086bf8cff6330eb1b",
+  "generator": "fixed prior CNN seed2026121302, already trained on same update100",
+  "generator_hashes": {
+    "tenhou_data/experiments/quick_rank_cnn100/models/rank_cnn24/2026121302/saved_model/fingerprint.pb": "0a1543a97ffee4f649f19fe12e8c1207851d6053291a81a5702384f5c588e2aa",
+    "tenhou_data/experiments/quick_rank_cnn100/models/rank_cnn24/2026121302/saved_model/saved_model.pb": "97a452b973e6bc3960d2947baddd5b83d28d460dc050218d698b1fc21e49e3e8",
+    "tenhou_data/experiments/quick_rank_cnn100/models/rank_cnn24/2026121302/saved_model/variables/variables.data-00000-of-00001": "2a79761ba7a785be82ed80a60c45598647dc01f9647e391ef54fe32efe88d402",
+    "tenhou_data/experiments/quick_rank_cnn100/models/rank_cnn24/2026121302/saved_model/variables/variables.index": "c5426d858695d2a7267e891f09f6c14f4a9f3fa8f4fcecaf6124bbccef535aaf"
+  }
+}

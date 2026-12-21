@@ -1,0 +1,57 @@
+{
+  "configs": {
+    "none": "追加の牌連携なし",
+    "local": "近い牌の連携",
+    "global": "広域の牌連携",
+    "both": "近隣＋広域の連携"
+  },
+  "seeds": [
+    2026121301,
+    2026121302,
+    2026121303
+  ],
+  "epochs": 25,
+  "batch": 128,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.0001,
+  "loss": "count cross entropy + .05 KL to frozen base",
+  "gradient_clip": 1,
+  "features": 140,
+  "width": 24,
+  "parameters": 4301,
+  "frozen_body_games": 2000,
+  "additional_training_games": 100,
+  "development_games": 100,
+  "final_games": 50,
+  "max_positions_per_game": 32,
+  "primary_contrasts": [
+    [
+      "both",
+      "local"
+    ],
+    [
+      "both",
+      "none"
+    ]
+  ],
+  "primary_ci": "whole-game bootstrap Bonferroni simultaneous95 for two contrasts conditional on three seeds",
+  "selection": "fixed epoch25; config mean development NLL then seed NLL before final",
+  "display": "joint constrained maximum expected overlap; exact public concealed count 0..4 shared supply",
+  "scope": "extra residual connections; frozen history already contains global information",
+  "sources": {
+    "tenhou_data/experiments/quick_local_global100_20261220/train.py": "2d3ba63d7990b9abc59e0ee24f6a734cdd2d4ac5290d0d79c4d231c24910584f",
+    "tenhou_data/experiments/quick_local_global100_20261220/relations.py": "f5c10065bf6cec2153c940f34b0e3cc56c3b3175119f4343669b385814ec0c4f",
+    "tenhou_data/experiments/quick_local_global100_20261220/prepare.py": "e00701f9f2ebea98269207bd1bd0c2b319654af95ea55eb0d5bae4088bca36e2",
+    "tenhou_data/experiments/quick_local_global100_20261220/common_new.py": "78ce2a1ab9476a33e96d6a482ef5d8b630dd2f873e3c6339672806a88272d6da"
+  },
+  "data_hashes": {
+    "train": {
+      "features": "d08eb37e392cee4ef2e2a1df5a2f7b584088e933d33de8b09981ad0d5659b198",
+      "public": "59d002b847e3c5528c88d244db88914579b7ea8d0d2dd700c1925c818046f234"
+    },
+    "development": {
+      "features": "f95e7a2a60e2cb6e14eceabda8e7c772aef6dbd948d0edf7156b403bac56257e",
+      "public": "945df1088a8087cfcc90d1f79a5d708648776b1131fcbd7c19bd7d723a8fb6b8"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "start_timestamp": 1797823196.1771183,
+  "completed_timestamp": 1797823729.6807396,
+  "elapsed_seconds": 533.4515702724457,
+  "within_one_hour": true,
+  "models": 9,
+  "configurations": 3,
+  "seeds": 3,
+  "train_games": 100,
+  "development_games": 100,
+  "final_games": 50,
+  "verdict": "今回の条件では、取り違えを追加で教える学習による一致枚数の改善は確認できなかった。 対照より低下を確認：取り違え学習・弱、取り違え学習・中。",
+  "production_unchanged": true,
+  "results_sha256": "49ba3863aa99bc0aaa6fd53c719f309201e043075420175cb797e2fd01a7d026",
+  "report_sha256": "6fac08f5333c7a7a5ee6d858f4457891cd4c66e8cb0efb5b92cd51b9c9d8a568",
+  "artifacts": {
+    "protocol.json": "e8a5b1ddf83cdf2fc633da83ae4b241f4ab89abb514e9f7f47bd08414fce2525",
+    "models_frozen.json": "bbdbdd7931060d845d76794cfda11f0910860844e187de5d0a735b9f8c6d9074",
+    "evaluation_frozen.json": "ed10fb9b7968d8697b8ede3b6f86f278c81e0cebc4e75a77ae979cc6ce0743c8",
+    "pair_checks.json": "d8c1fe0804c6c807d9179037cd43cad3cda8697b03aa7f0b14f3af96cd63538d",
+    "gradient_checks.json": "e426e585c9559818731ec19a7a6dfa4a448b6e120964514e030f6541b1a4d5b0",
+    "final_verification.json": "13634d174d16515ee972b3b8b057387fad56c8dbdb43f155a39afb7a40c3d5a4"
+  }
+}

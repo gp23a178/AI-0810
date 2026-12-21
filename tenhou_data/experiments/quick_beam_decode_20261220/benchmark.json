@@ -1,0 +1,25 @@
+{
+  "timings": {
+    "1": {
+      "first_batch_seconds": 1.8215819590000137,
+      "warm_batch_seconds": 0.03327711900004715,
+      "positions": 32
+    },
+    "4": {
+      "first_batch_seconds": 1.8192928270000266,
+      "warm_batch_seconds": 0.20684731899996223,
+      "positions": 32
+    },
+    "8": {
+      "first_batch_seconds": 1.2722174369999948,
+      "warm_batch_seconds": 0.13089238100002376,
+      "positions": 32
+    }
+  },
+  "estimated_evaluation_seconds": 198.55084095000166,
+  "restored_saved_model_parity": true,
+  "greedy_self_prefix_consistency": true,
+  "synthetic_exhaustive_match": true,
+  "underfull_beams_legal": true,
+  "model_variables_unchanged": true
+}

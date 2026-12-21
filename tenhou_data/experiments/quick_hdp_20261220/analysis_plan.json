@@ -1,0 +1,16 @@
+{
+  "status": "specified_before_final_labels",
+  "primary_comparison": "P-D",
+  "primary_endpoints": ["AP for non-riichi opponent shape tenpai", "AP for any-opponent legal ron among own legal discard candidates"],
+  "raw_scores_for_AP": true,
+  "bootstrap": {"unit": "whole match", "replicates": 2000, "paired_across_models_and_seeds": true, "primary_simultaneous_intervals_percentiles": [1.25, 98.75]},
+  "reported_seed_average": "mean of the three per-seed metrics, not a probability ensemble",
+  "representative_seed_chosen_before_final": 2026122001,
+  "warning_counts": "representative seed integers; all seed results retained separately",
+  "progress_point_prediction": "D/P argmax of 0..6 softmax; H shanten of maximum-overlap allocated hand",
+  "H128_reference": {"states_per_match": 32, "joint_hands_per_state": 128, "same_states_for_D_and_P": true, "all_three_seeds": true, "amendment": "Full common states substituted for 4-state diagnostic before any final labels; based on measured runtime only."},
+  "primary_warning_policy": "development-selected FPR <=1%; frozen threshold evaluated unchanged",
+  "secondary_warning_policies": ["development FPR <=0.5%", "development FPR <=2%", "development precision >=80% with >=100 warnings, else diagnostic highest precision with >=100 warnings"],
+  "failure_interpretation": "no improvement claim if paired interval includes zero; no usable-warning claim if 80% precision and 100 warnings are not verified",
+  "future_tenpai_turns_and_actual_win_rate": "not evaluated"
+}

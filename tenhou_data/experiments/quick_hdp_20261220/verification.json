@@ -1,0 +1,51 @@
+{
+  "input_export_signatures": {
+    "H": "((), {'public_features': TensorSpec(shape=(None, 4070), dtype=tf.float32, name='public_features')})",
+    "D": "((), {'public_features': TensorSpec(shape=(None, 4070), dtype=tf.float32, name='public_features')})",
+    "P": "((), {'public_features': TensorSpec(shape=(None, 4070), dtype=tf.float32, name='public_features')})"
+  },
+  "hidden_input_rejected": true,
+  "game_id_and_XML_splits_disjoint": true,
+  "prior_usage_overlap": 0,
+  "initial_weights_matched": true,
+  "epochs_matched": 25,
+  "parameter_count": 572699,
+  "export_parity_all_nine": true,
+  "counts_and_shared_remaining_constraints": true,
+  "production_hashes_unchanged": true,
+  "private_draws_not_encoded": true,
+  "public_feature_reconstruction_checks": 100,
+  "truncated_positions": {
+    "train": 0,
+    "development": 0,
+    "final": 0
+  },
+  "replay_rule_checks": {
+    "recorded_ron_verified": 1315,
+    "draw_turn_discards": 121548,
+    "shape_pass_offers": 1462,
+    "shape_pass_not_legal_ron": 135,
+    "eligible_positions": 31988,
+    "selected_positions": 8000,
+    "river_furiten_offers_not_extra_pass": 46,
+    "normal_call_furiten_cleared": 9,
+    "offturn_call_furiten_preserved": 1
+  },
+  "source_hashes": {
+    "cleanup.py": "922bdce724ea38d20e312a0a6051aaf5a7030c9a42471d46bdbddfac6cbf7ef0",
+    "verify.py": "c96818276ece93227440f207271544ae7642b2d6f8838d27580fcc30c7accd7c",
+    "predict.py": "ad14f2c461a51ef3191e2011f7cdca539e62449e58fdd27e026e87733bdad62f",
+    "model.py": "64317b43e7b7aa40f4955b66687c8b856fea802ff22667934878854343bc1c39",
+    "strata.py": "a5f6f9eae6895f0b8400626f8a4c923a20c6cce67ce7b3d0372c99919f712460",
+    "render_results.py": "72537409ad1c0bc06710bac611b901374eee4bd9e686de8f10292061f38cea57",
+    "report.py": "0ef1bd819606629a406d323037fd48a011bba75a600af83f34870d9b01434d08",
+    "prepare.py": "8cb729a1177e15e66ca37f80636881ca87b349a4848b3247eee85e9be8b07cdd",
+    "train.py": "e105b60b839f79518103339bae5ce687170bf7f0dfcf640b72765a35b5d88cd3"
+  },
+  "tensorflow": "2.21.0",
+  "devices": [
+    "/physical_device:CPU:0"
+  ],
+  "timestamp": 1797719247.5501423,
+  "elapsed_seconds": 1056.421590089798
+}

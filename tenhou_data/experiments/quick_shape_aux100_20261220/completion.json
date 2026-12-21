@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "start_timestamp": 1797765226.4271977,
+  "completed_timestamp": 1797765946.5641432,
+  "elapsed_seconds": 720.1369459629059,
+  "within_one_hour": true,
+  "models": 12,
+  "configurations": 4,
+  "seeds": 3,
+  "train_games": 100,
+  "development_games": 100,
+  "final_games": 50,
+  "verdict": "今回の条件では、全体の形を追加で教えることによる手牌一致枚数の改善は確認できなかった。 対照より低下を確認した構成：手牌＋近さ＋まとまり。",
+  "production_unchanged": true,
+  "results_sha256": "99d9b2d061516ae23a801e3440147eafce3525b693abdc0fadcb37739c6f4abd",
+  "report_sha256": "9dab847e97dcd4910219bc924d769ae97de061193995e922329317e0361278cb",
+  "artifacts": {
+    "protocol.json": "471080b8f38d9f6d7147bc7809a8133a007f1e28eafffada8593fb095bb8af4f",
+    "models_frozen.json": "d78dd38c78465ad2c8c1f5a6cbc86b313a9ae8755a1d29bf384a71d112dfb495",
+    "evaluation_frozen.json": "1d0c4116002175827fdff3c7f42eea1f27af888bb35ebd3ad14f33481f8ecb59",
+    "input_audit.json": "44ce17a6b668fb9c8b882aae474ffdd9437364b3ba675aa07aa01d2f47bd814e",
+    "teacher_checks.json": "0c22a44af1963ee40de6342f33dde7b3b3e2c3f36229e577da8e5f89cdc4738b"
+  },
+  "initial_report_completed_timestamp": 1797765910.8226018,
+  "scoring_recovery_sha256": "f1a684f4047bfabd975c70bd64a60e8b48c806312bf302e1c9084191fbc543aa",
+  "final_verification_sha256": "643934f8bd3655dc78e526a9f8350978c286ff7830b96ccd40df9c74fc7082aa"
+}

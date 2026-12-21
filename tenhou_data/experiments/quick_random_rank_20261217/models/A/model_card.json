@@ -1,0 +1,32 @@
+{
+  "display_name": "標準対照_局所河追加なし_ランダム400",
+  "config": "A",
+  "representative_seed": 2026121701,
+  "checkpoint_epoch": 25,
+  "selection": "first seed fixed before any test labels",
+  "saved_model": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/quick_random_rank_20261217/models/A/2026121701/saved_model",
+  "weights_sha256": "5f1d2bcfa54580f564f9333dac56da7748894c08a6478514e0ee602d63f9c30c",
+  "new_training_games": 400,
+  "max_positions_per_game": 32,
+  "training_positions": 12779,
+  "frozen_backbone_games": 2000,
+  "frozen_backbone": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/history_joint2000/models/history_joint/saved_model",
+  "base_temperature": 1.0367464379460136,
+  "base_temperature_applied_once": true,
+  "feature_builder": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/quick_visible_ablation100/run.py",
+  "feature_mask_builder": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/quick_river_neighborhood100/head.py",
+  "public_features_only": true,
+  "concealed_size_constraint": true,
+  "shared_remaining_constraint": true,
+  "production_integrated": false,
+  "default_integer_decoder": "squared",
+  "representative_test_matches": 5.927083333333333,
+  "three_seed_score_mean": {
+    "value": 5.928125,
+    "ci95": [
+      5.866493055555556,
+      5.988542534722222
+    ]
+  },
+  "seed_not_selected_on_test": true
+}

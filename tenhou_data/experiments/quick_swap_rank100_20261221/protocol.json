@@ -1,0 +1,66 @@
+{
+  "configs": {
+    "control": "通常学習",
+    "weak": "取り違え学習・弱",
+    "medium": "取り違え学習・中"
+  },
+  "rank_coefficients": {
+    "control": 0.0,
+    "weak": 0.02,
+    "medium": 0.05
+  },
+  "tau": 0.1,
+  "hand_loss_weight": 1,
+  "kl_weight": 0.05,
+  "seeds": [
+    2026121301,
+    2026121302,
+    2026121303
+  ],
+  "epochs": 25,
+  "batch": 128,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1,
+  "features": 140,
+  "width": 24,
+  "parameters": 4301,
+  "frozen_body_games": 2000,
+  "additional_training_games": 100,
+  "development_games": 100,
+  "final_games": 50,
+  "max_positions_per_game": 32,
+  "teacher_pairs": "fixed source CNN trained on same100; feasible single-seat replacement or two-seat exchange; only teacher match gain>0; max16 uniformly sampled pairs per position; per-position average; no data oversampling",
+  "primary_contrasts": [
+    [
+      "weak",
+      "control"
+    ],
+    [
+      "medium",
+      "control"
+    ]
+  ],
+  "primary_ci": "10000 paired whole-game bootstrap Bonferroni simultaneous95 family2 conditional on3 seeds",
+  "selection": "fixed epoch25; mean development hand NLL then seed NLL before final",
+  "display": "unchanged maximum expected overlap allocation, exact public concealed sizes and0..4/shared supply constraints",
+  "sources": {
+    "tenhou_data/experiments/quick_swap_rank100_20261221/train.py": "c3ad3db75b0004457a861d19216075bd7bcf4a81dd70437bcf0dff3a6c4e6328",
+    "tenhou_data/experiments/quick_swap_rank100_20261221/pairs.py": "c2127fa5766db34e2f96e661cfca58a535eb58369e5ebe4062b91d47a0ed4a36",
+    "tenhou_data/experiments/quick_swap_rank100_20261221/prepare_pairs.py": "1c2fec77c612584dc44ca11af9e1b6274010620fc5641d6a6bd35c710557d606",
+    "tenhou_data/experiments/quick_swap_rank100_20261221/prepare.py": "e00701f9f2ebea98269207bd1bd0c2b319654af95ea55eb0d5bae4088bca36e2",
+    "tenhou_data/experiments/quick_swap_rank100_20261221/common_new.py": "bfc6f2eed18eaa4a9032a13113a04eada276c9bbbdd4667472bb036cd6bbd9e5",
+    "tenhou_data/experiments/quick_local_global100_20261220/relations.py": "f5c10065bf6cec2153c940f34b0e3cc56c3b3175119f4343669b385814ec0c4f"
+  },
+  "data_hashes": {
+    "train": {
+      "features": "d08eb37e392cee4ef2e2a1df5a2f7b584088e933d33de8b09981ad0d5659b198",
+      "public": "59d002b847e3c5528c88d244db88914579b7ea8d0d2dd700c1925c818046f234"
+    },
+    "development": {
+      "features": "f95e7a2a60e2cb6e14eceabda8e7c772aef6dbd948d0edf7156b403bac56257e",
+      "public": "945df1088a8087cfcc90d1f79a5d708648776b1131fcbd7c19bd7d723a8fb6b8"
+    }
+  },
+  "pairs_sha256": "0da08a74a5863318fa55250472d70e64e9be0f40dbc53f0086bf8cff6330eb1b"
+}

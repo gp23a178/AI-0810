@@ -1,0 +1,1406 @@
+{
+  "description": "Exploratory error audit of same fixed CNN seed2026121302 on three previously opened disjoint holdouts; not new final evaluation",
+  "summary": {
+    "games": 150,
+    "positions": 4800,
+    "hands": 14400,
+    "matches": {
+      "value": 5.922847222222222,
+      "ci95": [
+        5.872916666666667,
+        5.971739583333333
+      ]
+    },
+    "match_fraction": {
+      "value": 0.48312799161639336,
+      "ci95": [
+        0.4797788965041742,
+        0.48628567419292174
+      ]
+    },
+    "true_distinct_kinds_per_hand": {
+      "value": 9.886458333333334,
+      "ci95": [
+        9.830276041666666,
+        9.943265625
+      ]
+    },
+    "predicted_distinct_kinds_per_hand": {
+      "value": 12.179791666666667,
+      "ci95": [
+        12.129444444444445,
+        12.230071180555555
+      ]
+    },
+    "missed_copies": 91246,
+    "surplus_copies": 91246,
+    "surplus_on_absent_kind": {
+      "value": 0.9966573877211056,
+      "ci95": [
+        0.9961089377194993,
+        0.9971822071672882
+      ]
+    },
+    "missed_copy_thresholds": {
+      "1": {
+        "count": 57544,
+        "fraction_of_missing": {
+          "value": 0.6306468228744274,
+          "ci95": [
+            0.6247329580030259,
+            0.6363689212575458
+          ]
+        }
+      },
+      "2": {
+        "count": 30029,
+        "fraction_of_missing": {
+          "value": 0.32909935778006705,
+          "ci95": [
+            0.32428988127341474,
+            0.33390242890971755
+          ]
+        }
+      },
+      "3": {
+        "count": 3603,
+        "fraction_of_missing": {
+          "value": 0.039486662429037984,
+          "ci95": [
+            0.037374410525168954,
+            0.041642134732757304
+          ]
+        }
+      },
+      "4": {
+        "count": 70,
+        "fraction_of_missing": {
+          "value": 0.0007671569164675712,
+          "ci95": [
+            0.0004952739870657789,
+            0.0010718743726519646
+          ]
+        }
+      }
+    },
+    "missing_by_true_kind_count": {
+      "1": {
+        "count": 47315,
+        "fraction_of_missing": {
+          "value": 0.5185432786094732,
+          "ci95": [
+            0.5115355813107867,
+            0.5255274489583669
+          ]
+        }
+      },
+      "2": {
+        "count": 35723,
+        "fraction_of_missing": {
+          "value": 0.3915020932424435,
+          "ci95": [
+            0.3852268589896302,
+            0.39771367454349393
+          ]
+        }
+      },
+      "3": {
+        "count": 7994,
+        "fraction_of_missing": {
+          "value": 0.08760931986059663,
+          "ci95": [
+            0.08266935592846958,
+            0.09260689282575858
+          ]
+        }
+      },
+      "4": {
+        "count": 214,
+        "fraction_of_missing": {
+          "value": 0.002345308287486575,
+          "ci95": [
+            0.0015255300165179105,
+            0.0032618990222528597
+          ]
+        }
+      }
+    },
+    "true_to_pred_count_confusion": [
+      [
+        256667,
+        90195,
+        373,
+        0,
+        0
+      ],
+      [
+        47315,
+        64248,
+        305,
+        0,
+        0
+      ],
+      [
+        9178,
+        17367,
+        349,
+        0,
+        0
+      ],
+      [
+        1044,
+        2373,
+        116,
+        0,
+        0
+      ],
+      [
+        7,
+        60,
+        3,
+        0,
+        0
+      ]
+    ],
+    "true_count_histogram": [
+      347235,
+      111868,
+      26894,
+      3533,
+      70
+    ],
+    "prediction_count_histogram": [
+      314211,
+      174243,
+      1146,
+      0,
+      0
+    ],
+    "exact_count_recall": {
+      "0": {
+        "value": 0.7391737584056907,
+        "ci95": [
+          0.7371860813008909,
+          0.7411688425735721
+        ]
+      },
+      "1": {
+        "value": 0.5743197339721815,
+        "ci95": [
+          0.5699515717733581,
+          0.578565895974821
+        ]
+      },
+      "2": {
+        "value": 0.012976872164795122,
+        "ci95": [
+          0.011064542552395366,
+          0.015033782117992934
+        ]
+      },
+      "3": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "4": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "complete_hand_correct": 0
+  },
+  "probability_audit": {
+    "games": 100,
+    "hands": 9600,
+    "tail_calibration": {
+      "1": {
+        "observed": 94799,
+        "expected": 94819.296875,
+        "selected": 116844,
+        "selected_hits": 56438,
+        "brier": 0.17153415083885193,
+        "probability_on_true_positive": 0.4100267291069031,
+        "bins": [
+          {
+            "lo": 0,
+            "hi": 0.05,
+            "n": 49913,
+            "mean_probability": 0.016051268205046654,
+            "actual_rate": 0.016027888526035303
+          },
+          {
+            "lo": 0.05,
+            "hi": 0.1,
+            "n": 21805,
+            "mean_probability": 0.07394736260175705,
+            "actual_rate": 0.07626691125888557
+          },
+          {
+            "lo": 0.1,
+            "hi": 0.2,
+            "n": 38142,
+            "mean_probability": 0.1500011533498764,
+            "actual_rate": 0.14886476849667032
+          },
+          {
+            "lo": 0.2,
+            "hi": 0.4,
+            "n": 120378,
+            "mean_probability": 0.31342753767967224,
+            "actual_rate": 0.31463390320490453
+          },
+          {
+            "lo": 0.4,
+            "hi": 0.6,
+            "n": 80945,
+            "mean_probability": 0.47873255610466003,
+            "actual_rate": 0.4780900611526345
+          },
+          {
+            "lo": 0.6,
+            "hi": 0.8,
+            "n": 14659,
+            "mean_probability": 0.6644939184188843,
+            "actual_rate": 0.6578893512517907
+          },
+          {
+            "lo": 0.8,
+            "hi": 1,
+            "n": 558,
+            "mean_probability": 0.8293116688728333,
+            "actual_rate": 0.7885304659498208
+          }
+        ]
+      },
+      "2": {
+        "observed": 20292,
+        "expected": 20284.498046875,
+        "selected": 753,
+        "selected_hits": 326,
+        "brier": 0.0543595552444458,
+        "probability_on_true_positive": 0.12631402909755707,
+        "bins": [
+          {
+            "lo": 0,
+            "hi": 0.05,
+            "n": 165086,
+            "mean_probability": 0.015744900330901146,
+            "actual_rate": 0.015719079752371492
+          },
+          {
+            "lo": 0.05,
+            "hi": 0.1,
+            "n": 91958,
+            "mean_probability": 0.07206857949495316,
+            "actual_rate": 0.07378368385567324
+          },
+          {
+            "lo": 0.1,
+            "hi": 0.2,
+            "n": 56215,
+            "mean_probability": 0.1365947127342224,
+            "actual_rate": 0.1350529218180201
+          },
+          {
+            "lo": 0.2,
+            "hi": 0.4,
+            "n": 12814,
+            "mean_probability": 0.25226619839668274,
+            "actual_rate": 0.24840018729514593
+          },
+          {
+            "lo": 0.4,
+            "hi": 0.6,
+            "n": 325,
+            "mean_probability": 0.4477551281452179,
+            "actual_rate": 0.4153846153846154
+          },
+          {
+            "lo": 0.6,
+            "hi": 0.8,
+            "n": 2,
+            "mean_probability": 0.6102890968322754,
+            "actual_rate": 1.0
+          }
+        ]
+      },
+      "3": {
+        "observed": 2459,
+        "expected": 2356.002197265625,
+        "selected": 0,
+        "selected_hits": 0,
+        "brier": 0.007347892504185438,
+        "probability_on_true_positive": 0.028722843155264854,
+        "bins": [
+          {
+            "lo": 0,
+            "hi": 0.05,
+            "n": 319994,
+            "mean_probability": 0.005799922160804272,
+            "actual_rate": 0.006487621642905805
+          },
+          {
+            "lo": 0.05,
+            "hi": 0.1,
+            "n": 5403,
+            "mean_probability": 0.06690629571676254,
+            "actual_rate": 0.05256339070886545
+          },
+          {
+            "lo": 0.1,
+            "hi": 0.2,
+            "n": 925,
+            "mean_probability": 0.128942608833313,
+            "actual_rate": 0.09945945945945946
+          },
+          {
+            "lo": 0.2,
+            "hi": 0.4,
+            "n": 77,
+            "mean_probability": 0.24513256549835205,
+            "actual_rate": 0.09090909090909091
+          },
+          {
+            "lo": 0.4,
+            "hi": 0.6,
+            "n": 1,
+            "mean_probability": 0.4199506938457489,
+            "actual_rate": 0.0
+          }
+        ]
+      },
+      "4": {
+        "observed": 47,
+        "expected": 57.9415397644043,
+        "selected": 0,
+        "selected_hits": 0,
+        "brier": 0.00014461456157732755,
+        "probability_on_true_positive": 0.0012199189513921738,
+        "bins": [
+          {
+            "lo": 0,
+            "hi": 0.05,
+            "n": 326388,
+            "mean_probability": 0.0001748238137224689,
+            "actual_rate": 0.0001440003921712808
+          },
+          {
+            "lo": 0.05,
+            "hi": 0.1,
+            "n": 11,
+            "mean_probability": 0.0681355744600296,
+            "actual_rate": 0.0
+          },
+          {
+            "lo": 0.1,
+            "hi": 0.2,
+            "n": 1,
+            "mean_probability": 0.13165725767612457,
+            "actual_rate": 0.0
+          }
+        ]
+      }
+    },
+    "mean_prediction_distribution": [
+      0.7095111012458801,
+      0.22835341095924377,
+      0.05492839589715004,
+      0.007040643133223057,
+      0.00017751584528014064
+    ],
+    "actual_count_distribution": [
+      0.709561887254902,
+      0.22826899509803922,
+      0.054635416666666665,
+      0.0073897058823529415,
+      0.0001439950980392157
+    ],
+    "wrong_copy_vs_missed_copy": {
+      "hands_with_errors": 9600,
+      "mean_probability_missed": 0.21157635442850004,
+      "mean_probability_surplus": 0.4665331618609329,
+      "hands_with_nonnegative_best_swap": 154,
+      "note": "diagnostic comparison uses truth only after predictions; cannot directly reveal a legal beneficial exchange due to cross-player supply constraints"
+    }
+  },
+  "kind_groups": {
+    "numbered": {
+      "true_copies": 157714,
+      "matched_copies": 81827,
+      "predicted_copies": 168139,
+      "true_copy_recovery": 0.5188315558542679
+    },
+    "honor": {
+      "true_copies": 18821,
+      "matched_copies": 3462,
+      "predicted_copies": 8396,
+      "true_copy_recovery": 0.18394346740343234
+    },
+    "terminal": {
+      "true_copies": 24101,
+      "matched_copies": 5357,
+      "predicted_copies": 12620,
+      "true_copy_recovery": 0.22227293473299864
+    },
+    "middle_rank": {
+      "true_copies": 60858,
+      "matched_copies": 34985,
+      "predicted_copies": 71400,
+      "true_copy_recovery": 0.5748627953596898
+    }
+  },
+  "strata": {
+    "no_discards": {
+      "hands": 696,
+      "matches": {
+        "value": 4.788793103448276,
+        "ci95": [
+          4.683149924887982,
+          4.893065542863991
+        ]
+      },
+      "match_fraction": {
+        "value": 0.368368700265252,
+        "ci95": [
+          0.3602423019144602,
+          0.3763896571433839
+        ]
+      }
+    },
+    "early1_5": {
+      "hands": 5905,
+      "matches": {
+        "value": 5.695342929720576,
+        "ci95": [
+          5.646194721874149,
+          5.7439170751220905
+        ]
+      },
+      "match_fraction": {
+        "value": 0.4484252913411024,
+        "ci95": [
+          0.4448293028396355,
+          0.451971573433204
+        ]
+      }
+    },
+    "middle6_10": {
+      "hands": 4754,
+      "matches": {
+        "value": 6.128944047118217,
+        "ci95": [
+          6.056452332706608,
+          6.199404908137832
+        ]
+      },
+      "match_fraction": {
+        "value": 0.5101372645143217,
+        "ci95": [
+          0.5056529300743708,
+          0.5145123700151955
+        ]
+      }
+    },
+    "late11_plus": {
+      "hands": 3045,
+      "matches": {
+        "value": 6.301477832512315,
+        "ci95": [
+          6.194404247662233,
+          6.4076717044013085
+        ]
+      },
+      "match_fraction": {
+        "value": 0.5424476295479603,
+        "ci95": [
+          0.5360540440082382,
+          0.5488588290205103
+        ]
+      }
+    },
+    "closed": {
+      "hands": 11792,
+      "matches": {
+        "value": 6.319199457259159,
+        "ci95": [
+          6.275759215398583,
+          6.3617998450876065
+        ]
+      },
+      "match_fraction": {
+        "value": 0.4860922659430122,
+        "ci95": [
+          0.48275070887681415,
+          0.48936921885289286
+        ]
+      }
+    },
+    "open": {
+      "hands": 2608,
+      "matches": {
+        "value": 4.130751533742331,
+        "ci95": [
+          4.029465378473704,
+          4.237255218983309
+        ]
+      },
+      "match_fraction": {
+        "value": 0.4635741641206592,
+        "ci95": [
+          0.45434138989161094,
+          0.4729147750749172
+        ]
+      }
+    },
+    "riichi": {
+      "hands": 962,
+      "matches": {
+        "value": 7.075883575883576,
+        "ci95": [
+          6.917816530349086,
+          7.243011501001589
+        ]
+      },
+      "match_fraction": {
+        "value": 0.5478470824949698,
+        "ci95": [
+          0.5359582668775827,
+          0.5603859400973104
+        ]
+      }
+    },
+    "not_riichi": {
+      "hands": 13438,
+      "matches": {
+        "value": 5.8403036166096145,
+        "ci95": [
+          5.78936409603931,
+          5.889775874407717
+        ]
+      },
+      "match_fraction": {
+        "value": 0.47822801779294377,
+        "ci95": [
+          0.47481569128570966,
+          0.48151098233418643
+        ]
+      }
+    }
+  },
+  "games": [
+    {
+      "game_id": "2018062319gm-00a9-0000-7072d12c",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2022070300gm-00a9-0000-286b7819",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2019120700gm-00e1-0000-c2a8dba6",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2023102214gm-00a9-0000-842bca9f",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2026092212gm-00a9-0000-bee24528",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2014013019gm-00a9-0000-61edb04b",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2013062122gm-00a9-0000-cb2650b7",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018031223gm-00a9-0000-8102679c",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024061520gm-00a9-0000-418b9036",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2014083119gm-00a9-0000-30509732",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2017010923gm-00a9-0000-c425bcd9",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018022418gm-00a9-0000-27798851",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2019030419gm-00a9-0000-5b680028",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2013012107gm-00a9-0000-95649421",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2026051210gm-00a9-0000-6574cc9e",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2012122219gm-00a9-0000-1a92b66d",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2019022601gm-00a9-0000-29f129d1",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2013041723gm-00a9-0000-e4ae125a",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2025062817gm-00a9-0000-3ced34cf",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024082609gm-00a9-0000-85ab2742",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2020030621gm-00a9-0000-6bf956db",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2015031000gm-00a9-0000-1f17919f",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018041301gm-00a9-0000-99d1d321",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2012102021gm-00a9-0000-f9024d93",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2021102915gm-00a9-0000-1e213298",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024102322gm-00a9-0000-56b77f89",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2014052722gm-00a9-0000-71ab49da",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2021031712gm-00a9-0000-04e4d051",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2009102214gm-00e1-0000-a37d91e1",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2017021822gm-00a9-0000-5e2ae439",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2010112209gm-00a9-0000-e971d963",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2013101614gm-00a9-0000-dfafac8e",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2014090322gm-00a9-0000-3a93a7a8",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2011010123gm-00a9-0000-8c3d3f6d",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018050201gm-00a9-0000-f0ded442",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018041522gm-00a9-0000-72159941",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2020020500gm-00a9-0000-c912d1eb",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2016053013gm-00a9-0000-ea0368b3",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2010082606gm-00a9-0000-94ff8dff",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2020060307gm-00a9-0000-e44751b9",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2011021307gm-00a9-0000-b825648d",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2015072019gm-00a9-0000-7336bc39",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2016112403gm-00a9-0000-b5f90c65",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2010121915gm-00a9-0000-8b1dd8ce",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024040821gm-00a9-0000-e52a6402",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024061023gm-00a9-0000-53eb95ec",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018031200gm-00e1-0000-3fcb9b8e",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2012050415gm-00a9-0000-9103e67e",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2010121601gm-00a9-0000-80a70263",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2025011114gm-00a9-0000-6eade9f5",
+      "cohort": "quick_local_global100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2019081814gm-00a9-0000-65b815e4",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018050607gm-00a9-0000-a88829a5",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2020050423gm-00a9-0000-91589f5c",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2016110300gm-00a9-0000-8d993909",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2025021223gm-00a9-0000-e19febbe",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2010121110gm-00a9-0000-ed61d3a0",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2022062102gm-00a9-0000-290800f7",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2023041920gm-00a9-0000-d9addbfb",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2015072616gm-00a9-0000-0a091434",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2020071923gm-00a9-0000-75230522",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2015010602gm-00a9-0000-a3d5bd86",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2019031322gm-00a9-0000-b383cd82",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024011720gm-00a9-0000-03ad0868",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2019122923gm-00a9-0000-dcb47833",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2021121119gm-00a9-0000-d7cefebf",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2011091020gm-00a9-0000-36a15d5d",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2013120103gm-00a9-0000-63531489",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024021321gm-00a9-0000-7716ec98",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2013081214gm-00a9-0000-f7b96489",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2022050101gm-00a9-0000-ce38d2e8",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2016100222gm-00a9-0000-86fea991",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2023032015gm-00a9-0000-14627adb",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2022082221gm-00a9-0000-d6674f7c",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2013090721gm-00a9-0000-f3a86cd2",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2014081212gm-00a9-0000-900e54cf",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024021712gm-00a9-0000-7c2f2077",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024062022gm-00a9-0000-c5f7a34b",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018031922gm-00e1-0000-3be1ccb7",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2016080323gm-00a9-0000-f5cf03e9",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2021022216gm-00a9-0000-b1d305c8",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2015021622gm-00a9-0000-1ec5d0a6",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024020110gm-00a9-0000-25fb9c5e",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2016081821gm-00a9-0000-2582f5a2",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2010120720gm-00a9-0000-61b2d798",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2017020923gm-00a9-0000-5b045e1f",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024081420gm-00a9-0000-2427ef28",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024112120gm-00a9-0000-55d2d588",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2023012314gm-00a9-0000-c2d07e5f",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2023052121gm-00a9-0000-5d156e0d",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2010121922gm-00a9-0000-2ec2d80c",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2016071321gm-00a9-0000-895e16d5",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2009101914gm-00e1-0000-f2edc1b5",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2012102819gm-00a9-0000-25e54e9a",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018122205gm-00a9-0000-1b8b46b0",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018061513gm-00a9-0000-a3ba24f5",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2013112318gm-00a9-0000-ffdfc647",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2019012223gm-00a9-0000-dc2e3321",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018090706gm-00a9-0000-2fd2b93d",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2026102114gm-00a9-0000-ffca0dfa",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018032503gm-00a9-0000-1712f0be",
+      "cohort": "quick_shape_aux100_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018022705gm-00a9-0000-dcb5a018",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024110214gm-00a9-0000-c53c5035",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018093018gm-00a9-0000-5a373d83",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2020042623gm-00a9-0000-1ac94277",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2022021311gm-00a9-0000-8ac29254",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024013021gm-00a9-0000-3fc3396c",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2017030721gm-00a9-0000-745c4b0e",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2017120423gm-00a9-0000-e0629211",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2022040315gm-00a9-0000-2e7e5668",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2019120520gm-0029-0000-e297f3e8",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024070211gm-00a9-0000-42ab8ca6",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2017070213gm-00a9-0000-17940d32",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2015062319gm-00a9-0000-8dc18ce5",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2022092320gm-00a9-0000-48ba342a",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2016081719gm-00a9-0000-9349e9cf",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2012101123gm-00a9-0000-441372e9",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2016083001gm-00a9-0000-6005555d",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2026090316gm-00a9-0000-28307eeb",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024061410gm-00a9-0000-8eae1c13",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2021120623gm-00a9-0000-a9b467f2",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2022021615gm-00a9-0000-b5b6f309",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024120910gm-00a9-0000-ad240b25",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2017012700gm-00a9-0000-576dba29",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2017031900gm-00a9-0000-e6cb2858",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024122819gm-00a9-0000-0c20992c",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2019070602gm-00a9-0000-c2b1e1e0",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2015022120gm-00a9-0000-1804aa70",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2021031019gm-00a9-0000-c98abddf",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2010101820gm-00a9-0000-b9b69818",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2026051711gm-00a9-0000-ef527208",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2014112010gm-00a9-0000-9ddc77a4",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2021120421gm-00e1-0000-5e2d3386",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2012101519gm-00a9-0000-da5d6785",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2014032802gm-00a9-0000-a04132e1",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2017011500gm-00a9-0000-de6abfc9",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2011090521gm-00a9-0000-68935327",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2025012210gm-00a9-0000-0c493224",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2014033013gm-00a9-0000-f01c079c",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2014090223gm-00a9-0000-106fcccf",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024020500gm-00a9-0000-8ae10de2",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2021112023gm-00a9-0000-763b95f7",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2013091103gm-00e1-0000-f0b77303",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2024020618gm-00a9-0000-57c5bd44",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2018052005gm-00a9-0000-e05b5a80",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2010100801gm-00a9-0000-660fb9a9",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2014021611gm-00a9-0000-83ebbebe",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2021091521gm-00a9-0000-7dee1be9",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2014061801gm-00a9-0000-4f62e551",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2015030617gm-00a9-0000-accad6ce",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    },
+    {
+      "game_id": "2011011509gm-00a9-0000-a80944fc",
+      "cohort": "quick_beam_decode_20261220",
+      "positions": 32
+    }
+  ],
+  "source_hashes": {
+    "tenhou_data/experiments/quick_local_global100_20261220/predictions/previous_cnn_2026121302.npz": "226f293d2fe681f77899cde4326fdf9b6874522e1c73760bfe32d1244fa9cbcb",
+    "tenhou_data/experiments/quick_shape_aux100_20261220/predictions/previous_cnn_2026121302.npz": "7809f94e31407a5e71fa973f7ec8787e977b97f9cc770255757f7a65081c99a9",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2018022705gm-00a9-0000-dcb5a018.npz": "beac84bc973f9591ece585b8815b8ccee5d7d30ba876c3a46d904039ebb78f06",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2024110214gm-00a9-0000-c53c5035.npz": "3ba7f93146594da75c8df07b3fab5ae7819c2c962df75334a3f9ed7cfd3081f2",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2018093018gm-00a9-0000-5a373d83.npz": "9f38f72d86b3184e1ea26565707732c740c673c134cc237c96af14d6010ba804",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2020042623gm-00a9-0000-1ac94277.npz": "2ae40882560161150e923123f7a50ec562a03735fe6dc903bddf5cb086ce4f05",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2022021311gm-00a9-0000-8ac29254.npz": "b80b6a7f4d86db18f89fb0b4b0cc06e5a5336cc10c9a939739dde5436e62cb6f",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2024013021gm-00a9-0000-3fc3396c.npz": "0ade7da5a6a2d3b020005b3d1b027b11cada52529de8b94f0f62150069954654",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2017030721gm-00a9-0000-745c4b0e.npz": "e4c08cc69a3669af407cddc0de646e293665a2f4267c1995475281f62300c416",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2017120423gm-00a9-0000-e0629211.npz": "1fa9d8085965d8e6936132e03226f13c5d2810f15370179088570bf77940f7e8",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2022040315gm-00a9-0000-2e7e5668.npz": "af20097d71c770b228548a9f63877b76731cd6b3a387ec2ab0cd9b8189f23dfa",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2019120520gm-0029-0000-e297f3e8.npz": "29931c24ff49ce3dc458a16358418d44d84edc53bc71e0057c05682c23bc0fc9",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2024070211gm-00a9-0000-42ab8ca6.npz": "0bb7cd23815ce93495292f219c14e769f0f9a9f7c1c5dd2a70c0d3e21899ccb3",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2017070213gm-00a9-0000-17940d32.npz": "a0b3817516acdaf66865ad9b860f0225d20fd1945369aa27cc40db952aa4c5a9",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2015062319gm-00a9-0000-8dc18ce5.npz": "fcc67bcc5a051a7a64ffd242d7db0d81b99b3e6ec214e0d7011f9cbbe15be19d",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2022092320gm-00a9-0000-48ba342a.npz": "62583db1ea2977ac1d43217f6cbbc5ff2973d3c119916015305717480348563b",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2016081719gm-00a9-0000-9349e9cf.npz": "b0bceee1eb4c4873dce4b255bcd063c1806e49a2f745d58c164634095cc7f279",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2012101123gm-00a9-0000-441372e9.npz": "8041eb875e30fadfb81ddb405c3b1f38b453b84b9dcc32eb36d85b9abbb61ff0",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2016083001gm-00a9-0000-6005555d.npz": "35b6e49f9aa897c019777bdb76e05d66ed057ad7f48c8cf85aff08bdbeb90f8a",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2026090316gm-00a9-0000-28307eeb.npz": "907755877d8251f34faea6bebd57231bd21cbdd85b153e6dfb0b958e8ee20d12",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2024061410gm-00a9-0000-8eae1c13.npz": "8a7a8f939c0ed5f7341c18d5aae61f83b0a315eee11cfe81a766d4cade1ac8fd",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2021120623gm-00a9-0000-a9b467f2.npz": "37e912897e34851c676cd9dfea2eff9eb800145eea4b8fbc23d973cf1fcb86ae",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2022021615gm-00a9-0000-b5b6f309.npz": "f01b50a008ebadf00a71f7020f0aca6dc7fc0eab8625cdfee8e248f30802fbc7",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2024120910gm-00a9-0000-ad240b25.npz": "e3e138448efa300bb1cc08f677c2084735df81430113775a0e6d569de68e40ea",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2017012700gm-00a9-0000-576dba29.npz": "548e98bdfed8dac08305fa43157a9c982222304714b9afdec142142e2e4a3c6e",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2017031900gm-00a9-0000-e6cb2858.npz": "f84dcaa06b109a14be6466233c351e1dfe7f82996e168edc327abb25a198285d",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2024122819gm-00a9-0000-0c20992c.npz": "bb15dc209b6d538bde64e011c4295a43e22c82babc9811956f8e3c1401c8ce25",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2019070602gm-00a9-0000-c2b1e1e0.npz": "439a1db48f0b1385abd262b0cf584a3879e0b9c44a9d7dd14cfe356265aa1f72",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2015022120gm-00a9-0000-1804aa70.npz": "e2a15716524e8ded3c01389b8a76aa95b50505370dcb3c3a869adc4403bb6a5a",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2021031019gm-00a9-0000-c98abddf.npz": "cfef267870e90f98c1b963537622f6bb5a801b9efba3fd3e47a192e3deeaa2ab",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2010101820gm-00a9-0000-b9b69818.npz": "7f5dd73c8883c5ec84841c3cbbf62eee00fb104cd62a61010ef7e2984c0bc50c",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2026051711gm-00a9-0000-ef527208.npz": "ec6193dc55e9f4a972240fc284e4eb54cd0164d226f3315bcbf2c341dfda2b71",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2014112010gm-00a9-0000-9ddc77a4.npz": "6ef815e2ecbdbdaf5cc5986dcc3894a6de3fc796364fd5bb3c253e59e346822e",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2021120421gm-00e1-0000-5e2d3386.npz": "fad1edd0577b7642861abb1e18f6643715f51eda60ee938cfae6aa8d90538d8d",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2012101519gm-00a9-0000-da5d6785.npz": "b05d2fa04ac565cd94ccd6a4929625dad3ca62ae6f90ecd58c127d85581c5527",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2014032802gm-00a9-0000-a04132e1.npz": "fd402acd93ea28d8a57d32a34f1899af0b7bba7f5731ac9e218f3ee14efb62d0",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2017011500gm-00a9-0000-de6abfc9.npz": "166980561cc997ce7ada29266121ed7fd757383f0d0a16cf3c147c962a116478",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2011090521gm-00a9-0000-68935327.npz": "24d10d6215f622129bf7a06b42f2fcd453e4cf9e1f2ca3e1b46516e99da92309",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2025012210gm-00a9-0000-0c493224.npz": "9aaf6fdbeb038ee35e9187b81c3a2198b923b732dec5cf3b3e0fec631796f9ed",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2014033013gm-00a9-0000-f01c079c.npz": "f38047714401cca2dfedd4729d13a923f52917c8a31952a8f2caee13650d9b05",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2014090223gm-00a9-0000-106fcccf.npz": "f6699088be3f712fb4956f2fbd310b21565fd3ec889b1c5ee061a74102126ac7",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2024020500gm-00a9-0000-8ae10de2.npz": "8e605812d9b1f8320ce965d072d29569fe5324409c1b2b321203d5d8f831e68f",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2021112023gm-00a9-0000-763b95f7.npz": "7ad5742bdb75e7eef977b5126f713897621d7f262d8c2a223ef6330c657b7501",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2013091103gm-00e1-0000-f0b77303.npz": "fad76915a4ed2f5649efde5719b21ddea7b9390bea17f25410e007cf0470dca1",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2024020618gm-00a9-0000-57c5bd44.npz": "8183e049c73e93ddd87346760311f808829340bbeed6ed123af05d61236cd03f",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2018052005gm-00a9-0000-e05b5a80.npz": "bdb1c1e12376696a28d2ae9ead4beb6d886f2cb9ecd00324727d0827dd24229a",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2010100801gm-00a9-0000-660fb9a9.npz": "e270b08f9bd891e7f956e73a8388b7abe7bf8c48058879f7597077663a7e7927",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2014021611gm-00a9-0000-83ebbebe.npz": "8c58ffab49014303caa2c3d1951d74659725feb99ee5485bfeddcdc75c5c8510",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2021091521gm-00a9-0000-7dee1be9.npz": "85c5e64659bd52c3c3720ec72f0523bb798d82445e6df7f459efda949a727e43",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2014061801gm-00a9-0000-4f62e551.npz": "232ff75c57813202e5d34ba98379e00cf298377dc194acff1207744dec2294c4",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2015030617gm-00a9-0000-accad6ce.npz": "032281b7b332db0847a15fcbbef1f1b3150fd829f31ce75885df1c292305bc9e",
+    "tenhou_data/experiments/quick_beam_decode_20261220/predictions/2011011509gm-00a9-0000-a80944fc.npz": "3f7e233e8162ebb5d2c5034d5c8e0859542fe98333704f667745d2c9813fd605"
+  },
+  "uncertainty": "10000 whole-game bootstrap, exploratory, fixed model, no multiple-comparison claims",
+  "no_training": true,
+  "no_new_inference": true,
+  "proposal_stage": true
+}

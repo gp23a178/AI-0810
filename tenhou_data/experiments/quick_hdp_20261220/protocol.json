@@ -1,0 +1,61 @@
+{
+  "created_timestamp": 1797718413.1412225,
+  "seed": 2026122001,
+  "seeds": [
+    2026122001,
+    2026122002,
+    2026122003
+  ],
+  "variants": [
+    "H",
+    "D",
+    "P"
+  ],
+  "update_games": 100,
+  "development_games": 100,
+  "final_games": 50,
+  "points_per_game": 32,
+  "pretrained": false,
+  "shared_layers": [
+    128,
+    64
+  ],
+  "activation": "relu",
+  "dropout": 0.1,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "epochs": 25,
+  "gradient_clip_norm": 1.0,
+  "losses": {
+    "H": "hand_CE",
+    "D": "shanten_CE + mean(opponent_ron_BCE,union_ron_BCE)",
+    "P": "D + 0.1*hand_CE"
+  },
+  "normalization_sha256": "ae422bc41bc09818db84ce9db085e9007ea6d8022094f9fb925b24cb2a089260",
+  "datasets_sha256": "2fbeb2e9e9d6a37133f1273d3f04814bd7ef3c67732c3777e80e1c936369c82b",
+  "primary_comparison": "P-D",
+  "primary_endpoints": [
+    "nonriichi_tenpai_average_precision",
+    "legal_ron_union_average_precision"
+  ],
+  "uncertainty": "paired whole-match bootstrap 2000 resamples; simultaneous 95% intervals for two primary AP contrasts",
+  "warning_fpr_budgets": [
+    0.005,
+    0.01,
+    0.02
+  ],
+  "warning_primary_fpr_budget": 0.01,
+  "target_precision": 0.8,
+  "target_warnings": 100,
+  "input": "390 public counts + 224 public context + 4x24x36 ordered public discard slots",
+  "final_labels_opened": false,
+  "production_changed": false,
+  "hand_indirect_ron_reference": "not primary; omit before final opening if implementation/time needed for primary comparison",
+  "selection": "fixed epoch25; common initial weights and epoch permutations; no early stopping",
+  "sources": {
+    "model.py": "64317b43e7b7aa40f4955b66687c8b856fea802ff22667934878854343bc1c39",
+    "prepare.py": "8cb729a1177e15e66ca37f80636881ca87b349a4848b3247eee85e9be8b07cdd",
+    "train.py": "e105b60b839f79518103339bae5ce687170bf7f0dfcf640b72765a35b5d88cd3"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-12-20T08:14:12.157045+09:00",
+  "status": "proposal_only_not_executed",
+  "main_candidate": "局面内比較学習",
+  "configurations": [
+    "D0: original direct supervised loss",
+    "DG: D0 plus cross-state pairwise loss",
+    "DL: D0 plus within-state pairwise loss"
+  ],
+  "auxiliary_weight_proposed": 0.1,
+  "primary_metric": "within-state Hit@1 in mixed-positive-negative legal-candidate states",
+  "primary_contrasts": [
+    "DL-D0",
+    "DL-DG"
+  ],
+  "warning_validation": "all states, development-only thresholds; 80% precision and 100 warnings remain separate goal",
+  "reuse_train_games": 100,
+  "reuse_development_games": 100,
+  "new_unused_final_games": 50,
+  "previous_final50_reused_as_new_final": false,
+  "seeds_proposed": 3,
+  "epochs_proposed": 25,
+  "maximum_seconds_including_prep_and_report": 3600,
+  "second_candidate": "cumulative-shanten training; separate future study, excluded from same60min",
+  "new_training_executed": false,
+  "new_evaluation_executed": false,
+  "GUI_engine_changes": false,
+  "novelty": "candidate application contribution only; pairwise ranking and mahjong within-state move ranking already exist"
+}

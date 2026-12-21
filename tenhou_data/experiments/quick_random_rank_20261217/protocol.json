@@ -1,0 +1,62 @@
+{
+  "configurations": {
+    "A": "標準対照：共通履歴モデル＋局所河追加なし",
+    "C": "提案：共通履歴モデル＋対象牌・同色周辺4牌の河補正"
+  },
+  "new_training_games": 400,
+  "test_games": 100,
+  "frozen_backbone_training_games": 2000,
+  "frozen_backbone_temperature_calibration_games": 100,
+  "max_positions_per_game": 32,
+  "seeds": [
+    2026121701,
+    2026121702,
+    2026121703
+  ],
+  "epochs": 25,
+  "batch": 128,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.0001,
+  "loss": "5-class CE + 0.05 KL to frozen distribution",
+  "checkpoint_selection": "fixed epoch25, no early stopping or test selection",
+  "development_games": 0,
+  "reason_no_development": "user specified80/20; no model or hyperparameter selection in this experiment",
+  "primary_contrasts": {
+    "package": [
+      "C_overlap",
+      "A_squared"
+    ],
+    "local_features": [
+      "C_overlap",
+      "A_overlap"
+    ],
+    "allocation": [
+      "C_overlap",
+      "C_squared"
+    ]
+  },
+  "primary_family_size": 3,
+  "bootstrap": "10000 paired whole-game resamples, conditional on three training seeds",
+  "prior": 40,
+  "proposal_active_features": 45,
+  "nominal_head_parameters": 4677,
+  "display": "exact public concealed size, counts0..4, shared physical remaining constraint",
+  "input": "public state, own hand and past public events; opponents actual hands only as labels",
+  "backbone_weights_sha256": "00af561a3cbbc62c63074735a9ed05329f0821a6c85bad2572db11aea2adb70b",
+  "train_run_sha256": "78163949240c927a59a8e7431936e09e79c392e09faec1632efe194ffaa77f78",
+  "dataset_sha256": "0939c743ad8b6e1062869a35e8d80bdf07fc120f743c648e4923635dd62025e5",
+  "pilot": {
+    "extraction_seconds": [
+      0.5498055519999525,
+      0.38482425899996997
+    ],
+    "positions": [
+      32,
+      32
+    ],
+    "approximate_500_game_seconds_3_workers": 77.88581758332687
+  },
+  "production_changes": false,
+  "representative_seed": 2026121701,
+  "representative_selection": "first seed fixed before opening test labels; score mean across3 seeds is not a deployable ensemble"
+}

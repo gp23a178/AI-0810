@@ -1,0 +1,146 @@
+protocol_frozen {}
+raw_extract {'role': 'train', 'games': 25, 'total': 1000}
+raw_extract {'role': 'train', 'games': 50, 'total': 1000}
+raw_extract {'role': 'train', 'games': 75, 'total': 1000}
+raw_extract {'role': 'train', 'games': 100, 'total': 1000}
+raw_extract {'role': 'train', 'games': 125, 'total': 1000}
+raw_extract {'role': 'train', 'games': 150, 'total': 1000}
+raw_extract {'role': 'train', 'games': 175, 'total': 1000}
+raw_extract {'role': 'train', 'games': 200, 'total': 1000}
+raw_extract {'role': 'train', 'games': 225, 'total': 1000}
+raw_extract {'role': 'train', 'games': 250, 'total': 1000}
+raw_extract {'role': 'train', 'games': 275, 'total': 1000}
+raw_extract {'role': 'train', 'games': 300, 'total': 1000}
+raw_extract {'role': 'train', 'games': 325, 'total': 1000}
+raw_extract {'role': 'train', 'games': 350, 'total': 1000}
+raw_extract {'role': 'train', 'games': 375, 'total': 1000}
+raw_extract {'role': 'train', 'games': 400, 'total': 1000}
+raw_extract {'role': 'train', 'games': 425, 'total': 1000}
+raw_extract {'role': 'train', 'games': 450, 'total': 1000}
+raw_extract {'role': 'train', 'games': 475, 'total': 1000}
+raw_extract {'role': 'train', 'games': 500, 'total': 1000}
+raw_extract {'role': 'train', 'games': 525, 'total': 1000}
+raw_extract {'role': 'train', 'games': 550, 'total': 1000}
+raw_extract {'role': 'train', 'games': 575, 'total': 1000}
+raw_extract {'role': 'train', 'games': 600, 'total': 1000}
+raw_extract {'role': 'train', 'games': 625, 'total': 1000}
+raw_extract {'role': 'train', 'games': 650, 'total': 1000}
+raw_extract {'role': 'train', 'games': 675, 'total': 1000}
+raw_extract {'role': 'train', 'games': 700, 'total': 1000}
+raw_extract {'role': 'train', 'games': 725, 'total': 1000}
+raw_extract {'role': 'train', 'games': 750, 'total': 1000}
+raw_extract {'role': 'train', 'games': 775, 'total': 1000}
+raw_extract {'role': 'train', 'games': 800, 'total': 1000}
+raw_extract {'role': 'train', 'games': 825, 'total': 1000}
+raw_extract {'role': 'train', 'games': 850, 'total': 1000}
+raw_extract {'role': 'train', 'games': 875, 'total': 1000}
+raw_extract {'role': 'train', 'games': 900, 'total': 1000}
+raw_extract {'role': 'train', 'games': 925, 'total': 1000}
+raw_extract {'role': 'train', 'games': 950, 'total': 1000}
+raw_extract {'role': 'train', 'games': 975, 'total': 1000}
+raw_extract {'role': 'train', 'games': 1000, 'total': 1000}
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797856995.359806     296 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797856995.488069     296 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797856998.320279     296 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+public_features {'role': 'train', 'games': 25, 'total': 1000}
+public_features {'role': 'train', 'games': 50, 'total': 1000}
+public_features {'role': 'train', 'games': 75, 'total': 1000}
+public_features {'role': 'train', 'games': 100, 'total': 1000}
+public_features {'role': 'train', 'games': 125, 'total': 1000}
+public_features {'role': 'train', 'games': 150, 'total': 1000}
+public_features {'role': 'train', 'games': 175, 'total': 1000}
+public_features {'role': 'train', 'games': 200, 'total': 1000}
+public_features {'role': 'train', 'games': 225, 'total': 1000}
+public_features {'role': 'train', 'games': 250, 'total': 1000}
+public_features {'role': 'train', 'games': 275, 'total': 1000}
+public_features {'role': 'train', 'games': 300, 'total': 1000}
+public_features {'role': 'train', 'games': 325, 'total': 1000}
+public_features {'role': 'train', 'games': 350, 'total': 1000}
+public_features {'role': 'train', 'games': 375, 'total': 1000}
+public_features {'role': 'train', 'games': 400, 'total': 1000}
+public_features {'role': 'train', 'games': 425, 'total': 1000}
+public_features {'role': 'train', 'games': 450, 'total': 1000}
+public_features {'role': 'train', 'games': 475, 'total': 1000}
+public_features {'role': 'train', 'games': 500, 'total': 1000}
+public_features {'role': 'train', 'games': 525, 'total': 1000}
+public_features {'role': 'train', 'games': 550, 'total': 1000}
+public_features {'role': 'train', 'games': 575, 'total': 1000}
+public_features {'role': 'train', 'games': 600, 'total': 1000}
+public_features {'role': 'train', 'games': 625, 'total': 1000}
+public_features {'role': 'train', 'games': 650, 'total': 1000}
+public_features {'role': 'train', 'games': 675, 'total': 1000}
+public_features {'role': 'train', 'games': 700, 'total': 1000}
+public_features {'role': 'train', 'games': 725, 'total': 1000}
+public_features {'role': 'train', 'games': 750, 'total': 1000}
+public_features {'role': 'train', 'games': 775, 'total': 1000}
+public_features {'role': 'train', 'games': 800, 'total': 1000}
+public_features {'role': 'train', 'games': 825, 'total': 1000}
+public_features {'role': 'train', 'games': 850, 'total': 1000}
+public_features {'role': 'train', 'games': 875, 'total': 1000}
+public_features {'role': 'train', 'games': 900, 'total': 1000}
+public_features {'role': 'train', 'games': 925, 'total': 1000}
+public_features {'role': 'train', 'games': 950, 'total': 1000}
+public_features {'role': 'train', 'games': 975, 'total': 1000}
+public_features {'role': 'train', 'games': 1000, 'total': 1000}
+prepared {'role': 'train', 'games': 1000, 'positions': 31961}
+raw_extract {'role': 'development', 'games': 25, 'total': 200}
+raw_extract {'role': 'development', 'games': 50, 'total': 200}
+raw_extract {'role': 'development', 'games': 75, 'total': 200}
+raw_extract {'role': 'development', 'games': 100, 'total': 200}
+raw_extract {'role': 'development', 'games': 125, 'total': 200}
+raw_extract {'role': 'development', 'games': 150, 'total': 200}
+raw_extract {'role': 'development', 'games': 175, 'total': 200}
+raw_extract {'role': 'development', 'games': 200, 'total': 200}
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797857319.137430     413 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797857319.216037     413 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797857322.262591     413 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+public_features {'role': 'development', 'games': 25, 'total': 200}
+public_features {'role': 'development', 'games': 50, 'total': 200}
+public_features {'role': 'development', 'games': 75, 'total': 200}
+public_features {'role': 'development', 'games': 100, 'total': 200}
+public_features {'role': 'development', 'games': 125, 'total': 200}
+public_features {'role': 'development', 'games': 150, 'total': 200}
+public_features {'role': 'development', 'games': 175, 'total': 200}
+public_features {'role': 'development', 'games': 200, 'total': 200}
+prepared {'role': 'development', 'games': 200, 'positions': 6400}
+models_frozen {'selected': 'anchor', 'seeds': {'control': 2026121302, 'anchor': 2026121302}}
+raw_extract {'role': 'final', 'games': 25, 'total': 200}
+raw_extract {'role': 'final', 'games': 50, 'total': 200}
+raw_extract {'role': 'final', 'games': 75, 'total': 200}
+raw_extract {'role': 'final', 'games': 100, 'total': 200}
+raw_extract {'role': 'final', 'games': 125, 'total': 200}
+raw_extract {'role': 'final', 'games': 150, 'total': 200}
+raw_extract {'role': 'final', 'games': 175, 'total': 200}
+raw_extract {'role': 'final', 'games': 200, 'total': 200}
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797859763.432698    4044 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797859763.562880    4044 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797859764.902703    4044 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+public_features {'role': 'final', 'games': 25, 'total': 200}
+public_features {'role': 'final', 'games': 50, 'total': 200}
+public_features {'role': 'final', 'games': 75, 'total': 200}
+public_features {'role': 'final', 'games': 100, 'total': 200}
+public_features {'role': 'final', 'games': 125, 'total': 200}
+public_features {'role': 'final', 'games': 150, 'total': 200}
+public_features {'role': 'final', 'games': 175, 'total': 200}
+public_features {'role': 'final', 'games': 200, 'total': 200}
+prepared {'role': 'final', 'games': 200, 'positions': 6391}
+Traceback (most recent call last):
+  File "/home/p-user/WSL/AI-0810/tenhou_data/experiments/riichi_anchor1000_20261221/report.py", line 153, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/p-user/WSL/AI-0810/tenhou_data/experiments/riichi_anchor1000_20261221/report.py", line 152, in main
+    save(OUT/'completion.json',done);status('complete',**done)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/p-user/WSL/AI-0810/tenhou_data/experiments/riichi_anchor1000_20261221/study_common.py", line 17, in status
+    d=dict(stage=stage,timestamp=time.time(),elapsed_seconds=time.time()-START,pid=os.getpid(),**kw)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'timestamp'

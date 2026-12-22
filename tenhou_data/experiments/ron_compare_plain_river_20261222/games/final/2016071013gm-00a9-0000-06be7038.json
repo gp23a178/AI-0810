@@ -1,0 +1,2794 @@
+{
+  "run_id": "0a880f179f62ccba75247b16cbaffd834fb394eea78b653b23a24dc61efa82d6",
+  "selection_sha256": "b920ab52f296162085e0d110caf91a4f252fae92c0d23848ea0de4ef8527f579",
+  "game_id": "2016071013gm-00a9-0000-06be7038",
+  "xml_sha256": "53298f23440222d8da22b06f6077bd8bb754e68bf2058b0ae08fa1129c829164",
+  "oracle_checks": {
+    "recorded_ron_verified": 4,
+    "draw_turn_discards": 677,
+    "shape_pass_offers": 10,
+    "shape_pass_not_legal_ron": 6,
+    "eligible_positions": 174,
+    "selected_positions": 32
+  },
+  "positions": [
+    {
+      "state_index": 43,
+      "candidates": [
+        9,
+        15,
+        16,
+        20,
+        29,
+        34
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.1358226620000096
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.061881104999883974
+        }
+      }
+    },
+    {
+      "state_index": 122,
+      "candidates": [
+        1,
+        15,
+        16,
+        17,
+        20,
+        22,
+        25,
+        26,
+        27,
+        30,
+        31,
+        33,
+        34
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.057477027000004455
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.053620474999888756
+        }
+      }
+    },
+    {
+      "state_index": 164,
+      "candidates": [
+        1,
+        15,
+        16,
+        17,
+        20,
+        22,
+        23,
+        25,
+        26,
+        27,
+        34
+      ],
+      "truth": [],
+      "riichi_threat": true,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            0,
+            128
+          ],
+          "seconds": 0.06386274299984507
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            0,
+            128
+          ],
+          "seconds": 0.06269120000001749
+        }
+      }
+    },
+    {
+      "state_index": 231,
+      "candidates": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12,
+        17,
+        20,
+        23,
+        31,
+        32
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.06183903199985252
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.062121357000023636
+        }
+      }
+    },
+    {
+      "state_index": 255,
+      "candidates": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        12,
+        14,
+        20,
+        23,
+        31
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0078125,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0078125,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.06333097100014129
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.0622273869998935
+        }
+      }
+    },
+    {
+      "state_index": 287,
+      "candidates": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        23
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.06068225799981519
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.060860435999984475
+        }
+      }
+    },
+    {
+      "state_index": 335,
+      "candidates": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        14,
+        16
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.06209104699996715
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.06401393999999527
+        }
+      }
+    },
+    {
+      "state_index": 372,
+      "candidates": [
+        6,
+        12,
+        13,
+        16,
+        17,
+        24,
+        25,
+        34
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05604734799999278
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05998803199986469
+        }
+      }
+    },
+    {
+      "state_index": 380,
+      "candidates": [
+        12,
+        13,
+        16,
+        17,
+        24,
+        25,
+        30,
+        34
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.10379336400001193
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.07021764399996755
+        }
+      }
+    },
+    {
+      "state_index": 388,
+      "candidates": [
+        12,
+        13,
+        16,
+        17,
+        34
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05816297100000156
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05549208399997951
+        }
+      }
+    },
+    {
+      "state_index": 396,
+      "candidates": [
+        12,
+        13,
+        16,
+        17,
+        19,
+        34
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.057978831999889735
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05784898999991128
+        }
+      }
+    },
+    {
+      "state_index": 488,
+      "candidates": [
+        13,
+        17,
+        29,
+        34
+      ],
+      "truth": [
+        34
+      ],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.060266496999929586
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.07171752799990827
+        }
+      }
+    },
+    {
+      "state_index": 509,
+      "candidates": [
+        2,
+        4,
+        11,
+        17,
+        18,
+        23,
+        25,
+        31,
+        32,
+        33,
+        34
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.057622074999926554
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.06693033500005185
+        }
+      }
+    },
+    {
+      "state_index": 601,
+      "candidates": [
+        2,
+        3,
+        4,
+        16,
+        17,
+        18,
+        22,
+        25,
+        32
+      ],
+      "truth": [
+        25
+      ],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.0575408540000808
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.059175120999952924
+        }
+      }
+    },
+    {
+      "state_index": 617,
+      "candidates": [
+        1,
+        2,
+        3,
+        16,
+        17,
+        18,
+        25,
+        32
+      ],
+      "truth": [
+        25
+      ],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05757131699988349
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0078125,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0078125,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.060880090999944514
+        }
+      }
+    },
+    {
+      "state_index": 633,
+      "candidates": [
+        2,
+        3,
+        16,
+        17,
+        18,
+        22,
+        25,
+        32
+      ],
+      "truth": [
+        25
+      ],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05539296199981436
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.06162606899988532
+        }
+      }
+    },
+    {
+      "state_index": 656,
+      "candidates": [
+        1,
+        3,
+        7,
+        8,
+        9,
+        11,
+        14,
+        19,
+        20,
+        23,
+        24,
+        26,
+        28
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.07833760600010464
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.09526612900003784
+        }
+      }
+    },
+    {
+      "state_index": 719,
+      "candidates": [
+        1,
+        6,
+        7,
+        8,
+        11,
+        14,
+        17,
+        19,
+        26,
+        27,
+        28,
+        32,
+        33
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.07632858500005568
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.059736786000030406
+        }
+      }
+    },
+    {
+      "state_index": 735,
+      "candidates": [
+        5,
+        6,
+        7,
+        8,
+        11,
+        14,
+        17,
+        19,
+        20,
+        26,
+        27,
+        28,
+        33
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.058611226000039096
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.061802510000006805
+        }
+      }
+    },
+    {
+      "state_index": 767,
+      "candidates": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        14,
+        17,
+        19,
+        20,
+        24,
+        26,
+        27
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.057541100999969785
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.06106007100015631
+        }
+      }
+    },
+    {
+      "state_index": 783,
+      "candidates": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        13,
+        14,
+        17,
+        20,
+        24,
+        26
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.06134405100010554
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.06092555700001867
+        }
+      }
+    },
+    {
+      "state_index": 899,
+      "candidates": [
+        1,
+        3,
+        13,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        25
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05632669400006307
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05871572199998809
+        }
+      }
+    },
+    {
+      "state_index": 994,
+      "candidates": [
+        1,
+        3,
+        5,
+        6,
+        8,
+        9,
+        25,
+        26,
+        27
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05933304100017267
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05900624500009144
+        }
+      }
+    },
+    {
+      "state_index": 1002,
+      "candidates": [
+        1,
+        5,
+        6,
+        8,
+        9,
+        15,
+        25,
+        26,
+        27
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05760672899987185
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.057632464999869626
+        }
+      }
+    },
+    {
+      "state_index": 1060,
+      "candidates": [
+        5,
+        8,
+        9,
+        13,
+        15,
+        26,
+        27,
+        32
+      ],
+      "truth": [],
+      "riichi_threat": true,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            1,
+            128
+          ],
+          "seconds": 0.060717142000157764
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            0,
+            128
+          ],
+          "seconds": 0.06855069900007038
+        }
+      }
+    },
+    {
+      "state_index": 1073,
+      "candidates": [
+        2,
+        5,
+        8,
+        11,
+        13,
+        15,
+        16,
+        17,
+        18,
+        32,
+        33,
+        34
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.09546400400017774
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.06821314400008305
+        }
+      }
+    },
+    {
+      "state_index": 1093,
+      "candidates": [
+        2,
+        11,
+        13,
+        15,
+        16,
+        17,
+        32,
+        33,
+        34
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05752381999991485
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05951768199997787
+        }
+      }
+    },
+    {
+      "state_index": 1189,
+      "candidates": [
+        1,
+        6,
+        7,
+        8,
+        11,
+        12,
+        17,
+        21,
+        22,
+        29,
+        31,
+        32
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05616945699989628
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05417088700005479
+        }
+      }
+    },
+    {
+      "state_index": 1261,
+      "candidates": [
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        17,
+        21,
+        22
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.06895651200011343
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.06745394499989743
+        }
+      }
+    },
+    {
+      "state_index": 1291,
+      "candidates": [
+        3,
+        5,
+        7,
+        16,
+        17,
+        18,
+        21,
+        22,
+        25,
+        28,
+        34
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.0547614810000141
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.056512985000154004
+        }
+      }
+    },
+    {
+      "state_index": 1303,
+      "candidates": [
+        3,
+        5,
+        7,
+        16,
+        17,
+        18,
+        21,
+        22,
+        29
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.058862592000195946
+        },
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05787001299995609
+        }
+      }
+    },
+    {
+      "state_index": 1427,
+      "candidates": [
+        6,
+        8,
+        13,
+        19,
+        20,
+        21,
+        29,
+        32,
+        34
+      ],
+      "truth": [],
+      "riichi_threat": false,
+      "models": {
+        "river": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.05710575900002368
+        },
+        "current": {
+          "scores": {
+            "joint_frequency": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "conditional_union_min8": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "accepted_hypotheses": [
+            128,
+            128,
+            128
+          ],
+          "seconds": 0.061140539000007266
+        }
+      }
+    }
+  ],
+  "payload_sha256": "69e446ab7583010b69423264347205a49d8f6f305246031ea3b89b1c804e5b78"
+}

@@ -1,0 +1,17 @@
+{
+  "created_timestamp": 1797827062.0532668,
+  "analysis_role": "train/calibration100 only",
+  "max_positions_per_game": 32,
+  "unit": "one declaration per game+round+relative opponent; first sampled snapshot with all three numeric categories and public concealed size13; selected using public data only",
+  "categories": [
+    "declaration discard",
+    "tedashi among preceding3 self discards",
+    "last3 post-declaration tsumogiri"
+  ],
+  "outcome": "current concealed presence of valid same-suit rank +/-1 neighboring the numeric discard, averaged within declaration/category",
+  "residual": "actual presence minus fixed CNN predicted presence at same snapshot",
+  "gate": ">=40 declaration units in >=20 games; any paired residual difference abs>=.02 and 3-comparison simultaneous95 interval excludes0",
+  "bootstrap": 10000,
+  "not_causal": true,
+  "not_independent_validation": true
+}

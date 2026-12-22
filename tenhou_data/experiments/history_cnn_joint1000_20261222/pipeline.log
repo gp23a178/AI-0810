@@ -1,0 +1,25 @@
+models_frozen {'selected': 'joint', 'selected_seeds': {'frozen': 2026121302, 'joint': 2026121302}}
+raw_extract {'role': 'final', 'games': 25, 'total': 200}
+raw_extract {'role': 'final', 'games': 50, 'total': 200}
+raw_extract {'role': 'final', 'games': 75, 'total': 200}
+raw_extract {'role': 'final', 'games': 100, 'total': 200}
+raw_extract {'role': 'final', 'games': 125, 'total': 200}
+raw_extract {'role': 'final', 'games': 150, 'total': 200}
+raw_extract {'role': 'final', 'games': 175, 'total': 200}
+raw_extract {'role': 'final', 'games': 200, 'total': 200}
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797919716.569754     483 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797919716.799825     483 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797919720.544841     483 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+public_features {'role': 'final', 'games': 25, 'total': 200}
+public_features {'role': 'final', 'games': 50, 'total': 200}
+public_features {'role': 'final', 'games': 75, 'total': 200}
+public_features {'role': 'final', 'games': 100, 'total': 200}
+public_features {'role': 'final', 'games': 125, 'total': 200}
+public_features {'role': 'final', 'games': 150, 'total': 200}
+public_features {'role': 'final', 'games': 175, 'total': 200}
+public_features {'role': 'final', 'games': 200, 'total': 200}
+prepared {'role': 'final', 'games': 200, 'positions': 6400}
+complete {'complete': True, 'timestamp': 1797920080.2316444, 'elapsed_seconds': 27952.823283195496, 'trained_models': 6, 'additional_epochs': 20, 'seeds': (2026121301, 2026121302, 2026121303), 'training_games': 1000, 'development_games': 200, 'final_games': 200, 'selected': {'config': 'joint', 'seed': 2026121302}, 'training_seconds_sum': 9056.789283631999, 'report_sha256': 'afa1909d633237ea3e0067b9c1f3b7636e3e96f0cc3b035ef1713e7da9c4f04e', 'results_sha256': '7c61a7a98f686c9574f5baee724b951b4a2f1790a69be0271aa8760172316beb', 'protocol_sha256': 'f324aeea910980cae8546c4efb6352656d853c373149319dc115d8db3ee36dd7', 'production_unchanged': True, 'previous_studies_unchanged': True, 'final_independent': True}

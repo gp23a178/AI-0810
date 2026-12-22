@@ -1,0 +1,7985 @@
+{
+  "run_id": "0a880f179f62ccba75247b16cbaffd834fb394eea78b653b23a24dc61efa82d6",
+  "rows": [
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.0078125,
+      "games": 200,
+      "warning_games": 193,
+      "metrics": {
+        "precision": {
+          "value": 0.11904761904761904,
+          "ci95": [
+            0.09712577806931857,
+            0.14272394460679222
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.0774526678141136,
+          "ci95": [
+            0.06127275699256663,
+            0.09458690237531135
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.11984375,
+          "ci95": [
+            0.1109375,
+            0.12875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 135.0,
+          "ci95": [
+            105.0,
+            169.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 999.0,
+          "ci95": [
+            904.0,
+            1099.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1608.0,
+          "ci95": [
+            1487.0,
+            1730.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 61275.0,
+          "ci95": [
+            60534.975,
+            61990.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 1134.0,
+          "ci95": [
+            1024.0,
+            1250.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 767.0,
+          "ci95": [
+            710.0,
+            824.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.01,
+      "games": 200,
+      "warning_games": 58,
+      "metrics": {
+        "precision": {
+          "value": 0.18446601941747573,
+          "ci95": [
+            0.10752688172043011,
+            0.26495726495726496
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.010900745840504877,
+          "ci95": [
+            0.005474427584608808,
+            0.017074667843852587
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.0125,
+          "ci95": [
+            0.00953125,
+            0.015625
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 19.0,
+          "ci95": [
+            10.0,
+            30.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 84.0,
+          "ci95": [
+            61.0,
+            109.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1724.0,
+          "ci95": [
+            1595.0,
+            1854.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62190.0,
+          "ci95": [
+            61448.0,
+            62910.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 103.0,
+          "ci95": [
+            75.0,
+            134.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 80.0,
+          "ci95": [
+            61.0,
+            100.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.015625,
+      "games": 200,
+      "warning_games": 58,
+      "metrics": {
+        "precision": {
+          "value": 0.18446601941747573,
+          "ci95": [
+            0.10752688172043011,
+            0.26495726495726496
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.010900745840504877,
+          "ci95": [
+            0.005474427584608808,
+            0.017074667843852587
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.0125,
+          "ci95": [
+            0.00953125,
+            0.015625
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 19.0,
+          "ci95": [
+            10.0,
+            30.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 84.0,
+          "ci95": [
+            61.0,
+            109.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1724.0,
+          "ci95": [
+            1595.0,
+            1854.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62190.0,
+          "ci95": [
+            61448.0,
+            62910.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 103.0,
+          "ci95": [
+            75.0,
+            134.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 80.0,
+          "ci95": [
+            61.0,
+            100.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.02,
+      "games": 200,
+      "warning_games": 18,
+      "metrics": {
+        "precision": {
+          "value": 0.2857142857142857,
+          "ci95": [
+            0.11538461538461539,
+            0.5
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.004589787722317842,
+          "ci95": [
+            0.001167491294461522,
+            0.008719464905999006
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.003125,
+          "ci95": [
+            0.001875,
+            0.0046875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 8.0,
+          "ci95": [
+            2.0,
+            15.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 20.0,
+          "ci95": [
+            8.0,
+            36.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1735.0,
+          "ci95": [
+            1605.0,
+            1865.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62254.0,
+          "ci95": [
+            61506.0,
+            62974.025
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 28.0,
+          "ci95": [
+            13.0,
+            49.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 20.0,
+          "ci95": [
+            12.0,
+            30.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.03,
+      "games": 200,
+      "warning_games": 4,
+      "metrics": {
+        "precision": {
+          "value": 0.18181818181818182,
+          "ci95": [
+            0.0,
+            0.25
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.0011474469305794606,
+          "ci95": [
+            0.0,
+            0.0035971223021582736
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.000625,
+          "ci95": [
+            0.00015625,
+            0.00125
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 2.0,
+          "ci95": [
+            0.0,
+            6.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 9.0,
+          "ci95": [
+            1.0,
+            23.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1741.0,
+          "ci95": [
+            1610.0,
+            1872.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62265.0,
+          "ci95": [
+            61520.0,
+            62985.025
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 11.0,
+          "ci95": [
+            1.0,
+            29.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 4.0,
+          "ci95": [
+            1.0,
+            8.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.03125,
+      "games": 200,
+      "warning_games": 4,
+      "metrics": {
+        "precision": {
+          "value": 0.18181818181818182,
+          "ci95": [
+            0.0,
+            0.25
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.0011474469305794606,
+          "ci95": [
+            0.0,
+            0.0035971223021582736
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.000625,
+          "ci95": [
+            0.00015625,
+            0.00125
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 2.0,
+          "ci95": [
+            0.0,
+            6.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 9.0,
+          "ci95": [
+            1.0,
+            23.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1741.0,
+          "ci95": [
+            1610.0,
+            1872.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62265.0,
+          "ci95": [
+            61520.0,
+            62985.025
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 11.0,
+          "ci95": [
+            1.0,
+            29.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 4.0,
+          "ci95": [
+            1.0,
+            8.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.05,
+      "games": 200,
+      "warning_games": 1,
+      "metrics": {
+        "precision": {
+          "value": 0.25,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "recall": {
+          "value": 0.0005737234652897303,
+          "ci95": [
+            0.0,
+            0.0017985611510791368
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.00015625,
+          "ci95": [
+            0.0,
+            0.00046875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 3.0,
+          "ci95": [
+            0.0,
+            9.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1742.0,
+          "ci95": [
+            1611.0,
+            1874.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62271.0,
+          "ci95": [
+            61525.0,
+            62989.025
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 4.0,
+          "ci95": [
+            0.0,
+            12.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.075,
+      "games": 200,
+      "warning_games": 1,
+      "metrics": {
+        "precision": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.00015625,
+          "ci95": [
+            0.0,
+            0.00046875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62273.0,
+          "ci95": [
+            61527.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.1,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.15,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.2,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.3,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.4,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.5,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.6,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.7,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.8,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 0.9,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "threshold": 1.0,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.0078125,
+      "games": 200,
+      "warning_games": 192,
+      "metrics": {
+        "precision": {
+          "value": 0.11338289962825279,
+          "ci95": [
+            0.09119450610432851,
+            0.136493331240573
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.0699942627653471,
+          "ci95": [
+            0.054365285438005874,
+            0.08649553571428571
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.11390625,
+          "ci95": [
+            0.10515234375000002,
+            0.1228125
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 122.0,
+          "ci95": [
+            93.0,
+            154.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 954.0,
+          "ci95": [
+            860.0,
+            1051.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1621.0,
+          "ci95": [
+            1500.0,
+            1743.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 61320.0,
+          "ci95": [
+            60581.975,
+            62036.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 1076.0,
+          "ci95": [
+            967.0,
+            1190.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 729.0,
+          "ci95": [
+            672.975,
+            786.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.01,
+      "games": 200,
+      "warning_games": 57,
+      "metrics": {
+        "precision": {
+          "value": 0.18627450980392157,
+          "ci95": [
+            0.10869565217391304,
+            0.26732673267326734
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.010900745840504877,
+          "ci95": [
+            0.005474427584608808,
+            0.017074667843852587
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.01234375,
+          "ci95": [
+            0.009375,
+            0.01546875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 19.0,
+          "ci95": [
+            10.0,
+            30.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 83.0,
+          "ci95": [
+            60.0,
+            108.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1724.0,
+          "ci95": [
+            1595.0,
+            1854.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62191.0,
+          "ci95": [
+            61449.0,
+            62910.025
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 102.0,
+          "ci95": [
+            74.0,
+            133.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 79.0,
+          "ci95": [
+            60.0,
+            99.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.015625,
+      "games": 200,
+      "warning_games": 51,
+      "metrics": {
+        "precision": {
+          "value": 0.1797752808988764,
+          "ci95": [
+            0.10294117647058823,
+            0.2564159292035397
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.009179575444635685,
+          "ci95": [
+            0.004506915437475727,
+            0.0145518661961142
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.01046875,
+          "ci95": [
+            0.0078125,
+            0.01328125
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 16.0,
+          "ci95": [
+            8.0,
+            26.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 73.0,
+          "ci95": [
+            52.0,
+            97.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1727.0,
+          "ci95": [
+            1598.0,
+            1857.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62201.0,
+          "ci95": [
+            61457.0,
+            62921.025
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 89.0,
+          "ci95": [
+            63.0,
+            118.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 67.0,
+          "ci95": [
+            50.0,
+            85.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.02,
+      "games": 200,
+      "warning_games": 18,
+      "metrics": {
+        "precision": {
+          "value": 0.2857142857142857,
+          "ci95": [
+            0.11538461538461539,
+            0.5
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.004589787722317842,
+          "ci95": [
+            0.001167491294461522,
+            0.008719464905999006
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.003125,
+          "ci95": [
+            0.001875,
+            0.0046875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 8.0,
+          "ci95": [
+            2.0,
+            15.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 20.0,
+          "ci95": [
+            8.0,
+            36.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1735.0,
+          "ci95": [
+            1605.0,
+            1865.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62254.0,
+          "ci95": [
+            61506.0,
+            62974.025
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 28.0,
+          "ci95": [
+            13.0,
+            49.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 20.0,
+          "ci95": [
+            12.0,
+            30.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.03,
+      "games": 200,
+      "warning_games": 4,
+      "metrics": {
+        "precision": {
+          "value": 0.18181818181818182,
+          "ci95": [
+            0.0,
+            0.25
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.0011474469305794606,
+          "ci95": [
+            0.0,
+            0.0035971223021582736
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.000625,
+          "ci95": [
+            0.00015625,
+            0.00125
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 2.0,
+          "ci95": [
+            0.0,
+            6.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 9.0,
+          "ci95": [
+            1.0,
+            23.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1741.0,
+          "ci95": [
+            1610.0,
+            1872.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62265.0,
+          "ci95": [
+            61520.0,
+            62985.025
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 11.0,
+          "ci95": [
+            1.0,
+            29.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 4.0,
+          "ci95": [
+            1.0,
+            8.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.03125,
+      "games": 200,
+      "warning_games": 4,
+      "metrics": {
+        "precision": {
+          "value": 0.18181818181818182,
+          "ci95": [
+            0.0,
+            0.25
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.0011474469305794606,
+          "ci95": [
+            0.0,
+            0.0035971223021582736
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.000625,
+          "ci95": [
+            0.00015625,
+            0.00125
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 2.0,
+          "ci95": [
+            0.0,
+            6.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 9.0,
+          "ci95": [
+            1.0,
+            23.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1741.0,
+          "ci95": [
+            1610.0,
+            1872.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62265.0,
+          "ci95": [
+            61520.0,
+            62985.025
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 11.0,
+          "ci95": [
+            1.0,
+            29.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 4.0,
+          "ci95": [
+            1.0,
+            8.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.05,
+      "games": 200,
+      "warning_games": 1,
+      "metrics": {
+        "precision": {
+          "value": 0.25,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "recall": {
+          "value": 0.0005737234652897303,
+          "ci95": [
+            0.0,
+            0.0017985611510791368
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.00015625,
+          "ci95": [
+            0.0,
+            0.00046875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 3.0,
+          "ci95": [
+            0.0,
+            9.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1742.0,
+          "ci95": [
+            1611.0,
+            1874.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62271.0,
+          "ci95": [
+            61525.0,
+            62989.025
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 4.0,
+          "ci95": [
+            0.0,
+            12.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.075,
+      "games": 200,
+      "warning_games": 1,
+      "metrics": {
+        "precision": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.00015625,
+          "ci95": [
+            0.0,
+            0.00046875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62273.0,
+          "ci95": [
+            61527.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.1,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.15,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.2,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.3,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.4,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.5,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.6,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.7,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.8,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 0.9,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "threshold": 1.0,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06907799484328318,
+          "ci95": [
+            0.06836247572308962,
+            0.06986147374639429
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.0078125,
+      "games": 200,
+      "warning_games": 192,
+      "metrics": {
+        "precision": {
+          "value": 0.10488245931283906,
+          "ci95": [
+            0.08542213939472042,
+            0.12433427291682755
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.06655192197360872,
+          "ci95": [
+            0.05239173397434637,
+            0.08115942028985507
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.1125,
+          "ci95": [
+            0.1028125,
+            0.1225
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 116.0,
+          "ci95": [
+            90.0,
+            144.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 990.0,
+          "ci95": [
+            888.0,
+            1097.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1627.0,
+          "ci95": [
+            1506.0,
+            1749.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 61284.0,
+          "ci95": [
+            60551.975,
+            61998.05
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 1106.0,
+          "ci95": [
+            990.0,
+            1229.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 720.0,
+          "ci95": [
+            658.0,
+            784.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.01,
+      "games": 200,
+      "warning_games": 57,
+      "metrics": {
+        "precision": {
+          "value": 0.19130434782608696,
+          "ci95": [
+            0.1150327249262537,
+            0.26804123711340205
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.012621916236374068,
+          "ci95": [
+            0.006462889847390345,
+            0.019674804969387585
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.0121875,
+          "ci95": [
+            0.00921875,
+            0.01546875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 22.0,
+          "ci95": [
+            11.0,
+            34.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 93.0,
+          "ci95": [
+            63.0,
+            128.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1721.0,
+          "ci95": [
+            1591.0,
+            1852.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62181.0,
+          "ci95": [
+            61432.975,
+            62902.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 115.0,
+          "ci95": [
+            79.0,
+            158.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 78.0,
+          "ci95": [
+            59.0,
+            99.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.015625,
+      "games": 200,
+      "warning_games": 57,
+      "metrics": {
+        "precision": {
+          "value": 0.19130434782608696,
+          "ci95": [
+            0.1150327249262537,
+            0.26804123711340205
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.012621916236374068,
+          "ci95": [
+            0.006462889847390345,
+            0.019674804969387585
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.0121875,
+          "ci95": [
+            0.00921875,
+            0.01546875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 22.0,
+          "ci95": [
+            11.0,
+            34.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 93.0,
+          "ci95": [
+            63.0,
+            128.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1721.0,
+          "ci95": [
+            1591.0,
+            1852.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62181.0,
+          "ci95": [
+            61432.975,
+            62902.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 115.0,
+          "ci95": [
+            79.0,
+            158.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 78.0,
+          "ci95": [
+            59.0,
+            99.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.02,
+      "games": 200,
+      "warning_games": 16,
+      "metrics": {
+        "precision": {
+          "value": 0.2,
+          "ci95": [
+            0.045454545454545456,
+            0.3333333333333333
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.0034423407917383822,
+          "ci95": [
+            0.0005558566487554814,
+            0.007332386407736845
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.0025,
+          "ci95": [
+            0.00140625,
+            0.00375
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 6.0,
+          "ci95": [
+            1.0,
+            13.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 24.0,
+          "ci95": [
+            12.0,
+            39.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1737.0,
+          "ci95": [
+            1606.0,
+            1868.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62250.0,
+          "ci95": [
+            61504.975,
+            62969.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 30.0,
+          "ci95": [
+            14.0,
+            50.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 16.0,
+          "ci95": [
+            9.0,
+            24.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.03,
+      "games": 200,
+      "warning_games": 7,
+      "metrics": {
+        "precision": {
+          "value": 0.26666666666666666,
+          "ci95": [
+            0.0,
+            0.5714285714285714
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.002294893861158921,
+          "ci95": [
+            0.0,
+            0.005440770452368583
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.00109375,
+          "ci95": [
+            0.0003125,
+            0.00203125
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 4.0,
+          "ci95": [
+            0.0,
+            9.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 11.0,
+          "ci95": [
+            2.0,
+            24.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1739.0,
+          "ci95": [
+            1608.0,
+            1870.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62263.0,
+          "ci95": [
+            61518.0,
+            62982.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 15.0,
+          "ci95": [
+            3.0,
+            33.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 7.0,
+          "ci95": [
+            2.0,
+            13.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.03125,
+      "games": 200,
+      "warning_games": 7,
+      "metrics": {
+        "precision": {
+          "value": 0.26666666666666666,
+          "ci95": [
+            0.0,
+            0.5714285714285714
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.002294893861158921,
+          "ci95": [
+            0.0,
+            0.005440770452368583
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.00109375,
+          "ci95": [
+            0.0003125,
+            0.00203125
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 4.0,
+          "ci95": [
+            0.0,
+            9.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 11.0,
+          "ci95": [
+            2.0,
+            24.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1739.0,
+          "ci95": [
+            1608.0,
+            1870.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62263.0,
+          "ci95": [
+            61518.0,
+            62982.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 15.0,
+          "ci95": [
+            3.0,
+            33.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 7.0,
+          "ci95": [
+            2.0,
+            13.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.05,
+      "games": 200,
+      "warning_games": 1,
+      "metrics": {
+        "precision": {
+          "value": 0.4,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "recall": {
+          "value": 0.0011474469305794606,
+          "ci95": [
+            0.0,
+            0.0035971223021582736
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.00015625,
+          "ci95": [
+            0.0,
+            0.00046875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 2.0,
+          "ci95": [
+            0.0,
+            6.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 3.0,
+          "ci95": [
+            0.0,
+            9.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1741.0,
+          "ci95": [
+            1610.0,
+            1872.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62271.0,
+          "ci95": [
+            61525.0,
+            62989.025
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 5.0,
+          "ci95": [
+            0.0,
+            15.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.075,
+      "games": 200,
+      "warning_games": 1,
+      "metrics": {
+        "precision": {
+          "value": 0.6666666666666666,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "recall": {
+          "value": 0.0011474469305794606,
+          "ci95": [
+            0.0,
+            0.0035971223021582736
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.00015625,
+          "ci95": [
+            0.0,
+            0.00046875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 2.0,
+          "ci95": [
+            0.0,
+            6.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1741.0,
+          "ci95": [
+            1610.0,
+            1872.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62273.0,
+          "ci95": [
+            61527.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 3.0,
+          "ci95": [
+            0.0,
+            9.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.1,
+      "games": 200,
+      "warning_games": 1,
+      "metrics": {
+        "precision": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.00015625,
+          "ci95": [
+            0.0,
+            0.00046875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62273.0,
+          "ci95": [
+            61527.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.15,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.2,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.3,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.4,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.5,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.6,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.7,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.8,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 0.9,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "threshold": 1.0,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.0078125,
+      "games": 200,
+      "warning_games": 189,
+      "metrics": {
+        "precision": {
+          "value": 0.10474308300395258,
+          "ci95": [
+            0.0842870283874121,
+            0.1256142380950925
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.060814687320711415,
+          "ci95": [
+            0.047201035052397915,
+            0.07517515379357484
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.1021875,
+          "ci95": [
+            0.09312109375000001,
+            0.11171875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 106.0,
+          "ci95": [
+            81.0,
+            134.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 906.0,
+          "ci95": [
+            808.0,
+            1009.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1637.0,
+          "ci95": [
+            1515.0,
+            1760.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 61368.0,
+          "ci95": [
+            60633.975,
+            62083.025
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 1012.0,
+          "ci95": [
+            901.0,
+            1132.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 654.0,
+          "ci95": [
+            595.975,
+            715.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.01,
+      "games": 200,
+      "warning_games": 53,
+      "metrics": {
+        "precision": {
+          "value": 0.17592592592592593,
+          "ci95": [
+            0.0970873786407767,
+            0.25478019233170973
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.010900745840504877,
+          "ci95": [
+            0.0050109965044060345,
+            0.017738517851952726
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.01125,
+          "ci95": [
+            0.0084375,
+            0.014375
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 19.0,
+          "ci95": [
+            9.0,
+            31.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 89.0,
+          "ci95": [
+            60.0,
+            123.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1724.0,
+          "ci95": [
+            1595.0,
+            1855.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62185.0,
+          "ci95": [
+            61436.975,
+            62906.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 108.0,
+          "ci95": [
+            73.0,
+            150.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 72.0,
+          "ci95": [
+            54.0,
+            92.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.015625,
+      "games": 200,
+      "warning_games": 49,
+      "metrics": {
+        "precision": {
+          "value": 0.1875,
+          "ci95": [
+            0.10606060606060606,
+            0.2672413793103448
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.010327022375215147,
+          "ci95": [
+            0.004741795485152067,
+            0.0168899242865463
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.01,
+          "ci95": [
+            0.00734375,
+            0.0128125
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 18.0,
+          "ci95": [
+            8.0,
+            30.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 78.0,
+          "ci95": [
+            51.0,
+            111.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1725.0,
+          "ci95": [
+            1596.0,
+            1855.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62196.0,
+          "ci95": [
+            61449.0,
+            62914.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 96.0,
+          "ci95": [
+            63.0,
+            137.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 64.0,
+          "ci95": [
+            47.0,
+            82.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.02,
+      "games": 200,
+      "warning_games": 16,
+      "metrics": {
+        "precision": {
+          "value": 0.2,
+          "ci95": [
+            0.045454545454545456,
+            0.3333333333333333
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.0034423407917383822,
+          "ci95": [
+            0.0005558566487554814,
+            0.007332386407736845
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.0025,
+          "ci95": [
+            0.00140625,
+            0.00375
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 6.0,
+          "ci95": [
+            1.0,
+            13.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 24.0,
+          "ci95": [
+            12.0,
+            39.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1737.0,
+          "ci95": [
+            1606.0,
+            1868.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62250.0,
+          "ci95": [
+            61504.975,
+            62969.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 30.0,
+          "ci95": [
+            14.0,
+            50.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 16.0,
+          "ci95": [
+            9.0,
+            24.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.03,
+      "games": 200,
+      "warning_games": 7,
+      "metrics": {
+        "precision": {
+          "value": 0.26666666666666666,
+          "ci95": [
+            0.0,
+            0.5714285714285714
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.002294893861158921,
+          "ci95": [
+            0.0,
+            0.005440770452368583
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.00109375,
+          "ci95": [
+            0.0003125,
+            0.00203125
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 4.0,
+          "ci95": [
+            0.0,
+            9.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 11.0,
+          "ci95": [
+            2.0,
+            24.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1739.0,
+          "ci95": [
+            1608.0,
+            1870.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62263.0,
+          "ci95": [
+            61518.0,
+            62982.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 15.0,
+          "ci95": [
+            3.0,
+            33.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 7.0,
+          "ci95": [
+            2.0,
+            13.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.03125,
+      "games": 200,
+      "warning_games": 7,
+      "metrics": {
+        "precision": {
+          "value": 0.3076923076923077,
+          "ci95": [
+            0.0,
+            0.6
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "recall": {
+          "value": 0.002294893861158921,
+          "ci95": [
+            0.0,
+            0.005440770452368583
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.00109375,
+          "ci95": [
+            0.0003125,
+            0.00203125
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 4.0,
+          "ci95": [
+            0.0,
+            9.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 9.0,
+          "ci95": [
+            1.0,
+            20.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1739.0,
+          "ci95": [
+            1608.0,
+            1870.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62265.0,
+          "ci95": [
+            61520.975,
+            62983.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 13.0,
+          "ci95": [
+            3.0,
+            28.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 7.0,
+          "ci95": [
+            2.0,
+            13.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.05,
+      "games": 200,
+      "warning_games": 1,
+      "metrics": {
+        "precision": {
+          "value": 0.4,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "recall": {
+          "value": 0.0011474469305794606,
+          "ci95": [
+            0.0,
+            0.0035971223021582736
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.00015625,
+          "ci95": [
+            0.0,
+            0.00046875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 2.0,
+          "ci95": [
+            0.0,
+            6.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 3.0,
+          "ci95": [
+            0.0,
+            9.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1741.0,
+          "ci95": [
+            1610.0,
+            1872.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62271.0,
+          "ci95": [
+            61525.0,
+            62989.025
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 5.0,
+          "ci95": [
+            0.0,
+            15.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.075,
+      "games": 200,
+      "warning_games": 1,
+      "metrics": {
+        "precision": {
+          "value": 0.6666666666666666,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "recall": {
+          "value": 0.0011474469305794606,
+          "ci95": [
+            0.0,
+            0.0035971223021582736
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_position_rate": {
+          "value": 0.00015625,
+          "ci95": [
+            0.0,
+            0.00046875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 2.0,
+          "ci95": [
+            0.0,
+            6.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fp": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1741.0,
+          "ci95": [
+            1610.0,
+            1872.0249999999996
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62273.0,
+          "ci95": [
+            61527.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 3.0,
+          "ci95": [
+            0.0,
+            9.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.1,
+      "games": 200,
+      "warning_games": 1,
+      "metrics": {
+        "precision": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.00015625,
+          "ci95": [
+            0.0,
+            0.00046875
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62273.0,
+          "ci95": [
+            61527.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warning_positions": {
+          "value": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.15,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.2,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.3,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.4,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.5,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.6,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.7,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.8,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 0.9,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "threshold": 1.0,
+      "games": 200,
+      "warning_games": 0,
+      "metrics": {
+        "precision": {
+          "value": null,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "denominator_zero"
+        },
+        "recall": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "warning_position_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "note": "insufficient_cluster_variation_conservative_interval"
+        },
+        "seconds_per_position": {
+          "value": 0.06782842881780976,
+          "ci95": [
+            0.06712762847009503,
+            0.06862914115901413
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fp": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "fn": {
+          "value": 1743.0,
+          "ci95": [
+            1611.975,
+            1875.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "tn": {
+          "value": 62274.0,
+          "ci95": [
+            61528.0,
+            62991.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "warnings": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            217600.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "warning_positions": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            6400.0
+          ],
+          "note": "zero_observed_events_conservative_range"
+        },
+        "positions": {
+          "value": 6400.0,
+          "ci95": [
+            6400.0,
+            6400.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        },
+        "candidate_tiles": {
+          "value": 64017.0,
+          "ci95": [
+            63253.975,
+            64761.0
+          ],
+          "note": "paired_game_cluster_percentile"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "training_games": 100,
+  "positions": 3200,
+  "declarations": 152,
+  "contributing_games": 72,
+  "round_labels_corrected": true,
+  "duplicate_declarations": 0,
+  "all_selected_outcomes_reproduce": true,
+  "bootstrap_statistics_reproduce": true,
+  "causal_prefix_tests": {
+    "duplicate_reach_markers_handled": true,
+    "pending_declaration_no_future_tile": true,
+    "future_prefix_not_used": true,
+    "post_tedashi_excluded": true,
+    "truncated_anchor_unknown": true,
+    "no_seat_or_suit_mixing": true
+  },
+  "opponent_hidden_draws_unknown": true,
+  "no_development_or_final_labels_used": true,
+  "new_model_trained": false,
+  "final_holdout_opened": false,
+  "baseline_hashes_unchanged": true,
+  "baseline_hashes_at_resume": {
+    "pifw_tehai_yosoku.py": "a88481752cabe512266963d0c50c45aa3db10d756b08ef7b76256c6df29d04c4",
+    "pifw_danger.py": "02deb085c3d1c9995fef6fd892aad5eea6ce76627b2ee810f8f70c96a4a02618",
+    "pifw_live.py": "cc82efa429d0a6f9b6b2f72b25ec4e8fbfe92e49c33937595a1024eec79d3642",
+    "paifu_csv_henkan.py": "e9d8d4be58b5addc210292314d7ade6433b4a67e713798a7c891b25ac946c915",
+    "pifw_ron_arrow_audit.py": "2e580382ab0bf112d913dbda17fb4156f5cfe81b192f0d68a046ea54cf3cdbd0",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/complete.json": "75aa6a6dd0a2449cf61f9615280610c8c4a917a370870d6f1dea2c842d0667d7",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/history.json": "3d0a464a2bc153ebca899578ff2c6e31a461edd46d2a9b1f640ae94468b182dd",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/model.json": "a2e83621c6f5a0c9e6b63265419613f199214f2e63408bc0102d68f051ad1516",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/model.keras": "83e4b1422cde1f509925f9ab28d1cb6e77df2b51734ac37efbdd6f8606cd745b",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/saved_model/fingerprint.pb": "17905c76f384081e35a4bf29d79c1eedfbd23b39042d721cf6cf9e2f46e3f74b",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/saved_model/saved_model.pb": "14af72eb5ed8d02e6517d12fe967b2391c5015791d7c0f786b4ddcfe0051c412",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/saved_model/variables/variables.data-00000-of-00001": "9ab3d62bf3ce0eb8eee927b5cf696ba0675812ecfb5df058ffa6f9db7cd4b630",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/saved_model/variables/variables.index": "7c1f8ef30be1e8ba068ef7e07a12c7e999500d89e0f0797e9112608511ebaba5"
+  },
+  "source_hashes": {
+    "tenhou_data/experiments/quick_riichi_anchor100_20261221/anchor_features.py": "1bfbba060dfb0bfea0a6d12ff9af77dcd3a5cf20cd1ec768d02bb912a13009c1",
+    "tenhou_data/experiments/quick_riichi_anchor100_20261221/analyze_train.py": "3284c6c6a1e492390ccbf350935817f7a027134fb50839e5195420f6059d3d89",
+    "paifu_csv_henkan.py": "e9d8d4be58b5addc210292314d7ade6433b4a67e713798a7c891b25ac946c915"
+  },
+  "source_data_hashes": {
+    "train_public.npz": "59d002b847e3c5528c88d244db88914579b7ea8d0d2dd700c1925c818046f234",
+    "train_features.npz": "d08eb37e392cee4ef2e2a1df5a2f7b584088e933d33de8b09981ad0d5659b198",
+    "training_reference_predictions.npz": "07c3d5e6961dfdadf4664b57bd108bde291248332e79ea742374229ead3275ed",
+    "training_analysis.json": "26dba9a24a010fdcdb042544a16abbf38c6903a42ba9a08403e0480b01ad344b"
+  }
+}

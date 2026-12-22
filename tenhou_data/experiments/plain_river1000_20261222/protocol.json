@@ -1,0 +1,60 @@
+{
+  "start": 1797922498.0220454,
+  "configs": [
+    "plain",
+    "river"
+  ],
+  "seeds": [
+    2026121301,
+    2026121302,
+    2026121303
+  ],
+  "pretraining": false,
+  "pretrained_games": 0,
+  "train_games": 1000,
+  "development_games": 200,
+  "final_games": 200,
+  "train_positions": 31961,
+  "max_positions_per_game": 32,
+  "raw_inputs": "390 public observation fields plus first20 public context fields; no past model predictions, heuristic safe masks, sequence Transformer, CNN, auxiliary targets or distillation",
+  "only_difference": "four same-suit river counts at offsets -2,-1,+1,+2 relative to each predicted tile; honors have zero neighbor inputs",
+  "model": "ordinary dense256 GELU dropout.1 dense256 GELU dropout.1 dense510; bias-free shared4->16->5 neighbor branch, input identically zero in baseline; initial last neighbor layer zero in both",
+  "shared_initial_weights": true,
+  "loss": "unweighted0..4 categorical NLL with identical public impossible-count mask",
+  "optimizer": "AdamW .001, weight_decay .0001, global_clip1, batch128,120epochs, cosine to .00005",
+  "selection": "minimum development NLL checkpoint; same fixed120 training epochs, then config3seed mean NLL and minimum seed NLL; no final selection",
+  "display": "same maximum expected overlap allocation; exact public concealed size; shared remaining supply and same-kind max4",
+  "primary": "river minus plain mean match count across3 seed scores",
+  "secondary": "publicly riichi subset",
+  "confidence": "10000 paired whole-game bootstrap; marginal95 and family2 simultaneous95, conditional on3 seeds; not ensemble",
+  "parent_data_manifest_sha256": "587728593d172972f663c1ad6727a257cc3c633ceefc848e5914ff3ede4bc445",
+  "baseline_hashes": {
+    "pifw_tehai_yosoku.py": "a88481752cabe512266963d0c50c45aa3db10d756b08ef7b76256c6df29d04c4",
+    "pifw_danger.py": "02deb085c3d1c9995fef6fd892aad5eea6ce76627b2ee810f8f70c96a4a02618",
+    "pifw_live.py": "cc82efa429d0a6f9b6b2f72b25ec4e8fbfe92e49c33937595a1024eec79d3642",
+    "paifu_csv_henkan.py": "e9d8d4be58b5addc210292314d7ade6433b4a67e713798a7c891b25ac946c915",
+    "pifw_ron_arrow_audit.py": "2e580382ab0bf112d913dbda17fb4156f5cfe81b192f0d68a046ea54cf3cdbd0",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/complete.json": "75aa6a6dd0a2449cf61f9615280610c8c4a917a370870d6f1dea2c842d0667d7",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/history.json": "3d0a464a2bc153ebca899578ff2c6e31a461edd46d2a9b1f640ae94468b182dd",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/model.json": "a2e83621c6f5a0c9e6b63265419613f199214f2e63408bc0102d68f051ad1516",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/model.keras": "83e4b1422cde1f509925f9ab28d1cb6e77df2b51734ac37efbdd6f8606cd745b",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/saved_model/fingerprint.pb": "17905c76f384081e35a4bf29d79c1eedfbd23b39042d721cf6cf9e2f46e3f74b",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/saved_model/saved_model.pb": "14af72eb5ed8d02e6517d12fe967b2391c5015791d7c0f786b4ddcfe0051c412",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/saved_model/variables/variables.data-00000-of-00001": "9ab3d62bf3ce0eb8eee927b5cf696ba0675812ecfb5df058ffa6f9db7cd4b630",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/saved_model/variables/variables.index": "7c1f8ef30be1e8ba068ef7e07a12c7e999500d89e0f0797e9112608511ebaba5"
+  },
+  "raw_data_hashes": {
+    "train": {
+      "x": "8cc568e1087a07dad5c1aee8a1685a2120ec807a70876696be2c83c57438a68c",
+      "extra": "343a5bcce7c8f878cddfcb52cfadc5a5cbf8d5fc0382147426d91c892a212b28",
+      "y": "a03b7d0967c93278c363103b6e2caad334190e532240bb91b6bedf8454bfc527",
+      "game": "32d0b4e7141cf6244f5b158aa971edd1e3b468088929fba0513287bdd2091f27"
+    },
+    "development": {
+      "x": "8123f71dd1cb971491663bafe7572398e99bb10aa7448a257583bff642a2f207",
+      "extra": "c896623301416acdf0c38604bac5ff410377ae1709d7b23f2098162198d3a32d",
+      "y": "c62b82c9c140e5406b76e4c8e71e27931519dceba5bb41d80eb04d1afda5efb1",
+      "game": "9670569cd6955a79d44c70ae2e710a2e69a1f18b5f0e57c550ba8c907a8487cb"
+    }
+  }
+}

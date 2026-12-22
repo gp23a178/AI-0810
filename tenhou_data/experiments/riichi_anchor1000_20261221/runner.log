@@ -1,0 +1,11 @@
+pipeline_failed {'error': "RuntimeError('report.py () exit=1')"}
+Traceback (most recent call last):
+  File "/home/p-user/WSL/AI-0810/tenhou_data/experiments/riichi_anchor1000_20261221/pipeline.py", line 42, in <module>
+    try:main()
+        ^^^^^^
+  File "/home/p-user/WSL/AI-0810/tenhou_data/experiments/riichi_anchor1000_20261221/pipeline.py", line 40, in main
+    run('report.py')
+  File "/home/p-user/WSL/AI-0810/tenhou_data/experiments/riichi_anchor1000_20261221/pipeline.py", line 8, in run
+    if code:raise RuntimeError(f'{script} {args} exit={code}')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: report.py () exit=1

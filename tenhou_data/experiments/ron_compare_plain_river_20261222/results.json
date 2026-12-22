@@ -1,0 +1,969 @@
+{
+  "run_id": "0a880f179f62ccba75247b16cbaffd834fb394eea78b653b23a24dc61efa82d6",
+  "final_games": 200,
+  "selected_policies": {
+    "primary": {
+      "current": {
+        "development_decision": {
+          "status": "diagnostic_only",
+          "policy": {
+            "model": "current",
+            "family": "joint_frequency",
+            "threshold": 0.0078125
+          }
+        },
+        "final": {
+          "model": "current",
+          "family": "joint_frequency",
+          "threshold": 0.0078125,
+          "games": 200,
+          "warning_games": 193,
+          "metrics": {
+            "precision": {
+              "value": 0.11904761904761904,
+              "ci95": [
+                0.09712577806931857,
+                0.14272394460679222
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "recall": {
+              "value": 0.0774526678141136,
+              "ci95": [
+                0.06127275699256663,
+                0.09458690237531135
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "warning_position_rate": {
+              "value": 0.11984375,
+              "ci95": [
+                0.1109375,
+                0.12875
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "seconds_per_position": {
+              "value": 0.06907799484328318,
+              "ci95": [
+                0.06836247572308962,
+                0.06986147374639429
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "tp": {
+              "value": 135.0,
+              "ci95": [
+                105.0,
+                169.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "fp": {
+              "value": 999.0,
+              "ci95": [
+                904.0,
+                1099.0249999999996
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "fn": {
+              "value": 1608.0,
+              "ci95": [
+                1487.0,
+                1730.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "tn": {
+              "value": 61275.0,
+              "ci95": [
+                60534.975,
+                61990.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "warnings": {
+              "value": 1134.0,
+              "ci95": [
+                1024.0,
+                1250.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "warning_positions": {
+              "value": 767.0,
+              "ci95": [
+                710.0,
+                824.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "positions": {
+              "value": 6400.0,
+              "ci95": [
+                6400.0,
+                6400.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "candidate_tiles": {
+              "value": 64017.0,
+              "ci95": [
+                63253.975,
+                64761.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            }
+          }
+        },
+        "point_target_met": false,
+        "conservative_target_met": false
+      },
+      "river": {
+        "development_decision": {
+          "status": "diagnostic_only",
+          "policy": {
+            "model": "river",
+            "family": "joint_frequency",
+            "threshold": 0.0078125
+          }
+        },
+        "final": {
+          "model": "river",
+          "family": "joint_frequency",
+          "threshold": 0.0078125,
+          "games": 200,
+          "warning_games": 192,
+          "metrics": {
+            "precision": {
+              "value": 0.10488245931283906,
+              "ci95": [
+                0.08542213939472042,
+                0.12433427291682755
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "recall": {
+              "value": 0.06655192197360872,
+              "ci95": [
+                0.05239173397434637,
+                0.08115942028985507
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "warning_position_rate": {
+              "value": 0.1125,
+              "ci95": [
+                0.1028125,
+                0.1225
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "seconds_per_position": {
+              "value": 0.06782842881780976,
+              "ci95": [
+                0.06712762847009503,
+                0.06862914115901413
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "tp": {
+              "value": 116.0,
+              "ci95": [
+                90.0,
+                144.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "fp": {
+              "value": 990.0,
+              "ci95": [
+                888.0,
+                1097.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "fn": {
+              "value": 1627.0,
+              "ci95": [
+                1506.0,
+                1749.0249999999996
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "tn": {
+              "value": 61284.0,
+              "ci95": [
+                60551.975,
+                61998.05
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "warnings": {
+              "value": 1106.0,
+              "ci95": [
+                990.0,
+                1229.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "warning_positions": {
+              "value": 720.0,
+              "ci95": [
+                658.0,
+                784.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "positions": {
+              "value": 6400.0,
+              "ci95": [
+                6400.0,
+                6400.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "candidate_tiles": {
+              "value": 64017.0,
+              "ci95": [
+                63253.975,
+                64761.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            }
+          }
+        },
+        "point_target_met": false,
+        "conservative_target_met": false
+      }
+    },
+    "conservative": {
+      "current": {
+        "development_decision": {
+          "status": "diagnostic_only",
+          "policy": {
+            "model": "current",
+            "family": "joint_frequency",
+            "threshold": 0.0078125
+          }
+        },
+        "final": {
+          "model": "current",
+          "family": "joint_frequency",
+          "threshold": 0.0078125,
+          "games": 200,
+          "warning_games": 193,
+          "metrics": {
+            "precision": {
+              "value": 0.11904761904761904,
+              "ci95": [
+                0.09712577806931857,
+                0.14272394460679222
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "recall": {
+              "value": 0.0774526678141136,
+              "ci95": [
+                0.06127275699256663,
+                0.09458690237531135
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "warning_position_rate": {
+              "value": 0.11984375,
+              "ci95": [
+                0.1109375,
+                0.12875
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "seconds_per_position": {
+              "value": 0.06907799484328318,
+              "ci95": [
+                0.06836247572308962,
+                0.06986147374639429
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "tp": {
+              "value": 135.0,
+              "ci95": [
+                105.0,
+                169.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "fp": {
+              "value": 999.0,
+              "ci95": [
+                904.0,
+                1099.0249999999996
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "fn": {
+              "value": 1608.0,
+              "ci95": [
+                1487.0,
+                1730.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "tn": {
+              "value": 61275.0,
+              "ci95": [
+                60534.975,
+                61990.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "warnings": {
+              "value": 1134.0,
+              "ci95": [
+                1024.0,
+                1250.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "warning_positions": {
+              "value": 767.0,
+              "ci95": [
+                710.0,
+                824.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "positions": {
+              "value": 6400.0,
+              "ci95": [
+                6400.0,
+                6400.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "candidate_tiles": {
+              "value": 64017.0,
+              "ci95": [
+                63253.975,
+                64761.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            }
+          }
+        },
+        "point_target_met": false,
+        "conservative_target_met": false
+      },
+      "river": {
+        "development_decision": {
+          "status": "diagnostic_only",
+          "policy": {
+            "model": "river",
+            "family": "joint_frequency",
+            "threshold": 0.0078125
+          }
+        },
+        "final": {
+          "model": "river",
+          "family": "joint_frequency",
+          "threshold": 0.0078125,
+          "games": 200,
+          "warning_games": 192,
+          "metrics": {
+            "precision": {
+              "value": 0.10488245931283906,
+              "ci95": [
+                0.08542213939472042,
+                0.12433427291682755
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "recall": {
+              "value": 0.06655192197360872,
+              "ci95": [
+                0.05239173397434637,
+                0.08115942028985507
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "warning_position_rate": {
+              "value": 0.1125,
+              "ci95": [
+                0.1028125,
+                0.1225
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "seconds_per_position": {
+              "value": 0.06782842881780976,
+              "ci95": [
+                0.06712762847009503,
+                0.06862914115901413
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "tp": {
+              "value": 116.0,
+              "ci95": [
+                90.0,
+                144.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "fp": {
+              "value": 990.0,
+              "ci95": [
+                888.0,
+                1097.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "fn": {
+              "value": 1627.0,
+              "ci95": [
+                1506.0,
+                1749.0249999999996
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "tn": {
+              "value": 61284.0,
+              "ci95": [
+                60551.975,
+                61998.05
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "warnings": {
+              "value": 1106.0,
+              "ci95": [
+                990.0,
+                1229.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "warning_positions": {
+              "value": 720.0,
+              "ci95": [
+                658.0,
+                784.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "positions": {
+              "value": 6400.0,
+              "ci95": [
+                6400.0,
+                6400.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            },
+            "candidate_tiles": {
+              "value": 64017.0,
+              "ci95": [
+                63253.975,
+                64761.0
+              ],
+              "note": "paired_game_cluster_percentile"
+            }
+          }
+        },
+        "point_target_met": false,
+        "conservative_target_met": false
+      }
+    }
+  },
+  "paired_river_minus_current": {
+    "primary": {
+      "precision": {
+        "value": -0.014165159734779983,
+        "ci95": [
+          -0.038048100993305446,
+          0.0091260421841086
+        ],
+        "note": "paired_game_cluster_percentile"
+      },
+      "recall": {
+        "value": -0.010900745840504877,
+        "ci95": [
+          -0.027381631488876214,
+          0.005103429623998569
+        ],
+        "note": "paired_game_cluster_percentile"
+      },
+      "warning_position_rate": {
+        "value": -0.007343749999999996,
+        "ci95": [
+          -0.016562499999999994,
+          0.0021874999999999954
+        ],
+        "note": "paired_game_cluster_percentile"
+      },
+      "seconds_per_position": {
+        "value": -0.0012495660254734225,
+        "ci95": [
+          -0.0018025598745850797,
+          -0.0007025790870310702
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    },
+    "conservative": {
+      "precision": {
+        "value": -0.014165159734779983,
+        "ci95": [
+          -0.038048100993305446,
+          0.0091260421841086
+        ],
+        "note": "paired_game_cluster_percentile"
+      },
+      "recall": {
+        "value": -0.010900745840504877,
+        "ci95": [
+          -0.027381631488876214,
+          0.005103429623998569
+        ],
+        "note": "paired_game_cluster_percentile"
+      },
+      "warning_position_rate": {
+        "value": -0.007343749999999996,
+        "ci95": [
+          -0.016562499999999994,
+          0.0021874999999999954
+        ],
+        "note": "paired_game_cluster_percentile"
+      },
+      "seconds_per_position": {
+        "value": -0.0012495660254734225,
+        "ci95": [
+          -0.0018025598745850797,
+          -0.0007025790870310702
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    }
+  },
+  "reliability_bins": [
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "score_bin": [
+        0,
+        0.01
+      ],
+      "candidate_tiles": 63914,
+      "actual_ron_rate": {
+        "value": 0.02697374597114873,
+        "ci95": [
+          0.02503949394123481,
+          0.028946616524997807
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "score_bin": [
+        0.01,
+        0.03
+      ],
+      "candidate_tiles": 92,
+      "actual_ron_rate": {
+        "value": 0.18478260869565216,
+        "ci95": [
+          0.10255681818181818,
+          0.2727272727272727
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "score_bin": [
+        0.03,
+        0.1
+      ],
+      "candidate_tiles": 11,
+      "actual_ron_rate": {
+        "value": 0.18181818181818182,
+        "ci95": [
+          0.0,
+          0.25
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "score_bin": [
+        0.1,
+        0.3
+      ],
+      "candidate_tiles": 0,
+      "actual_ron_rate": {
+        "value": null,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "note": "denominator_zero"
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "score_bin": [
+        0.3,
+        0.6
+      ],
+      "candidate_tiles": 0,
+      "actual_ron_rate": {
+        "value": null,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "note": "denominator_zero"
+      }
+    },
+    {
+      "model": "current",
+      "family": "joint_frequency",
+      "score_bin": [
+        0.6,
+        1
+      ],
+      "candidate_tiles": 0,
+      "actual_ron_rate": {
+        "value": null,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "note": "denominator_zero"
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "score_bin": [
+        0,
+        0.01
+      ],
+      "candidate_tiles": 63915,
+      "actual_ron_rate": {
+        "value": 0.0269733239458656,
+        "ci95": [
+          0.025039091490325224,
+          0.02894485405185372
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "score_bin": [
+        0.01,
+        0.03
+      ],
+      "candidate_tiles": 91,
+      "actual_ron_rate": {
+        "value": 0.18681318681318682,
+        "ci95": [
+          0.10343938855314612,
+          0.2753623188405797
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "score_bin": [
+        0.03,
+        0.1
+      ],
+      "candidate_tiles": 11,
+      "actual_ron_rate": {
+        "value": 0.18181818181818182,
+        "ci95": [
+          0.0,
+          0.25
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "score_bin": [
+        0.1,
+        0.3
+      ],
+      "candidate_tiles": 0,
+      "actual_ron_rate": {
+        "value": null,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "note": "denominator_zero"
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "score_bin": [
+        0.3,
+        0.6
+      ],
+      "candidate_tiles": 0,
+      "actual_ron_rate": {
+        "value": null,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "note": "denominator_zero"
+      }
+    },
+    {
+      "model": "current",
+      "family": "conditional_union_min8",
+      "score_bin": [
+        0.6,
+        1
+      ],
+      "candidate_tiles": 0,
+      "actual_ron_rate": {
+        "value": null,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "note": "denominator_zero"
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "score_bin": [
+        0,
+        0.01
+      ],
+      "candidate_tiles": 63902,
+      "actual_ron_rate": {
+        "value": 0.026931864417389127,
+        "ci95": [
+          0.024995603644526087,
+          0.028919663713360928
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "score_bin": [
+        0.01,
+        0.03
+      ],
+      "candidate_tiles": 100,
+      "actual_ron_rate": {
+        "value": 0.18,
+        "ci95": [
+          0.10713418862690707,
+          0.2608793576184879
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "score_bin": [
+        0.03,
+        0.1
+      ],
+      "candidate_tiles": 14,
+      "actual_ron_rate": {
+        "value": 0.2857142857142857,
+        "ci95": [
+          0.0,
+          0.6
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "score_bin": [
+        0.1,
+        0.3
+      ],
+      "candidate_tiles": 1,
+      "actual_ron_rate": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "note": "insufficient_cluster_variation_conservative_interval"
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "score_bin": [
+        0.3,
+        0.6
+      ],
+      "candidate_tiles": 0,
+      "actual_ron_rate": {
+        "value": null,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "note": "denominator_zero"
+      }
+    },
+    {
+      "model": "river",
+      "family": "joint_frequency",
+      "score_bin": [
+        0.6,
+        1
+      ],
+      "candidate_tiles": 0,
+      "actual_ron_rate": {
+        "value": null,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "note": "denominator_zero"
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "score_bin": [
+        0,
+        0.01
+      ],
+      "candidate_tiles": 63909,
+      "actual_ron_rate": {
+        "value": 0.026975856295670408,
+        "ci95": [
+          0.025038164523405956,
+          0.028955182517348826
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "score_bin": [
+        0.01,
+        0.03
+      ],
+      "candidate_tiles": 93,
+      "actual_ron_rate": {
+        "value": 0.16129032258064516,
+        "ci95": [
+          0.08695652173913043,
+          0.2441860465116279
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "score_bin": [
+        0.03,
+        0.1
+      ],
+      "candidate_tiles": 14,
+      "actual_ron_rate": {
+        "value": 0.2857142857142857,
+        "ci95": [
+          0.0,
+          0.6
+        ],
+        "note": "paired_game_cluster_percentile"
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "score_bin": [
+        0.1,
+        0.3
+      ],
+      "candidate_tiles": 1,
+      "actual_ron_rate": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "note": "insufficient_cluster_variation_conservative_interval"
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "score_bin": [
+        0.3,
+        0.6
+      ],
+      "candidate_tiles": 0,
+      "actual_ron_rate": {
+        "value": null,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "note": "denominator_zero"
+      }
+    },
+    {
+      "model": "river",
+      "family": "conditional_union_min8",
+      "score_bin": [
+        0.6,
+        1
+      ],
+      "candidate_tiles": 0,
+      "actual_ron_rate": {
+        "value": null,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "note": "denominator_zero"
+      }
+    }
+  ],
+  "limitations": [
+    "予測入力は公開情報のみ。相手の実手牌と実際のフリテン状態は答え合わせ専用。",
+    "仮手牌側の一時・立直後フリテンは、公開された見逃し履歴と現在の仮手牌の待ちから推定する。過去の隠れた待ちの変化までは再現できない。正解側は実手牌を時系列で追跡する。",
+    "両モデルとも牌ごとの期待枚数から同じ方法で仮手牌を作る。0〜4枚分布全体からの厳密な抽出ではなく、立直後の仮手牌も必ずテンパイになるとは限らない。",
+    "合法的にロンできるかの検証であり、実際にロンを選ぶか、放銃・失点が減るか、GUI全体が何秒かかるかは評価していない。",
+    "未使用かどうかはローカルに残る実験・モデルの使用記録で確認する。記録されていない外部での使用は保証できない。",
+    "対局単位の区間でも、同じ人が別の対局にも登場する影響や学習し直した際の変動までは含めない。",
+    "現行の手牌モデルも研究モデルと同じ検証用の警告処理に接続する。仮手牌数・フリテン推定・スコア定義が異なるため、GUIの既存通知そのものを完全再現した比較ではない。"
+  ],
+  "no_gui_or_engine_change": true,
+  "no_training": true
+}

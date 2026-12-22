@@ -1,0 +1,88 @@
+{
+  "timestamp": 1797857355.6939056,
+  "games": 200,
+  "positions": 6400,
+  "files": {
+    "t": {
+      "shape": [
+        6400,
+        3,
+        34,
+        155
+      ],
+      "dtype": "float32",
+      "sha256": "e3a033d7f9354e37a84a67b2a72fd302d131281de85f5275ac05d6ce10a3f9bc"
+    },
+    "prior": {
+      "shape": [
+        6400,
+        3,
+        34,
+        5
+      ],
+      "dtype": "float32",
+      "sha256": "b7035e94f2b8ab636214f73b78a8d862ff888a634fedb22c814c0800c915ab27"
+    },
+    "base": {
+      "shape": [
+        6400,
+        3,
+        34,
+        5
+      ],
+      "dtype": "float32",
+      "sha256": "fb5d73afcd59ba195f69e1ac6842c58f1e98321d7bd632faf4afefad6fb31ed6"
+    },
+    "y": {
+      "shape": [
+        6400,
+        3,
+        34
+      ],
+      "dtype": "uint8",
+      "sha256": "c62b82c9c140e5406b76e4c8e71e27931519dceba5bb41d80eb04d1afda5efb1"
+    },
+    "x": {
+      "shape": [
+        6400,
+        390
+      ],
+      "dtype": "uint8",
+      "sha256": "8123f71dd1cb971491663bafe7572398e99bb10aa7448a257583bff642a2f207"
+    },
+    "extra": {
+      "shape": [
+        6400,
+        224
+      ],
+      "dtype": "float32",
+      "sha256": "c896623301416acdf0c38604bac5ff410377ae1709d7b23f2098162198d3a32d"
+    },
+    "events": {
+      "shape": [
+        6400,
+        256,
+        6
+      ],
+      "dtype": "uint8",
+      "sha256": "eebdb5a34160955eb21d9f4bb9ba5b8eb173bb007f637b722c7da45b35d10759"
+    },
+    "game": {
+      "shape": [
+        6400
+      ],
+      "dtype": "int32",
+      "sha256": "9670569cd6955a79d44c70ae2e710a2e69a1f18b5f0e57c550ba8c907a8487cb"
+    },
+    "known": {
+      "shape": [
+        6400,
+        3
+      ],
+      "dtype": "bool",
+      "sha256": "75419398bb9101f5e81da8ed76a4630ffca81c3be4e4c1b333b8568c35781287"
+    }
+  },
+  "label_invariance_checked": true,
+  "hidden_draws_masked": true
+}

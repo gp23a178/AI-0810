@@ -1,0 +1,42 @@
+{
+  "run_id": "0a880f179f62ccba75247b16cbaffd834fb394eea78b653b23a24dc61efa82d6",
+  "development_results_sha256": "821be911f2fd00d443bb6697c0b0d468bde792218e9bc62e34cdffaf2ad8338b",
+  "development_grid_sha256": "f3377ae82d8441fc3fafff911de38d2729ed249280fd465688afa1359a5ffa4b",
+  "primary": {
+    "current": {
+      "status": "diagnostic_only",
+      "policy": {
+        "model": "current",
+        "family": "joint_frequency",
+        "threshold": 0.0078125
+      }
+    },
+    "river": {
+      "status": "diagnostic_only",
+      "policy": {
+        "model": "river",
+        "family": "joint_frequency",
+        "threshold": 0.0078125
+      }
+    }
+  },
+  "conservative": {
+    "current": {
+      "status": "diagnostic_only",
+      "policy": {
+        "model": "current",
+        "family": "joint_frequency",
+        "threshold": 0.0078125
+      }
+    },
+    "river": {
+      "status": "diagnostic_only",
+      "policy": {
+        "model": "river",
+        "family": "joint_frequency",
+        "threshold": 0.0078125
+      }
+    }
+  },
+  "final_results_opened": false
+}

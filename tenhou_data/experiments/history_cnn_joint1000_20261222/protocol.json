@@ -1,0 +1,300 @@
+{
+  "start_timestamp": 1797892127.408364,
+  "time_limit": null,
+  "user_authorized_body_updates": true,
+  "user_overrode_prior_60min": true,
+  "configs": [
+    "frozen",
+    "joint"
+  ],
+  "seeds": [
+    2026121301,
+    2026121302,
+    2026121303
+  ],
+  "training_games": 1000,
+  "development_games": 200,
+  "final_games": 200,
+  "data": {
+    "train": {
+      "timestamp": 1797857158.8404706,
+      "games": 1000,
+      "positions": 31961,
+      "files": {
+        "t": {
+          "shape": [
+            31961,
+            3,
+            34,
+            155
+          ],
+          "dtype": "float32",
+          "sha256": "0370b2a080a91b0d19e658ed65f80e339cada3caec22881da7920d3313f10414"
+        },
+        "prior": {
+          "shape": [
+            31961,
+            3,
+            34,
+            5
+          ],
+          "dtype": "float32",
+          "sha256": "549ecaaabfc098278f046e45cbb31a4064e391d368220fd99ea90a8f01e4ba64"
+        },
+        "base": {
+          "shape": [
+            31961,
+            3,
+            34,
+            5
+          ],
+          "dtype": "float32",
+          "sha256": "17c22ae9d337136f817b5afedc1138203f9bd4ca991d8f4c8128358055cac586"
+        },
+        "y": {
+          "shape": [
+            31961,
+            3,
+            34
+          ],
+          "dtype": "uint8",
+          "sha256": "a03b7d0967c93278c363103b6e2caad334190e532240bb91b6bedf8454bfc527"
+        },
+        "x": {
+          "shape": [
+            31961,
+            390
+          ],
+          "dtype": "uint8",
+          "sha256": "8cc568e1087a07dad5c1aee8a1685a2120ec807a70876696be2c83c57438a68c"
+        },
+        "extra": {
+          "shape": [
+            31961,
+            224
+          ],
+          "dtype": "float32",
+          "sha256": "343a5bcce7c8f878cddfcb52cfadc5a5cbf8d5fc0382147426d91c892a212b28"
+        },
+        "events": {
+          "shape": [
+            31961,
+            256,
+            6
+          ],
+          "dtype": "uint8",
+          "sha256": "c374a7164aa348a52b81367b9ea2111cae5daaa966f2e6e80bcf0fa0dd8e0bbc"
+        },
+        "game": {
+          "shape": [
+            31961
+          ],
+          "dtype": "int32",
+          "sha256": "32d0b4e7141cf6244f5b158aa971edd1e3b468088929fba0513287bdd2091f27"
+        },
+        "known": {
+          "shape": [
+            31961,
+            3
+          ],
+          "dtype": "bool",
+          "sha256": "c7a7606168359954dd454d33bc72b89b328c497aa46aee98fbe5505032f61ddd"
+        }
+      },
+      "label_invariance_checked": true,
+      "hidden_draws_masked": true
+    },
+    "development": {
+      "timestamp": 1797857355.6939056,
+      "games": 200,
+      "positions": 6400,
+      "files": {
+        "t": {
+          "shape": [
+            6400,
+            3,
+            34,
+            155
+          ],
+          "dtype": "float32",
+          "sha256": "e3a033d7f9354e37a84a67b2a72fd302d131281de85f5275ac05d6ce10a3f9bc"
+        },
+        "prior": {
+          "shape": [
+            6400,
+            3,
+            34,
+            5
+          ],
+          "dtype": "float32",
+          "sha256": "b7035e94f2b8ab636214f73b78a8d862ff888a634fedb22c814c0800c915ab27"
+        },
+        "base": {
+          "shape": [
+            6400,
+            3,
+            34,
+            5
+          ],
+          "dtype": "float32",
+          "sha256": "fb5d73afcd59ba195f69e1ac6842c58f1e98321d7bd632faf4afefad6fb31ed6"
+        },
+        "y": {
+          "shape": [
+            6400,
+            3,
+            34
+          ],
+          "dtype": "uint8",
+          "sha256": "c62b82c9c140e5406b76e4c8e71e27931519dceba5bb41d80eb04d1afda5efb1"
+        },
+        "x": {
+          "shape": [
+            6400,
+            390
+          ],
+          "dtype": "uint8",
+          "sha256": "8123f71dd1cb971491663bafe7572398e99bb10aa7448a257583bff642a2f207"
+        },
+        "extra": {
+          "shape": [
+            6400,
+            224
+          ],
+          "dtype": "float32",
+          "sha256": "c896623301416acdf0c38604bac5ff410377ae1709d7b23f2098162198d3a32d"
+        },
+        "events": {
+          "shape": [
+            6400,
+            256,
+            6
+          ],
+          "dtype": "uint8",
+          "sha256": "eebdb5a34160955eb21d9f4bb9ba5b8eb173bb007f637b722c7da45b35d10759"
+        },
+        "game": {
+          "shape": [
+            6400
+          ],
+          "dtype": "int32",
+          "sha256": "9670569cd6955a79d44c70ae2e710a2e69a1f18b5f0e57c550ba8c907a8487cb"
+        },
+        "known": {
+          "shape": [
+            6400,
+            3
+          ],
+          "dtype": "bool",
+          "sha256": "75419398bb9101f5e81da8ed76a4630ffca81c3be4e4c1b333b8568c35781287"
+        }
+      },
+      "label_invariance_checked": true,
+      "hidden_draws_masked": true
+    }
+  },
+  "max_positions_per_game": 32,
+  "parent_study": "/home/p-user/WSL/AI-0810/tenhou_data/experiments/riichi_anchor1000_20261221",
+  "shared_pretraining": {
+    "body_games": 2000,
+    "body_calibration_games": 100,
+    "cnn_games": 1000,
+    "cnn_previous_epochs": 80
+  },
+  "warm_start": "same previous control CNN best checkpoint for each paired seed; original pretrained body for both; no new independent training games",
+  "objective": "hand-count CE + .05 KL against unchanged original calibrated body probabilities",
+  "input": "same causal public observation, own hand and event prefix; probability-derived CNN columns reconstructed differentiably from live body",
+  "teacher": "opponent hands are labels only; no teacher decoder inputs during optimization or inference; zero dummy used solely to instantiate saved unused decoder variables",
+  "body_dropout": "training=False in both branches to isolate parameter updating, while gradient recording remains enabled",
+  "additional_epochs": 20,
+  "include_epoch0_in_selection": true,
+  "global_batch": 128,
+  "microbatch": 16,
+  "gradient_accumulation": "weighted by actual microbatch size; clip per parameter group only after accumulation",
+  "order": "same per-seed epoch permutation; length-sort within each global batch; padding cropped without dropping any past event",
+  "optimizer": "AdamW",
+  "head_learning_rate": 0.0001,
+  "body_learning_rate": 1e-05,
+  "learning_rate_schedule": "cosine to .1 of initial over20 epochs",
+  "weight_decay": 0.0001,
+  "gradient_clip_each_group": 1.0,
+  "parameters": {
+    "total_body": 265656,
+    "head": 4613,
+    "optimized_body_joint": 217662,
+    "optimized_body_frozen": 0
+  },
+  "unused_pretrained_heads": "shanten, ron, union and teacher autoregressive decoder are not trained or used for displayed predictions",
+  "primary": "joint minus frozen mean match count, three seed score mean",
+  "secondary": "same difference among publicly riichi opponents",
+  "confidence": "10000 paired whole-game bootstrap; marginal95 and family2 simultaneous95 for overall/riichi, conditional on3 seeds",
+  "selection": "minimum development count NLL epoch including epoch0; config mean over3 seeds; single seed minimum NLL within each config",
+  "final_policy": "fresh200 ID/XML historical exclusions; all model weights, selection and evaluation sources frozen before final extraction",
+  "display": "same maximum expected overlap allocation, exact public concealed count, same-kind<=4, shared remaining supply across3 opponents",
+  "baseline_hashes": {
+    "pifw_tehai_yosoku.py": "a88481752cabe512266963d0c50c45aa3db10d756b08ef7b76256c6df29d04c4",
+    "pifw_danger.py": "02deb085c3d1c9995fef6fd892aad5eea6ce76627b2ee810f8f70c96a4a02618",
+    "pifw_live.py": "cc82efa429d0a6f9b6b2f72b25ec4e8fbfe92e49c33937595a1024eec79d3642",
+    "paifu_csv_henkan.py": "e9d8d4be58b5addc210292314d7ade6433b4a67e713798a7c891b25ac946c915",
+    "pifw_ron_arrow_audit.py": "2e580382ab0bf112d913dbda17fb4156f5cfe81b192f0d68a046ea54cf3cdbd0",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/complete.json": "75aa6a6dd0a2449cf61f9615280610c8c4a917a370870d6f1dea2c842d0667d7",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/history.json": "3d0a464a2bc153ebca899578ff2c6e31a461edd46d2a9b1f640ae94468b182dd",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/model.json": "a2e83621c6f5a0c9e6b63265419613f199214f2e63408bc0102d68f051ad1516",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/model.keras": "83e4b1422cde1f509925f9ab28d1cb6e77df2b51734ac37efbdd6f8606cd745b",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/saved_model/fingerprint.pb": "17905c76f384081e35a4bf29d79c1eedfbd23b39042d721cf6cf9e2f46e3f74b",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/saved_model/saved_model.pb": "14af72eb5ed8d02e6517d12fe967b2391c5015791d7c0f786b4ddcfe0051c412",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/saved_model/variables/variables.data-00000-of-00001": "9ab3d62bf3ce0eb8eee927b5cf696ba0675812ecfb5df058ffa6f9db7cd4b630",
+    "tenhou_data/experiments/candidate_suite500/models/calibrated/suit/saved_model/variables/variables.index": "7c1f8ef30be1e8ba068ef7e07a12c7e999500d89e0f0797e9112608511ebaba5"
+  },
+  "previous_sources_and_weights": {
+    "tenhou_data/experiments/history_joint2000/evaluate.py": "146ab89f0ebaf91cf26f4411d6bd7fd8af603791fbec014263f14e77c53854e2",
+    "tenhou_data/experiments/history_joint2000/data.py": "bf330590a4e5f964921ff7f5511e554dddf445a04247956188f669673235a692",
+    "tenhou_data/experiments/history_joint2000/common.py": "4ed89220710840b91f36e9bff7e2313066fd0be33919814b108aef53c91cf993",
+    "tenhou_data/experiments/history_joint2000/diagnose_boundary.py": "27ee54b7f62c6126df994d80b199c77630baecc6b664e76071c010adfa8c14ca",
+    "tenhou_data/experiments/history_joint2000/bounded.py": "4d7886367883eebf61baa7293cf1374e61b6faadf2223515863acf6c0e3e9d46",
+    "tenhou_data/experiments/history_joint2000/run.py": "dc838ed0ec4002fab36cd023ab1e02dbdf95ba98f3b4be1c0c4a2bea0db959b9",
+    "tenhou_data/experiments/history_joint2000/tests.py": "eb9bbccae17a3ce282e291110b8ca200c161f3020646dfcad599c96fef6a6348",
+    "tenhou_data/experiments/history_joint2000/report.py": "4bfec81f625adadf907ca6ce63f1575a4ca354aa602570798c9de7aa1ae759ae",
+    "tenhou_data/experiments/history_joint2000/diagnose_oracle.py": "d64e8496b3a4e32bcc4b1662233d20c51b10efd66396305d757e37141dac7156",
+    "tenhou_data/experiments/history_joint2000/oracle.py": "f2dca7fd627e036513a1280ab331235dfa6d6b1ec8cce629b2f435c72f9ff8e4",
+    "tenhou_data/experiments/history_joint2000/smoke_inference.py": "f81f47f86d025e50cacda07b7d68b5679c6e682b58cdf4e3c37f83c1af377c9c",
+    "tenhou_data/experiments/history_joint2000/train.py": "948528b312128178872ca188095032a16e97abc96c46b87a30cdbb453dc62806",
+    "tenhou_data/experiments/history_joint2000/models.py": "19d37398187beebce711127769b5d330e30c6a4ce706cfcae2c65da8b565ce82",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/protocol_setup.py": "69e63ac3297c34457c09ff747fda2b919198953181c5efa37bce909dd7f09a60",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/study_common.py": "f2b9e1b9e6e171223b2ab89547a2c40cb16a408112a11f72de83a30e5dabd81b",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/pipeline.py": "48c04de942aa501b6dd137f5e4a53e6806a1a581aa9558b0bb495bad3accb41f",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/anchor_features.py": "1bfbba060dfb0bfea0a6d12ff9af77dcd3a5cf20cd1ec768d02bb912a13009c1",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/score.py": "5961efa64f2363864052c290c1a066e526d1926709b31ed52e9c0be50299d4c1",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/finalize.py": "a739bde49b05d423a8b5d6f935fcb0f7d970ad14bdf652f99f78fc20eef5e94d",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/report.py": "fe990059f0b16f8cedbd9dffa362e956e164070f4716b77168149343bdf8a2c8",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/prepare.py": "d34f3274d374e6efaea817c6f2451138b6cae906dd9efa7e4419d7f7c66bd107",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/freeze.py": "07aa940c10fc0091a646425e34f430b710d723d0fc960b9b51cded91a65ad192",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/anchor_model.py": "62c213e6d73fcd43a15c0ac497337dc1a2b18558c273bd8f5af585cdbf41c954",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/train.py": "59c3e26d9a1e1e001d0e44d168e90ef10bcc94ec5cf367bb286854395de11072",
+    "tenhou_data/experiments/quick_rank_cnn100/verify.py": "c6dec748122bd831f10e038e0da31b2018580bd8dc327810717b34405d7680ef",
+    "tenhou_data/experiments/quick_rank_cnn100/run.py": "c1cd2b0aeed7c7110691a172c470aa3782fe62a0da15b58ff0f5a155dddb5ff0",
+    "tenhou_data/experiments/quick_rank_cnn100/summarize.py": "cad72450571cd8dcf07b647ed789023f3634f30dd9c602738a74280712f62861",
+    "tenhou_data/experiments/quick_rank_cnn100/prepare.py": "6949cb05e9e08de61ca47e808af8ea864b5593e55f655928b704adb5ec8cd9f4",
+    "tenhou_data/experiments/quick_rank_cnn100/rank_models.py": "226254382533450a1778fc649b7620458023274eef44b449c9fcf019e67a497e",
+    "tenhou_data/experiments/quick_rank_cnn100/preflight.py": "27ea950417aa7b0d63eadc03ba4d4448673a832616a723772c8978be536c55e0",
+    "tenhou_data/experiments/quick_river_timing100/verify.py": "49237552b9106324120a2007e33f4149cccd1aeae79ab26ada05be238feb017d",
+    "tenhou_data/experiments/quick_river_timing100/run.py": "87885661bf0628657e42643f72804554835887ecbbc6458b7b6c4528c8b63bc7",
+    "tenhou_data/experiments/quick_river_timing100/summarize.py": "bbe6606962f849fc82b8fc5f0ea05cd5b066979e2192d98df0fc6c6acb8d8d17",
+    "tenhou_data/experiments/quick_river_timing100/prepare.py": "6837c33baad590c968412d15c5411b59d52e82938dcf4c45fd72967fe5d91dec",
+    "tenhou_data/experiments/quick_river_timing100/preflight.py": "c6e5a846a83c97d896b4869a115cb7471ffbc20679ec10df08fbc55a6308a072",
+    "tenhou_data/experiments/quick_river_timing100/history_features.py": "12206d995930f0502cf6e1bb13efc474c6451bfa90eab5332ad7ff38d2fae991",
+    "tenhou_data/experiments/quick_methods100/verify.py": "711719eababad97aa352d9c06420a0b1534e3bbece8f342f4d3a735ec7f49ba2",
+    "tenhou_data/experiments/quick_methods100/run.py": "ac43c5079b87bff7e51443f67c29e341387da07f4e29bc4c590347836ba59039",
+    "tenhou_data/experiments/quick_behavior100/verify.py": "eb9d88e393e3e3ba5a49dc7665e5a21723a5d852667a907ca784dea9cbcf367b",
+    "tenhou_data/experiments/quick_behavior100/run.py": "76a1b4c1794c90912f35b3597c9e15ccf46280a45af3eac553dacbfc228e3694",
+    "tenhou_data/experiments/history_joint2000/normalization.json": "415de970a1b6113dc864acea21d7596bf720d3892908f903f3a1e73abca43180",
+    "tenhou_data/experiments/history_joint2000/probability_calibration.json": "f9fd4776ffe8e58c9094ceeb9369cc680c84dd079c08f7609ba18ce2fc438845",
+    "tenhou_data/experiments/history_joint2000/models/history_joint/best.weights.h5": "00af561a3cbbc62c63074735a9ed05329f0821a6c85bad2572db11aea2adb70b",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/datasets.json": "587728593d172972f663c1ad6727a257cc3c633ceefc848e5914ff3ede4bc445",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/models/control/2026121301/best.weights.h5": "caa30b03a55f1076abc67db3db49c50ac31ad6d54f15342e1ff3469d6ba3aa9a",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/models/control/2026121302/best.weights.h5": "33a425b70d5aea7986981d92958e905a86a8d1b08cb5ad4d45af8e81acb57348",
+    "tenhou_data/experiments/riichi_anchor1000_20261221/models/control/2026121303/best.weights.h5": "1f8be247619503bb4212b9252b3911d5e52c6a2d91e0de335665a82b7be86293"
+  },
+  "production_changes": false,
+  "fixed_original_body_temperature": 1.0367464379460136
+}

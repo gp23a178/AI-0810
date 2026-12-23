@@ -1,0 +1,16 @@
+{
+  "cleanup_completed": true,
+  "deleted_files": 13038,
+  "deleted_bytes": 7758542963,
+  "protected_sha256_matches": 561,
+  "source_sha256_matches": 258,
+  "git_and_original_metadata_matches": 81,
+  "turn_diagnostic_rerun": {
+    "script": "tenhou_data/reports/turn_accuracy_20261222/diagnose_turn_dips.py",
+    "exit_code": 0,
+    "all_turns_both_models_reproduce_original_csv": true,
+    "predicted_and_actual_concealed_counts_match": true
+  },
+  "gui_runtime_tested": false,
+  "gui_runtime_limitation": "Before cleanup, Windows Python could not import mahjong for pifw_live.py. Retained GUI model and source hashes were verified unchanged."
+}

@@ -1,0 +1,1835 @@
+{
+  "source": "tenhou_data\\experiments\\plain_river1000_20261222",
+  "method": "Frozen 3-seed mean scores; within-game means, then equal-game mean; 10000 paired whole-game bootstrap draws across the same 200 games, retaining turn-specific valid games.",
+  "limitations": [
+    "Exploratory post-hoc analysis; pointwise intervals, no multiplicity correction.",
+    "Conditions on three already evaluated seeds; no new training or inference.",
+    "Concealed size 13 excludes all kans too; it is not exactly the menzen category.",
+    "Different turns contain different sampled positions, rounds and opponents; not a longitudinal causal comparison.",
+    "Size/rate/covariance decomposition is an arithmetic identity, not a causal effect estimate."
+  ],
+  "rows": {
+    "plain": {
+      "0": {
+        "games": 183,
+        "hands": 888,
+        "matching_tiles": 4.688038605798169,
+        "match_fraction": 0.36061835429216677,
+        "mean_concealed_tiles": 13.0,
+        "reduced_hand_fraction": 0.0,
+        "size_rate_covariance": 0.0,
+        "by_concealed_size": {
+          "13": {
+            "games": 183,
+            "hands": 888,
+            "matching_tiles": 4.688038605798169,
+            "match_fraction": 0.36061835429216677,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "1": {
+        "games": 200,
+        "hands": 1688,
+        "matching_tiles": 4.960953362813657,
+        "match_fraction": 0.3826188023657718,
+        "mean_concealed_tiles": 12.964808816183815,
+        "reduced_hand_fraction": 0.011730394605394606,
+        "size_rate_covariance": 0.0003737406642056524,
+        "by_concealed_size": {
+          "10": {
+            "games": 19,
+            "hands": 19,
+            "matching_tiles": 3.192982456140351,
+            "match_fraction": 0.3192982456140351,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 200,
+            "hands": 1669,
+            "matching_tiles": 4.980265458125752,
+            "match_fraction": 0.3830973429327502,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "2": {
+        "games": 198,
+        "hands": 1503,
+        "matching_tiles": 5.21006497342223,
+        "match_fraction": 0.4049887395634643,
+        "mean_concealed_tiles": 12.859907377311684,
+        "reduced_hand_fraction": 0.04385362555219014,
+        "size_rate_covariance": 0.0019472937818764075,
+        "by_concealed_size": {
+          "7": {
+            "games": 4,
+            "hands": 5,
+            "matching_tiles": 1.5,
+            "match_fraction": 0.2142857142857143,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 52,
+            "hands": 62,
+            "matching_tiles": 3.389957264957265,
+            "match_fraction": 0.33899572649572646,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 198,
+            "hands": 1436,
+            "matching_tiles": 5.305430185228164,
+            "match_fraction": 0.4081100142483204,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "3": {
+        "games": 200,
+        "hands": 1566,
+        "matching_tiles": 5.447191615473737,
+        "match_fraction": 0.4282159935801294,
+        "mean_concealed_tiles": 12.71633604295601,
+        "reduced_hand_fraction": 0.08595010411844775,
+        "size_rate_covariance": 0.001853142140517069,
+        "by_concealed_size": {
+          "7": {
+            "games": 12,
+            "hands": 13,
+            "matching_tiles": 1.8333333333333333,
+            "match_fraction": 0.261904761904762,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 87,
+            "hands": 121,
+            "matching_tiles": 3.6593231162196678,
+            "match_fraction": 0.36593231162196677,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 200,
+            "hands": 1432,
+            "matching_tiles": 5.624337757830406,
+            "match_fraction": 0.43264136598695424,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "4": {
+        "games": 199,
+        "hands": 1558,
+        "matching_tiles": 5.558206472177059,
+        "match_fraction": 0.4409631230011913,
+        "mean_concealed_tiles": 12.58915611435564,
+        "reduced_hand_fraction": 0.11828327927204664,
+        "size_rate_covariance": 0.006852876041254948,
+        "by_concealed_size": {
+          "4": {
+            "games": 2,
+            "hands": 2,
+            "matching_tiles": 0.3333333333333333,
+            "match_fraction": 0.08333333333333333,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 25,
+            "hands": 27,
+            "matching_tiles": 1.8844444444444444,
+            "match_fraction": 0.2692063492063492,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 103,
+            "hands": 165,
+            "matching_tiles": 3.8392664509169365,
+            "match_fraction": 0.3839266450916936,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 199,
+            "hands": 1364,
+            "matching_tiles": 5.811476161099277,
+            "match_fraction": 0.44703662777686737,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "5": {
+        "games": 198,
+        "hands": 1509,
+        "matching_tiles": 5.639787373120706,
+        "match_fraction": 0.4534756041304577,
+        "mean_concealed_tiles": 12.418763412513412,
+        "reduced_hand_fraction": 0.15678816133361587,
+        "size_rate_covariance": 0.008181132077963362,
+        "by_concealed_size": {
+          "4": {
+            "games": 2,
+            "hands": 2,
+            "matching_tiles": 0.8333333333333333,
+            "match_fraction": 0.20833333333333331,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 46,
+            "hands": 55,
+            "matching_tiles": 2.015700483091787,
+            "match_fraction": 0.2879572118702554,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 115,
+            "hands": 195,
+            "matching_tiles": 3.914251207729469,
+            "match_fraction": 0.39142512077294683,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 198,
+            "hands": 1257,
+            "matching_tiles": 6.038642747544262,
+            "match_fraction": 0.4645109805803279,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "6": {
+        "games": 198,
+        "hands": 1516,
+        "matching_tiles": 5.616101804931276,
+        "match_fraction": 0.45666771602313877,
+        "mean_concealed_tiles": 12.278075436397629,
+        "reduced_hand_fraction": 0.1878991997307505,
+        "size_rate_covariance": 0.009101138231768254,
+        "by_concealed_size": {
+          "1": {
+            "games": 1,
+            "hands": 1,
+            "matching_tiles": 0.0,
+            "match_fraction": 0.0,
+            "mean_concealed_tiles": 1.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "4": {
+            "games": 4,
+            "hands": 4,
+            "matching_tiles": 0.9166666666666665,
+            "match_fraction": 0.22916666666666663,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 57,
+            "hands": 70,
+            "matching_tiles": 2.1978557504873297,
+            "match_fraction": 0.3139793929267613,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 127,
+            "hands": 213,
+            "matching_tiles": 3.9985564304461945,
+            "match_fraction": 0.3998556430446194,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 197,
+            "hands": 1228,
+            "matching_tiles": 6.123003742356535,
+            "match_fraction": 0.47100028787357956,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "7": {
+        "games": 199,
+        "hands": 1348,
+        "matching_tiles": 5.663610317600859,
+        "match_fraction": 0.4653100579773594,
+        "mean_concealed_tiles": 12.158838191072894,
+        "reduced_hand_fraction": 0.20533316406062488,
+        "size_rate_covariance": 0.005980613975398476,
+        "by_concealed_size": {
+          "1": {
+            "games": 1,
+            "hands": 1,
+            "matching_tiles": 0.0,
+            "match_fraction": 0.0,
+            "mean_concealed_tiles": 1.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "4": {
+            "games": 9,
+            "hands": 9,
+            "matching_tiles": 0.5185185185185186,
+            "match_fraction": 0.12962962962962965,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 59,
+            "hands": 77,
+            "matching_tiles": 2.274952919020716,
+            "match_fraction": 0.3249932741458165,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 121,
+            "hands": 185,
+            "matching_tiles": 4.129247015610652,
+            "match_fraction": 0.41292470156106514,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 198,
+            "hands": 1076,
+            "matching_tiles": 6.2138416297507195,
+            "match_fraction": 0.47798781767313236,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "8": {
+        "games": 198,
+        "hands": 1383,
+        "matching_tiles": 5.658999647004697,
+        "match_fraction": 0.4675112580067138,
+        "mean_concealed_tiles": 12.062180916726371,
+        "reduced_hand_fraction": 0.2216564159745978,
+        "size_rate_covariance": 0.019794272321375022,
+        "by_concealed_size": {
+          "4": {
+            "games": 14,
+            "hands": 15,
+            "matching_tiles": 0.7261904761904762,
+            "match_fraction": 0.18154761904761904,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 68,
+            "hands": 90,
+            "matching_tiles": 2.1858660130718954,
+            "match_fraction": 0.312266573295985,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 114,
+            "hands": 192,
+            "matching_tiles": 4.203070175438596,
+            "match_fraction": 0.42030701754385963,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 196,
+            "hands": 1086,
+            "matching_tiles": 6.321583726175562,
+            "match_fraction": 0.48627567124427407,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "9": {
+        "games": 196,
+        "hands": 1192,
+        "matching_tiles": 5.603746705069208,
+        "match_fraction": 0.4689648920031123,
+        "mean_concealed_tiles": 11.8973788396083,
+        "reduced_hand_fraction": 0.2629379038582852,
+        "size_rate_covariance": 0.024293722432188542,
+        "by_concealed_size": {
+          "4": {
+            "games": 9,
+            "hands": 9,
+            "matching_tiles": 0.7407407407407407,
+            "match_fraction": 0.18518518518518517,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 74,
+            "hands": 99,
+            "matching_tiles": 2.293168168168168,
+            "match_fraction": 0.3275954525954526,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 123,
+            "hands": 193,
+            "matching_tiles": 4.340289069557363,
+            "match_fraction": 0.43402890695573626,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 193,
+            "hands": 891,
+            "matching_tiles": 6.3125401512707215,
+            "match_fraction": 0.48558001163620934,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "10": {
+        "games": 192,
+        "hands": 1033,
+        "matching_tiles": 5.6745239015421305,
+        "match_fraction": 0.47614257960926104,
+        "mean_concealed_tiles": 11.871818285880787,
+        "reduced_hand_fraction": 0.2647695548086173,
+        "size_rate_covariance": 0.021845718250457734,
+        "by_concealed_size": {
+          "4": {
+            "games": 12,
+            "hands": 12,
+            "matching_tiles": 0.4166666666666666,
+            "match_fraction": 0.10416666666666664,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 70,
+            "hands": 88,
+            "matching_tiles": 2.398412698412698,
+            "match_fraction": 0.3426303854875282,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 109,
+            "hands": 160,
+            "matching_tiles": 4.330275229357798,
+            "match_fraction": 0.43302752293577984,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 187,
+            "hands": 773,
+            "matching_tiles": 6.444915606279244,
+            "match_fraction": 0.49576273894455714,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "11": {
+        "games": 185,
+        "hands": 862,
+        "matching_tiles": 5.5846313196313195,
+        "match_fraction": 0.47810667614790187,
+        "mean_concealed_tiles": 11.604117234117235,
+        "reduced_hand_fraction": 0.317013962013962,
+        "size_rate_covariance": 0.03662539919694457,
+        "by_concealed_size": {
+          "4": {
+            "games": 10,
+            "hands": 11,
+            "matching_tiles": 0.85,
+            "match_fraction": 0.2125,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 69,
+            "hands": 81,
+            "matching_tiles": 2.4154589371980677,
+            "match_fraction": 0.34506556245686676,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 104,
+            "hands": 148,
+            "matching_tiles": 4.4505876068376065,
+            "match_fraction": 0.4450587606837607,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 173,
+            "hands": 622,
+            "matching_tiles": 6.546492797504358,
+            "match_fraction": 0.5035763690387968,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "12": {
+        "games": 181,
+        "hands": 751,
+        "matching_tiles": 5.573369381794797,
+        "match_fraction": 0.474766350375131,
+        "mean_concealed_tiles": 11.666886106526992,
+        "reduced_hand_fraction": 0.3200810392799343,
+        "size_rate_covariance": 0.034324444756655546,
+        "by_concealed_size": {
+          "4": {
+            "games": 11,
+            "hands": 12,
+            "matching_tiles": 0.9242424242424245,
+            "match_fraction": 0.23106060606060613,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 65,
+            "hands": 72,
+            "matching_tiles": 2.318803418803419,
+            "match_fraction": 0.33125763125763125,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 89,
+            "hands": 146,
+            "matching_tiles": 4.408239700374532,
+            "match_fraction": 0.4408239700374531,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 164,
+            "hands": 521,
+            "matching_tiles": 6.510419966212648,
+            "match_fraction": 0.5008015358625114,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "13": {
+        "games": 175,
+        "hands": 643,
+        "matching_tiles": 5.6705381708238844,
+        "match_fraction": 0.4884193430367349,
+        "mean_concealed_tiles": 11.488891156462584,
+        "reduced_hand_fraction": 0.346108843537415,
+        "size_rate_covariance": 0.059141499963877166,
+        "by_concealed_size": {
+          "4": {
+            "games": 11,
+            "hands": 11,
+            "matching_tiles": 0.787878787878788,
+            "match_fraction": 0.196969696969697,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 57,
+            "hands": 64,
+            "matching_tiles": 2.660818713450292,
+            "match_fraction": 0.38011695906432746,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 89,
+            "hands": 125,
+            "matching_tiles": 4.688514357053683,
+            "match_fraction": 0.46885143570536836,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 154,
+            "hands": 443,
+            "matching_tiles": 6.631612897684326,
+            "match_fraction": 0.5101240690526404,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "14": {
+        "games": 163,
+        "hands": 534,
+        "matching_tiles": 5.487790924140617,
+        "match_fraction": 0.48537298980125854,
+        "mean_concealed_tiles": 11.244084136722174,
+        "reduced_hand_fraction": 0.38534180543383006,
+        "size_rate_covariance": 0.030216189122873358,
+        "by_concealed_size": {
+          "4": {
+            "games": 15,
+            "hands": 17,
+            "matching_tiles": 1.1222222222222225,
+            "match_fraction": 0.2805555555555556,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 58,
+            "hands": 69,
+            "matching_tiles": 2.5641762452107275,
+            "match_fraction": 0.36631089217296114,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 79,
+            "hands": 109,
+            "matching_tiles": 4.572081575246133,
+            "match_fraction": 0.45720815752461325,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 140,
+            "hands": 339,
+            "matching_tiles": 6.658875661375661,
+            "match_fraction": 0.5122212047212047,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "15": {
+        "games": 146,
+        "hands": 426,
+        "matching_tiles": 5.674309632528811,
+        "match_fraction": 0.4962569915238644,
+        "mean_concealed_tiles": 11.321983039791258,
+        "reduced_hand_fraction": 0.38948412698412693,
+        "size_rate_covariance": 0.05569639111778331,
+        "by_concealed_size": {
+          "4": {
+            "games": 13,
+            "hands": 13,
+            "matching_tiles": 1.1282051282051282,
+            "match_fraction": 0.28205128205128205,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 37,
+            "hands": 43,
+            "matching_tiles": 2.6081081081081083,
+            "match_fraction": 0.3725868725868727,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 77,
+            "hands": 104,
+            "matching_tiles": 4.862914862914862,
+            "match_fraction": 0.4862914862914863,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 128,
+            "hands": 266,
+            "matching_tiles": 6.749956597222223,
+            "match_fraction": 0.5192274305555555,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "16": {
+        "games": 133,
+        "hands": 377,
+        "matching_tiles": 5.65998329156224,
+        "match_fraction": 0.5045102769306773,
+        "mean_concealed_tiles": 11.152443609022557,
+        "reduced_hand_fraction": 0.40288220551378445,
+        "size_rate_covariance": 0.03346087792050696,
+        "by_concealed_size": {
+          "4": {
+            "games": 17,
+            "hands": 18,
+            "matching_tiles": 1.2058823529411764,
+            "match_fraction": 0.3014705882352941,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 40,
+            "hands": 48,
+            "matching_tiles": 2.879166666666667,
+            "match_fraction": 0.4113095238095238,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 66,
+            "hands": 82,
+            "matching_tiles": 4.8455387205387215,
+            "match_fraction": 0.484553872053872,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 116,
+            "hands": 229,
+            "matching_tiles": 6.878256704980844,
+            "match_fraction": 0.529096669613911,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "17+": {
+        "games": 120,
+        "hands": 423,
+        "matching_tiles": 5.5498633156966495,
+        "match_fraction": 0.49827799225708536,
+        "mean_concealed_tiles": 10.956180555555557,
+        "reduced_hand_fraction": 0.4227943121693122,
+        "size_rate_covariance": 0.09063966566830871,
+        "by_concealed_size": {
+          "4": {
+            "games": 19,
+            "hands": 26,
+            "matching_tiles": 1.20906432748538,
+            "match_fraction": 0.302266081871345,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 40,
+            "hands": 56,
+            "matching_tiles": 2.8888888888888884,
+            "match_fraction": 0.41269841269841273,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 63,
+            "hands": 101,
+            "matching_tiles": 5.048500881834215,
+            "match_fraction": 0.5048500881834216,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 104,
+            "hands": 240,
+            "matching_tiles": 7.003739316239317,
+            "match_fraction": 0.5387491781722551,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      }
+    },
+    "river": {
+      "0": {
+        "games": 183,
+        "hands": 888,
+        "matching_tiles": 4.696193166275133,
+        "match_fraction": 0.3612456281750103,
+        "mean_concealed_tiles": 13.0,
+        "reduced_hand_fraction": 0.0,
+        "size_rate_covariance": 0.0,
+        "by_concealed_size": {
+          "13": {
+            "games": 183,
+            "hands": 888,
+            "matching_tiles": 4.696193166275133,
+            "match_fraction": 0.3612456281750103,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "1": {
+        "games": 200,
+        "hands": 1688,
+        "matching_tiles": 4.978711475615888,
+        "match_fraction": 0.38397943315061545,
+        "mean_concealed_tiles": 12.964808816183815,
+        "reduced_hand_fraction": 0.011730394605394606,
+        "size_rate_covariance": 0.0004915354715234194,
+        "by_concealed_size": {
+          "10": {
+            "games": 19,
+            "hands": 19,
+            "matching_tiles": 3.1754385964912277,
+            "match_fraction": 0.31754385964912274,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 200,
+            "hands": 1669,
+            "matching_tiles": 4.997889570668983,
+            "match_fraction": 0.38445304389761403,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "2": {
+        "games": 198,
+        "hands": 1503,
+        "matching_tiles": 5.2549308676634565,
+        "match_fraction": 0.40848682757096927,
+        "mean_concealed_tiles": 12.859907377311684,
+        "reduced_hand_fraction": 0.04385362555219014,
+        "size_rate_covariance": 0.0018281002489029584,
+        "by_concealed_size": {
+          "7": {
+            "games": 4,
+            "hands": 5,
+            "matching_tiles": 1.375,
+            "match_fraction": 0.19642857142857142,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 52,
+            "hands": 62,
+            "matching_tiles": 3.4946581196581197,
+            "match_fraction": 0.3494658119658119,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 198,
+            "hands": 1436,
+            "matching_tiles": 5.349866580295873,
+            "match_fraction": 0.41152819848429795,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "3": {
+        "games": 200,
+        "hands": 1566,
+        "matching_tiles": 5.511561224794584,
+        "match_fraction": 0.43323441212022573,
+        "mean_concealed_tiles": 12.71633604295601,
+        "reduced_hand_fraction": 0.08595010411844775,
+        "size_rate_covariance": 0.0024068549012980114,
+        "by_concealed_size": {
+          "7": {
+            "games": 12,
+            "hands": 13,
+            "matching_tiles": 1.7916666666666667,
+            "match_fraction": 0.255952380952381,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 87,
+            "hands": 121,
+            "matching_tiles": 3.7327586206896544,
+            "match_fraction": 0.3732758620689655,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 200,
+            "hands": 1432,
+            "matching_tiles": 5.688825598693246,
+            "match_fraction": 0.4376019691302497,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "4": {
+        "games": 199,
+        "hands": 1558,
+        "matching_tiles": 5.636386446263035,
+        "match_fraction": 0.4472358333415675,
+        "mean_concealed_tiles": 12.58915611435564,
+        "reduced_hand_fraction": 0.11828327927204664,
+        "size_rate_covariance": 0.006064720392099757,
+        "by_concealed_size": {
+          "4": {
+            "games": 2,
+            "hands": 2,
+            "matching_tiles": 0.5,
+            "match_fraction": 0.125,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 25,
+            "hands": 27,
+            "matching_tiles": 1.9422222222222223,
+            "match_fraction": 0.27746031746031746,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 103,
+            "hands": 165,
+            "matching_tiles": 3.864886731391585,
+            "match_fraction": 0.3864886731391585,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 199,
+            "hands": 1364,
+            "matching_tiles": 5.890346518361594,
+            "match_fraction": 0.4531035783355072,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "5": {
+        "games": 198,
+        "hands": 1509,
+        "matching_tiles": 5.729006370546775,
+        "match_fraction": 0.46066333738822746,
+        "mean_concealed_tiles": 12.418763412513412,
+        "reduced_hand_fraction": 0.15678816133361587,
+        "size_rate_covariance": 0.00813737070353455,
+        "by_concealed_size": {
+          "4": {
+            "games": 2,
+            "hands": 2,
+            "matching_tiles": 0.5,
+            "match_fraction": 0.125,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 46,
+            "hands": 55,
+            "matching_tiles": 2.1002415458937205,
+            "match_fraction": 0.3000345065562457,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 115,
+            "hands": 195,
+            "matching_tiles": 4.04135265700483,
+            "match_fraction": 0.40413526570048314,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 198,
+            "hands": 1257,
+            "matching_tiles": 6.127584721208459,
+            "match_fraction": 0.4713526708621891,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "6": {
+        "games": 198,
+        "hands": 1516,
+        "matching_tiles": 5.709355509370363,
+        "match_fraction": 0.46432032017702357,
+        "mean_concealed_tiles": 12.278075436397629,
+        "reduced_hand_fraction": 0.1878991997307505,
+        "size_rate_covariance": 0.008395591584569168,
+        "by_concealed_size": {
+          "1": {
+            "games": 1,
+            "hands": 1,
+            "matching_tiles": 0.0,
+            "match_fraction": 0.0,
+            "mean_concealed_tiles": 1.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "4": {
+            "games": 4,
+            "hands": 4,
+            "matching_tiles": 0.7499999999999999,
+            "match_fraction": 0.18749999999999997,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 57,
+            "hands": 70,
+            "matching_tiles": 2.259259259259259,
+            "match_fraction": 0.32275132275132273,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 127,
+            "hands": 213,
+            "matching_tiles": 4.164916885389325,
+            "match_fraction": 0.41649168853893265,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 197,
+            "hands": 1228,
+            "matching_tiles": 6.21105047894388,
+            "match_fraction": 0.4777731137649139,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "7": {
+        "games": 199,
+        "hands": 1348,
+        "matching_tiles": 5.7746008130208555,
+        "match_fraction": 0.47434747391558973,
+        "mean_concealed_tiles": 12.158838191072894,
+        "reduced_hand_fraction": 0.20533316406062488,
+        "size_rate_covariance": 0.007086631337028464,
+        "by_concealed_size": {
+          "1": {
+            "games": 1,
+            "hands": 1,
+            "matching_tiles": 0.0,
+            "match_fraction": 0.0,
+            "mean_concealed_tiles": 1.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "4": {
+            "games": 9,
+            "hands": 9,
+            "matching_tiles": 0.5185185185185185,
+            "match_fraction": 0.12962962962962962,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 59,
+            "hands": 77,
+            "matching_tiles": 2.2919020715630887,
+            "match_fraction": 0.32741458165186976,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 121,
+            "hands": 185,
+            "matching_tiles": 4.235307621671257,
+            "match_fraction": 0.42353076216712576,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 198,
+            "hands": 1076,
+            "matching_tiles": 6.335932824190399,
+            "match_fraction": 0.48737944801464617,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "8": {
+        "games": 198,
+        "hands": 1383,
+        "matching_tiles": 5.799507448686741,
+        "match_fraction": 0.4792843315879324,
+        "mean_concealed_tiles": 12.062180916726371,
+        "reduced_hand_fraction": 0.2216564159745978,
+        "size_rate_covariance": 0.018293130520829332,
+        "by_concealed_size": {
+          "4": {
+            "games": 14,
+            "hands": 15,
+            "matching_tiles": 0.9166666666666666,
+            "match_fraction": 0.22916666666666666,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 68,
+            "hands": 90,
+            "matching_tiles": 2.3284313725490193,
+            "match_fraction": 0.3326330532212885,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 114,
+            "hands": 192,
+            "matching_tiles": 4.298684210526315,
+            "match_fraction": 0.42986842105263157,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 196,
+            "hands": 1086,
+            "matching_tiles": 6.459553173583785,
+            "match_fraction": 0.49688870566029114,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "9": {
+        "games": 196,
+        "hands": 1192,
+        "matching_tiles": 5.698389087540537,
+        "match_fraction": 0.4765462327772811,
+        "mean_concealed_tiles": 11.8973788396083,
+        "reduced_hand_fraction": 0.2629379038582852,
+        "size_rate_covariance": 0.02873802160106351,
+        "by_concealed_size": {
+          "4": {
+            "games": 9,
+            "hands": 9,
+            "matching_tiles": 0.9259259259259258,
+            "match_fraction": 0.23148148148148145,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 74,
+            "hands": 99,
+            "matching_tiles": 2.395645645645646,
+            "match_fraction": 0.3422350922350922,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 123,
+            "hands": 193,
+            "matching_tiles": 4.412917795844626,
+            "match_fraction": 0.4412917795844625,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 193,
+            "hands": 891,
+            "matching_tiles": 6.414118864248398,
+            "match_fraction": 0.4933937587883383,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "10": {
+        "games": 192,
+        "hands": 1033,
+        "matching_tiles": 5.784546257658238,
+        "match_fraction": 0.48552950755179064,
+        "mean_concealed_tiles": 11.871818285880787,
+        "reduced_hand_fraction": 0.2647695548086173,
+        "size_rate_covariance": 0.020428171570195646,
+        "by_concealed_size": {
+          "4": {
+            "games": 12,
+            "hands": 12,
+            "matching_tiles": 0.5,
+            "match_fraction": 0.125,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 70,
+            "hands": 88,
+            "matching_tiles": 2.515873015873016,
+            "match_fraction": 0.3594104308390022,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 109,
+            "hands": 160,
+            "matching_tiles": 4.442915392456677,
+            "match_fraction": 0.44429153924566767,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 187,
+            "hands": 773,
+            "matching_tiles": 6.548369999974278,
+            "match_fraction": 0.5037207692287906,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "11": {
+        "games": 185,
+        "hands": 862,
+        "matching_tiles": 5.629871689871689,
+        "match_fraction": 0.48216362986073086,
+        "mean_concealed_tiles": 11.604117234117235,
+        "reduced_hand_fraction": 0.317013962013962,
+        "size_rate_covariance": 0.03478840294026014,
+        "by_concealed_size": {
+          "4": {
+            "games": 10,
+            "hands": 11,
+            "matching_tiles": 0.8666666666666668,
+            "match_fraction": 0.2166666666666667,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 69,
+            "hands": 81,
+            "matching_tiles": 2.429951690821256,
+            "match_fraction": 0.3471359558316079,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 104,
+            "hands": 148,
+            "matching_tiles": 4.443643162393163,
+            "match_fraction": 0.4443643162393162,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 173,
+            "hands": 622,
+            "matching_tiles": 6.60290011316023,
+            "match_fraction": 0.5079153933200176,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "12": {
+        "games": 181,
+        "hands": 751,
+        "matching_tiles": 5.638088860188308,
+        "match_fraction": 0.4810779986155541,
+        "mean_concealed_tiles": 11.666886106526992,
+        "reduced_hand_fraction": 0.3200810392799343,
+        "size_rate_covariance": 0.025406641984688737,
+        "by_concealed_size": {
+          "4": {
+            "games": 11,
+            "hands": 12,
+            "matching_tiles": 0.8030303030303031,
+            "match_fraction": 0.20075757575757577,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 65,
+            "hands": 72,
+            "matching_tiles": 2.34017094017094,
+            "match_fraction": 0.3343101343101343,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 89,
+            "hands": 146,
+            "matching_tiles": 4.525156054931336,
+            "match_fraction": 0.45251560549313363,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 164,
+            "hands": 521,
+            "matching_tiles": 6.567214831239223,
+            "match_fraction": 0.5051703716337862,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "13": {
+        "games": 175,
+        "hands": 643,
+        "matching_tiles": 5.704375661375662,
+        "match_fraction": 0.4913809716020134,
+        "mean_concealed_tiles": 11.488891156462584,
+        "reduced_hand_fraction": 0.346108843537415,
+        "size_rate_covariance": 0.058953162283297535,
+        "by_concealed_size": {
+          "4": {
+            "games": 11,
+            "hands": 11,
+            "matching_tiles": 0.9393939393939394,
+            "match_fraction": 0.23484848484848486,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 57,
+            "hands": 64,
+            "matching_tiles": 2.6842105263157894,
+            "match_fraction": 0.3834586466165414,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 89,
+            "hands": 125,
+            "matching_tiles": 4.694756554307117,
+            "match_fraction": 0.46947565543071157,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 154,
+            "hands": 443,
+            "matching_tiles": 6.67360767539339,
+            "match_fraction": 0.5133544365687223,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "14": {
+        "games": 163,
+        "hands": 534,
+        "matching_tiles": 5.560305287759276,
+        "match_fraction": 0.4912407721734816,
+        "mean_concealed_tiles": 11.244084136722174,
+        "reduced_hand_fraction": 0.38534180543383006,
+        "size_rate_covariance": 0.036752714052280804,
+        "by_concealed_size": {
+          "4": {
+            "games": 15,
+            "hands": 17,
+            "matching_tiles": 1.0222222222222224,
+            "match_fraction": 0.2555555555555556,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 58,
+            "hands": 69,
+            "matching_tiles": 2.652298850574713,
+            "match_fraction": 0.37889983579638753,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 79,
+            "hands": 109,
+            "matching_tiles": 4.638537271448663,
+            "match_fraction": 0.46385372714486633,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 140,
+            "hands": 339,
+            "matching_tiles": 6.722671957671958,
+            "match_fraction": 0.5171286121286122,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "15": {
+        "games": 146,
+        "hands": 426,
+        "matching_tiles": 5.699810647242154,
+        "match_fraction": 0.4989542090336675,
+        "mean_concealed_tiles": 11.321983039791258,
+        "reduced_hand_fraction": 0.38948412698412693,
+        "size_rate_covariance": 0.050659554930508346,
+        "by_concealed_size": {
+          "4": {
+            "games": 13,
+            "hands": 13,
+            "matching_tiles": 1.2564102564102566,
+            "match_fraction": 0.31410256410256415,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 37,
+            "hands": 43,
+            "matching_tiles": 2.681681681681682,
+            "match_fraction": 0.3830973830973831,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 77,
+            "hands": 104,
+            "matching_tiles": 4.829004329004329,
+            "match_fraction": 0.48290043290043294,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 128,
+            "hands": 266,
+            "matching_tiles": 6.762586805555555,
+            "match_fraction": 0.5201989850427351,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "16": {
+        "games": 133,
+        "hands": 377,
+        "matching_tiles": 5.670258980785296,
+        "match_fraction": 0.5061878169665374,
+        "mean_concealed_tiles": 11.152443609022557,
+        "reduced_hand_fraction": 0.40288220551378445,
+        "size_rate_covariance": 0.025027896491757358,
+        "by_concealed_size": {
+          "4": {
+            "games": 17,
+            "hands": 18,
+            "matching_tiles": 1.2941176470588236,
+            "match_fraction": 0.3235294117647059,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 40,
+            "hands": 48,
+            "matching_tiles": 2.9166666666666665,
+            "match_fraction": 0.4166666666666667,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 66,
+            "hands": 82,
+            "matching_tiles": 4.877946127946127,
+            "match_fraction": 0.4877946127946128,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 116,
+            "hands": 229,
+            "matching_tiles": 6.882471264367816,
+            "match_fraction": 0.529420866489832,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      },
+      "17+": {
+        "games": 120,
+        "hands": 423,
+        "matching_tiles": 5.588586860670193,
+        "match_fraction": 0.5010457654587716,
+        "mean_concealed_tiles": 10.956180555555557,
+        "reduced_hand_fraction": 0.4227943121693122,
+        "size_rate_covariance": 0.09903898770735145,
+        "by_concealed_size": {
+          "4": {
+            "games": 19,
+            "hands": 26,
+            "matching_tiles": 1.2324561403508771,
+            "match_fraction": 0.3081140350877193,
+            "mean_concealed_tiles": 4.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "7": {
+            "games": 40,
+            "hands": 56,
+            "matching_tiles": 2.7555555555555555,
+            "match_fraction": 0.3936507936507937,
+            "mean_concealed_tiles": 7.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "10": {
+            "games": 63,
+            "hands": 101,
+            "matching_tiles": 5.253086419753084,
+            "match_fraction": 0.5253086419753087,
+            "mean_concealed_tiles": 10.0,
+            "reduced_hand_fraction": 1.0,
+            "size_rate_covariance": 0.0
+          },
+          "13": {
+            "games": 104,
+            "hands": 240,
+            "matching_tiles": 7.018643162393162,
+            "match_fraction": 0.5398956278763971,
+            "mean_concealed_tiles": 13.0,
+            "reduced_hand_fraction": 0.0,
+            "size_rate_covariance": 0.0
+          }
+        }
+      }
+    }
+  },
+  "adjacent_differences": {
+    "plain": {
+      "5_to_6": {
+        "matching_tiles": {
+          "difference": -0.02368556818943013,
+          "difference_ci95": [
+            -0.15804549789716008,
+            0.10707568081096482
+          ]
+        },
+        "match_fraction": {
+          "difference": 0.003192111892681093,
+          "difference_ci95": [
+            -0.005939356058136736,
+            0.012382706830081764
+          ]
+        },
+        "descriptive_algebraic_decomposition_not_causal": {
+          "mean_size_term": -0.06402311084385455,
+          "mean_rate_term": 0.03941753650061869,
+          "covariance_term": 0.0009200061538048917
+        }
+      },
+      "8_to_9": {
+        "matching_tiles": {
+          "difference": -0.05525294193548902,
+          "difference_ci95": [
+            -0.2185950653619249,
+            0.10696763489431729
+          ]
+        },
+        "match_fraction": {
+          "difference": 0.001453633996398529,
+          "difference_ci95": [
+            -0.008371756939726256,
+            0.010867971513578812
+          ]
+        },
+        "descriptive_algebraic_decomposition_not_causal": {
+          "mean_size_term": -0.07716660734657718,
+          "mean_rate_term": 0.017414215300275065,
+          "covariance_term": 0.00449945011081352
+        }
+      },
+      "10_to_11": {
+        "matching_tiles": {
+          "difference": -0.08989258191081095,
+          "difference_ci95": [
+            -0.3044861010815964,
+            0.12456504232356407
+          ]
+        },
+        "match_fraction": {
+          "difference": 0.001964096538640825,
+          "difference_ci95": [
+            -0.011270986339282984,
+            0.015116559818087226
+          ]
+        },
+        "descriptive_algebraic_decomposition_not_causal": {
+          "mean_size_term": -0.12772676470538977,
+          "mean_rate_term": 0.023054501848091654,
+          "covariance_term": 0.014779680946486833
+        }
+      },
+      "13_to_14": {
+        "matching_tiles": {
+          "difference": -0.18274724668326758,
+          "difference_ci95": [
+            -0.44593266868162995,
+            0.0869990441807605
+          ]
+        },
+        "match_fraction": {
+          "difference": -0.0030463532354763623,
+          "difference_ci95": [
+            -0.018895326552865643,
+            0.013106656479757558
+          ]
+        },
+        "descriptive_algebraic_decomposition_not_causal": {
+          "mean_size_term": -0.11919559942406525,
+          "mean_rate_term": -0.034626336418198796,
+          "covariance_term": -0.028925310841003807
+        }
+      },
+      "15_to_16": {
+        "matching_tiles": {
+          "difference": -0.014326340966571038,
+          "difference_ci95": [
+            -0.3027035665370115,
+            0.28314330604054383
+          ]
+        },
+        "match_fraction": {
+          "difference": 0.008253285406812916,
+          "difference_ci95": [
+            -0.0076777272746562835,
+            0.02432700852524349
+          ]
+        },
+        "descriptive_algebraic_decomposition_not_causal": {
+          "mean_size_term": -0.0848347565128654,
+          "mean_rate_term": 0.09274392874357118,
+          "covariance_term": -0.022235513197276346
+        }
+      }
+    },
+    "river": {
+      "5_to_6": {
+        "matching_tiles": {
+          "difference": -0.01965086117641146,
+          "difference_ci95": [
+            -0.15020908731719448,
+            0.10642889133583926
+          ]
+        },
+        "match_fraction": {
+          "difference": 0.003656982788796115,
+          "difference_ci95": [
+            -0.0051552032555388285,
+            0.012418568198339464
+          ]
+        },
+        "descriptive_algebraic_decomposition_not_causal": {
+          "mean_size_term": -0.06506703936151507,
+          "mean_rate_term": 0.04515795730406947,
+          "covariance_term": 0.0002582208810346185
+        }
+      },
+      "8_to_9": {
+        "matching_tiles": {
+          "difference": -0.1011183611462041,
+          "difference_ci95": [
+            -0.2731130260921577,
+            0.06952742973744346
+          ]
+        },
+        "match_fraction": {
+          "difference": -0.0027380988106512905,
+          "difference_ci95": [
+            -0.013137292985247757,
+            0.0073585211460741005
+          ]
+        },
+        "descriptive_algebraic_decomposition_not_causal": {
+          "mean_size_term": -0.078761431190163,
+          "mean_rate_term": -0.03280182103627424,
+          "covariance_term": 0.010444891080234178
+        }
+      },
+      "10_to_11": {
+        "matching_tiles": {
+          "difference": -0.15467456778654842,
+          "difference_ci95": [
+            -0.3665344111107597,
+            0.059899397126971295
+          ]
+        },
+        "match_fraction": {
+          "difference": -0.003365877691059782,
+          "difference_ci95": [
+            -0.016314217327680864,
+            0.009816212143960744
+          ]
+        },
+        "descriptive_algebraic_decomposition_not_causal": {
+          "mean_size_term": -0.12952623533485189,
+          "mean_rate_term": -0.03950856382175963,
+          "covariance_term": 0.01436023137006449
+        }
+      },
+      "13_to_14": {
+        "matching_tiles": {
+          "difference": -0.14407037361638686,
+          "difference_ci95": [
+            -0.4097061770637794,
+            0.12204261123310446
+          ]
+        },
+        "match_fraction": {
+          "difference": -0.00014019942853177314,
+          "difference_ci95": [
+            -0.015842667482915553,
+            0.01568571677682575
+          ]
+        },
+        "descriptive_algebraic_decomposition_not_causal": {
+          "mean_size_term": -0.12027635031290183,
+          "mean_rate_term": -0.0015935750724657106,
+          "covariance_term": -0.02220044823101673
+        }
+      },
+      "15_to_16": {
+        "matching_tiles": {
+          "difference": -0.02955166645685825,
+          "difference_ci95": [
+            -0.3176788247318401,
+            0.2745898006441958
+          ]
+        },
+        "match_fraction": {
+          "difference": 0.007233607932869868,
+          "difference_ci95": [
+            -0.00939152447096665,
+            0.024177654624485092
+          ]
+        },
+        "descriptive_algebraic_decomposition_not_causal": {
+          "mean_size_term": -0.08520560346488681,
+          "mean_rate_term": 0.08128559544678078,
+          "covariance_term": -0.02563165843875099
+        }
+      }
+    }
+  }
+}

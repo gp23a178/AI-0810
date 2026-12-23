@@ -1,0 +1,34 @@
+{
+  "target_no_discards": {
+    "hands": 888,
+    "games": 183,
+    "plain": {
+      "matching_tiles": 4.688038605798169,
+      "accuracy": 0.36061835429216677
+    },
+    "river": {
+      "matching_tiles": 4.696193166275133,
+      "accuracy": 0.3612456281750103
+    },
+    "uniform_random_physical_tiles": {
+      "matching_tiles": 3.9563611578746847
+    }
+  },
+  "no_discards_or_melds_any_seat": {
+    "hands": 447,
+    "games": 111,
+    "plain": {
+      "matching_tiles": 4.62228895562229,
+      "accuracy": 0.35556068889402226
+    },
+    "river": {
+      "matching_tiles": 4.629796463129797,
+      "accuracy": 0.35613818947152287
+    },
+    "uniform_random_physical_tiles": {
+      "matching_tiles": 3.9377530761152615
+    }
+  },
+  "target_no_discards_but_other_seat_has_discarded_hands": 441,
+  "baseline_definition": "Exact expected overlap when drawing the public concealed size uniformly without replacement from unseen physical tiles (own hand and visible tiles excluded); no fitting or use of truth in prediction. Truth used only to compute expected score."
+}

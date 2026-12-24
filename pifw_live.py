@@ -11,8 +11,9 @@ import sys
 from mahjong.shanten import Shanten
 
 from pifw_danger import allowed_ron, contexts_from_public, group_key, shape_waits
+from pifw_progress import progress_display
 from pifw_tehai_yosoku import (
-    DEFAULT_MODEL_NAME, DISPLAY_THRESHOLD, HandPredictor, assign_hands, displayed_tile_counts, model_path,
+    DEFAULT_MODEL_NAME, DISPLAY_THRESHOLD, HandPredictor, assign_hands, model_path,
 )
 
 SEARCH_SAMPLES = 16
@@ -157,7 +158,11 @@ def live_result(predictor, request, *, offline_calibration=None):
 
     for index, player in enumerate(opponents):
         seat = player['seat']
-        player['display_counts'] = displayed_tile_counts(player['assigned_counts'], player['expected_counts'])
+        # A candidate hand keeps every assigned tile, including uncertain ones.
+        player['display_counts'] = [int(count) for count in player['assigned_counts']]
+        player.update(progress_display(
+            distances[index], riichi=bool(riichi[seat]),
+            unavailable=opening or sizes[index] + 3 * melds[seat] != 13))
         count_hypotheses = frequencies[index] / SEARCH_SAMPLES
         player['count_hypotheses'] = count_hypotheses.tolist()
         player['tile_support'] = (1 - count_hypotheses[:, 0]).tolist()
@@ -186,7 +191,10 @@ def live_result(predictor, request, *, offline_calibration=None):
         instant_ron = max(hits[index].values(), default=0) / max(1, trials[index])
         player['danger_index'] = 0 if opening else round(max(
             sum(strengths[index]) / SEARCH_SAMPLES, 51 if riichi[seat] else 0, 100 * instant_ron))
-    return dict(prediction, display_threshold=DISPLAY_THRESHOLD, search_samples=SEARCH_SAMPLES)
+    result = dict(prediction, display_threshold=DISPLAY_THRESHOLD, search_samples=SEARCH_SAMPLES)
+    if enhanced and 'round_id' in request:
+        result['round_id'] = request['round_id']
+    return result
 
 
 class PublicTrend:
@@ -228,6 +236,7 @@ class PublicTrend:
             # Public riichi and clear threats take precedence over uncertainty.
             if not player['riichi'] and player['danger_index'] <= 30 and self.uncertainty[seat] > 0:
                 player['danger_index'] = -self.uncertainty[seat]
+                player.update(progress_display(unavailable=True))
 
 
 def main():

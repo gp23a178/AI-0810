@@ -1,0 +1,877 @@
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Globalization;
+using System.IO;
+using System.Text;
+using System.Threading.Tasks;
+using UnityEngine;
+using UnityEngine.EventSystems;
+
+// Only the observer's hand and public board fields are read for prediction.
+public sealed class MahjongPredictionPanel : MonoBehaviour
+{
+    private const int RiichiFlags = 14;
+    private static readonly PublicDiscards Discards = new PublicDiscards();
+    private static int roundVersion;
+    private static int boardRevision;
+    private static MahjongPredictionPanel activePanel;
+    // Screen-relative badge centers, in board seat order (bottom, right, top, left).
+    private static readonly Vector2[] DangerBadgeCenters = {
+        new Vector2(0.46f, 0.94f), new Vector2(0.946f, 0.625f),
+        new Vector2(0.717f, 0.10f), new Vector2(0.072f, 0.265f)
+    };
+    private bool showAllRisks;
+
+    public static void OnBoardReceived(bool reset)
+    {
+        if (go_global.g_game_type != Constants.GT_MAHJONG)
+            return;
+        boardRevision++;
+        var extension = go_global.g_koma_data_extension;
+        var data = go_global.g_koma_data;
+        if (go_global.g_player_num == 4
+            && data != null && data.Count > Constants.FURO_1P + 3
+            && extension != null && extension.Count > RiichiFlags)
+        {
+            if (reset)
+                roundVersion++;
+            Discards.Record(data, extension[RiichiFlags], reset);
+        }
+    }
+    private static readonly string[] Honors = { "東", "南", "西", "北", "白", "發", "中" };
+    private readonly object workerGate = new object();
+    private Process worker;
+    private bool disposed;
+    private int revision = -1;
+    private int visibleRound = -1;
+    private Snapshot desired;
+    private Snapshot requested;
+    private Snapshot displayed;
+    private Prediction prediction;
+    private Task<string> pending;
+    private string error;
+    private float retryAt;
+    private enum GameMode { Choosing, Standard, Prediction }
+    private GameMode mode = GameMode.Choosing;
+    private EventSystem suspendedEventSystem;
+    private bool assistEnabled;
+    private bool showPanel;
+    private int selectedOpponent;
+    private bool roundEnded;
+    private Vector2 scroll;
+    // Stage numbers match the folders in the supplied media set. Highest BGM priority first.
+    private static readonly int[] MusicPriority = { 7, 6, 5, 1, 2, 4, 3 };
+    private Texture2D[] badges;
+    private AudioClip[] dangerTracks;
+    private AudioSource dangerMusic;
+    private Font panelFont;
+    private Texture[] tileTextures;
+    private GUIStyle labelStyle, buttonStyle, assistButtonStyle, titleStyle, tileStyle, badgeValueStyle, modeButtonStyle;
+
+    private void Awake()
+    {
+        activePanel = this;
+        tileTextures = GetComponent<Mahjong>()?.NormalmapTexture;
+    }
+
+    private sealed class Snapshot
+    {
+        public string json;
+        public int observer;
+        public int round;
+        public int[] concealedSizes;
+    }
+
+    [Serializable]
+    private sealed class Prediction
+    {
+        public int observer;
+        public int[] remaining;
+        public Opponent[] opponents;
+        public float display_threshold;
+        public int search_samples;
+        public string error;
+    }
+
+    [Serializable]
+    private sealed class Opponent
+    {
+        public int seat;
+        public int concealed_size;
+        public float[] expected_counts;
+        public int[] display_counts;
+        public float[] tile_support;
+        public int tenpai_index;
+        public bool riichi;
+        public bool risk_available;
+        public int danger_index;
+        public int minimum_draws;
+        public float turn_estimate;
+        public bool turns_beyond_round;
+        public string[] routes;
+        public int risk_trials;
+        public RonRisk[] ron_risks;
+    }
+
+    [Serializable]
+    private sealed class RonRisk
+    {
+        public int tile;
+        public float probability;
+        public int hypothesis_hits;
+        public string[] yaku;
+    }
+
+    private sealed class PublicDiscards
+    {
+        private readonly List<int>[] history = FourLists();
+        private readonly List<int>[] rivers = FourLists();
+        private readonly HashSet<int>[] matchedSinceDraw = FourSets();
+        private readonly HashSet<int>[] matchedAfterRiichi = FourSets();
+        private readonly int[] sizes = new int[4];
+        private readonly int[] publicMeldSizes = new int[4];
+        private int riichi;
+        private int pendingSeat = -1;
+        private int pendingTile;
+        private bool started;
+
+        private static List<int>[] FourLists() =>
+            new[] { new List<int>(), new List<int>(), new List<int>(), new List<int>() };
+
+        private static HashSet<int>[] FourSets() =>
+            new[] { new HashSet<int>(), new HashSet<int>(), new HashSet<int>(), new HashSet<int>() };
+
+        public void Record(List<List<int>> zones, int riichiFlags, bool reset)
+        {
+            if (reset || !started)
+            {
+                for (int i = 0; i < 4; i++)
+                {
+                    history[i].Clear();
+                    rivers[i].Clear();
+                    matchedSinceDraw[i].Clear();
+                    matchedAfterRiichi[i].Clear();
+                    sizes[i] = zones[i].Count;
+                    publicMeldSizes[i] = zones[Constants.FURO_1P + i].Count;
+                }
+                started = true;
+                pendingSeat = -1;
+                riichi = riichiFlags;
+            }
+
+            var changed = new bool[4];
+            int nextSeat = -1;
+            int nextTile = 0;
+            bool advanced = false;
+            for (int i = 0; i < 4; i++)
+            {
+                List<int> after = zones[Constants.KAWA_1P + i];
+                List<int> before = rivers[i];
+                int prefix = 0;
+                while (prefix < before.Count && prefix < after.Count && before[prefix] == after[prefix])
+                    prefix++;
+                bool appended = prefix < after.Count;
+                if (appended)
+                {
+                    for (int j = prefix; j < after.Count; j++)
+                        history[i].Add(after[j]);
+                    nextSeat = i;
+                    nextTile = after[after.Count - 1];
+                }
+                changed[i] = appended || sizes[i] != zones[i].Count
+                    || publicMeldSizes[i] != zones[Constants.FURO_1P + i].Count;
+                advanced |= changed[i] || before.Count != after.Count;
+                before.Clear();
+                before.AddRange(after);
+                sizes[i] = zones[i].Count;
+                publicMeldSizes[i] = zones[Constants.FURO_1P + i].Count;
+            }
+            if (advanced && pendingSeat >= 0)
+            {
+                for (int i = 0; i < 4; i++)
+                {
+                    if (i == pendingSeat)
+                        continue;
+                    if (((riichi & riichiFlags) & (1 << i)) != 0)
+                        matchedAfterRiichi[i].Add(pendingTile);
+                    if (!changed[i])
+                        matchedSinceDraw[i].Add(pendingTile);
+                }
+                pendingSeat = -1;
+            }
+            for (int i = 0; i < 4; i++)
+                if (changed[i])
+                    matchedSinceDraw[i].Clear();
+            if (nextSeat >= 0)
+            {
+                pendingSeat = nextSeat;
+                pendingTile = nextTile;
+            }
+            riichi = riichiFlags;
+        }
+
+        public void AppendHistory(StringBuilder json)
+        {
+            json.Append('[');
+            for (int i = 0; i < 4; i++)
+            {
+                if (i > 0)
+                    json.Append(',');
+                AppendArray(json, history[i]);
+            }
+            json.Append(']');
+        }
+
+        public void AppendPassed(StringBuilder json)
+        {
+            json.Append('[');
+            for (int i = 0; i < 4; i++)
+            {
+                if (i > 0)
+                    json.Append(',');
+                var tiles = new SortedSet<int>(matchedSinceDraw[i]);
+                tiles.UnionWith(matchedAfterRiichi[i]);
+                AppendArray(json, tiles);
+            }
+            json.Append(']');
+        }
+    }
+
+
+    private void Update()
+    {
+        // IMGUI handles the choice buttons; keep the uGUI controls behind them inactive.
+        if (ChoosingMode && suspendedEventSystem == null && EventSystem.current != null)
+        {
+            suspendedEventSystem = EventSystem.current;
+            suspendedEventSystem.enabled = false;
+        }
+        if (go_global.g_koma_data_lock_flag)
+            return;
+
+        if (visibleRound != roundVersion)
+        {
+            visibleRound = roundVersion;
+            revision = -1;
+            desired = displayed = null;
+            prediction = null;
+            error = null;
+            retryAt = 0f;
+        }
+        roundEnded = go_global.finish_flag;
+        bool localDecision = !roundEnded && go_global.g_status == Status.select_mov
+            && go_global.g_next_player == go_global.g_player
+            && !go_global.g_gen_playmessage_flag && !go_global.g_select_flag;
+
+        // A board packet can arrive before the game enters select_mov. Capture it when input opens.
+        if (localDecision && revision != boardRevision && boardRevision > 0)
+        {
+            int nextRevision = boardRevision;
+            Snapshot snapshot = Capture();
+            if (nextRevision != boardRevision || go_global.g_koma_data_lock_flag)
+                return;
+            if (!SameObservation(desired, snapshot))
+            {
+                desired = snapshot;
+                error = null;
+                retryAt = 0f;
+            }
+            revision = nextRevision;
+        }
+
+        bool canUpdate = assistEnabled && localDecision && desired != null && revision == boardRevision;
+        if (pending != null && pending.IsCompleted)
+        {
+            bool currentRequest = canUpdate && requested == desired;
+            try
+            {
+                string result = pending.GetAwaiter().GetResult();
+                if (currentRequest)
+                {
+                    Prediction response = JsonUtility.FromJson<Prediction>(result);
+                    if (response == null || !string.IsNullOrEmpty(response.error))
+                        throw new InvalidDataException(response?.error ?? "応答が空です");
+                    if (response.observer != requested.observer || !ValidResponse(response, requested))
+                        throw new InvalidDataException("予測の座席または枚数が一致しません");
+                    prediction = response;
+                    displayed = requested;
+                    error = null;
+                }
+            }
+            catch (Exception exception)
+            {
+                if (currentRequest)
+                {
+                    error = exception.Message;
+                    retryAt = Time.realtimeSinceStartup + 4f;
+                }
+            }
+            finally
+            {
+                pending = null;
+                requested = null;
+            }
+        }
+
+        if (canUpdate && pending == null && desired != displayed && Time.realtimeSinceStartup >= retryAt)
+        {
+            requested = desired;
+            string json = requested.json;
+            pending = Task.Run(() => Exchange(json));
+        }
+    }
+
+    private static bool SameObservation(Snapshot first, Snapshot second)
+    {
+        return first != null && second != null && first.round == second.round && first.json == second.json;
+    }
+
+    private static bool ValidResponse(Prediction response, Snapshot snapshot)
+    {
+        if (response.remaining?.Length != 34 || response.opponents?.Length != 3)
+            return false;
+        for (int offset = 1; offset <= 3; offset++)
+        {
+            Opponent entry = response.opponents[offset - 1];
+            int seat = (snapshot.observer + offset) % 4;
+            if (entry == null || entry.seat != seat || entry.expected_counts?.Length != 34
+                || entry.display_counts?.Length != 34 || entry.tile_support?.Length != 34
+                || entry.danger_index < -40 || entry.danger_index > 100)
+                return false;
+            int concealedSize = snapshot.concealedSizes[seat];
+            int displayedSize = 0;
+            for (int tile = 0; tile < 34; tile++)
+            {
+                if (entry.display_counts[tile] < 0 || entry.display_counts[tile] > 4
+                    || float.IsNaN(entry.tile_support[tile]) || entry.tile_support[tile] < 0 || entry.tile_support[tile] > 1)
+                    return false;
+                displayedSize += entry.display_counts[tile];
+            }
+            if (entry.concealed_size != concealedSize || displayedSize > concealedSize)
+                return false;
+            if (entry.risk_available)
+            {
+                if (entry.ron_risks == null)
+                    return false;
+                foreach (RonRisk risk in entry.ron_risks)
+                    if (risk == null || risk.tile < 1 || risk.tile > 34
+                        || float.IsNaN(risk.probability) || risk.probability < 0 || risk.probability > 1)
+                        return false;
+            }
+        }
+        return true;
+    }
+
+    private static Snapshot Capture()
+    {
+        int observer = go_global.g_player;
+        List<List<int>> data = go_global.g_koma_data;
+        List<List<int>> status = go_global.g_koma_data_status;
+        List<int> extension = go_global.g_koma_data_extension;
+        int lastFuro = Constants.FURO_1P + 3;
+        if (go_global.g_game_type != Constants.GT_MAHJONG || go_global.g_player_num != 4
+            || observer < 0 || observer >= 4 || data == null || data.Count <= lastFuro
+            || status == null || status.Count <= lastFuro || extension == null
+            || extension.Count <= RiichiFlags || data[Constants.DORA].Count == 0)
+            return null;
+
+        int[] sizes = new int[4];
+        int[] melds = new int[4];
+        int[] riichi = new int[4];
+        for (int seat = 0; seat < 4; seat++)
+        {
+            sizes[seat] = data[seat].Count;
+            riichi[seat] = (extension[RiichiFlags] >> seat) & 1;
+            foreach (int flags in status[Constants.FURO_1P + seat])
+                if ((flags & 15) != 0)
+                    melds[seat]++;
+
+        }
+        var json = new StringBuilder(650);
+        json.Append("{\"observation\":{\"schema\":\"pifw-mahjong-observation-v2\",\"observer\":").Append(observer);
+        json.Append(",\"own_hand\":");
+        AppendArray(json, data[observer]);
+        json.Append(",\"rivers\":");
+        AppendZones(json, data, Constants.KAWA_1P);
+        json.Append(",\"meld_tiles\":");
+        AppendZones(json, data, Constants.FURO_1P);
+        json.Append(",\"meld_counts\":");
+        AppendArray(json, melds);
+        json.Append(",\"concealed_sizes\":");
+        AppendArray(json, sizes);
+        json.Append(",\"riichi\":");
+        AppendArray(json, riichi);
+        json.Append(",\"dora_indicators\":");
+        AppendArray(json, data[Constants.DORA]);
+        json.Append("},\"public_context\":{\"meld_flags\":");
+        AppendZones(json, status, Constants.FURO_1P);
+        json.Append(",\"discard_history\":");
+        Discards.AppendHistory(json);
+        json.Append(",\"passed\":");
+        Discards.AppendPassed(json);
+        json.Append(",\"riichi_bits\":").Append(extension[RiichiFlags]);
+        // The current GUI starts East rounds with seat 1P as the dealer.
+        json.Append(",\"dealer\":0,\"round_wind\":0,\"wall_left\":").Append(data[Constants.YAMA].Count);
+        json.Append("},\"round_id\":").Append(roundVersion).Append('}');
+        return new Snapshot { json = json.ToString(), observer = observer, round = roundVersion,
+                              concealedSizes = sizes };
+    }
+
+    private static void AppendArray(StringBuilder json, IEnumerable<int> values)
+    {
+        json.Append('[').Append(string.Join(",", values)).Append(']');
+    }
+
+    private static void AppendZones(StringBuilder json, List<List<int>> data, int first)
+    {
+        json.Append('[');
+        for (int seat = 0; seat < 4; seat++)
+        {
+            if (seat > 0)
+                json.Append(',');
+            AppendArray(json, data[first + seat]);
+        }
+        json.Append(']');
+    }
+
+    private string Exchange(string observation)
+    {
+        Process process;
+        lock (workerGate)
+        {
+            if (disposed)
+                throw new ObjectDisposedException(nameof(MahjongPredictionPanel));
+            if (worker == null || worker.HasExited)
+            {
+                worker?.Dispose();
+                worker = null;
+                var start = new ProcessStartInfo
+                {
+                    UseShellExecute = false,
+                    CreateNoWindow = true,
+                    RedirectStandardInput = true,
+                    RedirectStandardOutput = true,
+                    RedirectStandardError = true
+                };
+                const string script = "exec ~/WSL/venv/bin/python -B ~/WSL/AI-0810/pifw_live.py";
+#if UNITY_EDITOR_WIN || UNITY_STANDALONE_WIN
+                start.FileName = "wsl.exe";
+                start.Arguments = "-d Ubuntu --exec bash -lc \"" + script + "\"";
+#else
+                start.FileName = "/bin/bash";
+                start.Arguments = "-lc \"" + script + "\"";
+#endif
+                start.EnvironmentVariables["PYTHONUNBUFFERED"] = "1";
+                worker = Process.Start(start) ?? throw new IOException("予測プロセスを開始できません");
+                // Drain the runtime's diagnostic stream without printing startup notices every round.
+                worker.ErrorDataReceived += (_, message) =>
+                {
+                    if (message.Data != null)
+                        lock (workerLogGate)
+                            workerLog = message.Data;
+                };
+                worker.BeginErrorReadLine();
+            }
+            process = worker;
+        }
+
+        process.StandardInput.WriteLine(observation);
+        process.StandardInput.Flush();
+        Task<string> response = process.StandardOutput.ReadLineAsync();
+        if (Task.WhenAny(response, Task.Delay(TimeSpan.FromSeconds(30))).GetAwaiter().GetResult() != response)
+        {
+            lock (workerGate)
+                if (!disposed && !process.HasExited)
+                    process.Kill();
+            throw new TimeoutException("予測の応答が30秒以内に届きませんでした");
+        }
+        string line = response.GetAwaiter().GetResult();
+        if (line == null)
+        {
+            lock (workerLogGate)
+                throw new IOException("予測プロセスが終了しました。 " + workerLog);
+        }
+        return line;
+    }
+
+    private readonly object workerLogGate = new object();
+    private string workerLog;
+
+    private void OnDestroy()
+    {
+        if (activePanel == this)
+            activePanel = null;
+        lock (workerGate)
+        {
+            disposed = true;
+            if (worker != null)
+            {
+                try
+                {
+                    if (!worker.HasExited)
+                        worker.Kill();
+                }
+                catch (InvalidOperationException) { }
+                finally
+                {
+                    worker.Dispose();
+                    worker = null;
+                }
+            }
+        }
+        if (dangerMusic != null)
+            Destroy(dangerMusic);
+        if (panelFont != null)
+            Destroy(panelFont);
+    }
+
+    private static string TileName(int tile)
+    {
+        if (tile >= 27)
+            return Honors[tile - 27];
+        return (tile % 9 + 1).ToString(CultureInfo.InvariantCulture) + "萬筒索"[tile / 9];
+    }
+
+    private static string RiskTiles(Opponent entry, bool showAll)
+    {
+        int length = showAll ? entry.ron_risks.Length : Math.Min(3, entry.ron_risks.Length);
+        var tiles = new string[length];
+        for (int i = 0; i < length; i++)
+        {
+            RonRisk r = entry.ron_risks[i];
+            tiles[i] = $"{TileName(r.tile - 1)} {r.probability:P1}";
+        }
+        return "ロン仮説・打牌別  " + string.Join("  ", tiles);
+    }
+
+    private static int DangerStage(int points)
+    {
+        if (points < -10) return 1;
+        if (points < 0) return 2;
+        if (points <= 10) return 3;
+        if (points <= 20) return 4;
+        if (points <= 30) return 5;
+        if (points <= 39) return 6;
+        return 7;
+    }
+
+    private void LoadDangerMedia()
+    {
+        if (dangerMusic != null)
+            return;
+        badges = new Texture2D[7];
+        dangerTracks = new AudioClip[7];
+        for (int stage = 1; stage <= badges.Length; stage++)
+        {
+            badges[stage - 1] = Resources.Load<Texture2D>($"MahjongDanger/Stage{stage}");
+            dangerTracks[stage - 1] = Resources.Load<AudioClip>($"MahjongDanger/Music{stage}");
+            dangerTracks[stage - 1].LoadAudioData();
+        }
+        dangerMusic = gameObject.AddComponent<AudioSource>();
+        dangerMusic.playOnAwake = false;
+        dangerMusic.loop = true;
+        dangerMusic.spatialBlend = 0f;
+    }
+
+    private static int PreferredMusicStage(Prediction visible)
+    {
+        foreach (int stage in MusicPriority)
+            foreach (Opponent opponent in visible.opponents)
+                if (DangerStage(opponent.danger_index) == stage)
+                    return stage;
+        return 0;
+    }
+
+    private void LateUpdate()
+    {
+        SyncDangerMusic();
+    }
+
+    private void SyncDangerMusic()
+    {
+        if (mode != GameMode.Prediction || !assistEnabled || !CanShowOverlay() || roundEnded || prediction == null)
+        {
+            StopDangerMusic();
+            return;
+        }
+        LoadDangerMedia();
+        int stage = PreferredMusicStage(prediction);
+        AudioClip next = dangerTracks[stage - 1];
+        if (dangerMusic.clip == next)
+            return;
+        dangerMusic.clip = next;
+        dangerMusic.Play();
+    }
+
+    private void StopDangerMusic()
+    {
+        if (dangerMusic != null && dangerMusic.clip != null)
+        {
+            dangerMusic.Stop();
+            dangerMusic.clip = null;
+        }
+    }
+
+    private static Rect AssistRect()
+    {
+        return new Rect(16f, 8f, 196f, 40f);
+    }
+
+    private static Rect PredictionRect()
+    {
+        Rect rect = AssistRect();
+        rect.x = rect.xMax + 8f;
+        return rect;
+    }
+
+    // Overlay dimensions are in reference units; pointer input uses screen pixels.
+    private static float OverlayScale => Mathf.Min(Screen.width / 1344f, Screen.height / 768f);
+
+    private static Rect PanelRect(float scale)
+    {
+        const float width = 608f, height = 396f;
+        return new Rect(Screen.width * 0.51f / scale - width * 0.5f,
+                        Screen.height * 0.445f / scale - height * 0.5f, width, height);
+    }
+
+    private bool ChoosingMode => mode == GameMode.Choosing && go_global.g_game_type == Constants.GT_MAHJONG;
+
+    private void OnDisable()
+    {
+        StopDangerMusic();
+        RestoreBoardControls();
+    }
+
+    private void RestoreBoardControls()
+    {
+        if (suspendedEventSystem != null)
+            suspendedEventSystem.enabled = true;
+        suspendedEventSystem = null;
+    }
+
+    public static bool BlocksBoardPointer(Vector2 screenPosition)
+    {
+        if (activePanel == null || !activePanel.isActiveAndEnabled)
+            return false;
+        if (activePanel.ChoosingMode)
+            return true;
+        if (!activePanel.CanShowOverlay())
+            return false;
+        var guiPosition = new Vector2(screenPosition.x, Screen.height - screenPosition.y);
+        return AssistRect().Contains(guiPosition)
+            || (activePanel.assistEnabled && PredictionRect().Contains(guiPosition))
+            || (activePanel.showPanel && PanelRect(OverlayScale).Contains(guiPosition / OverlayScale));
+    }
+
+    private bool CanShowOverlay()
+    {
+        return go_global.g_game_type == Constants.GT_MAHJONG && go_global.g_player_num == 4;
+    }
+
+    private static void Fill(Rect rect, Color color)
+    {
+        Color previous = GUI.color;
+        GUI.color = color;
+        GUI.DrawTexture(rect, Texture2D.whiteTexture);
+        GUI.color = previous;
+    }
+
+    private void EnsureStyles()
+    {
+        if (labelStyle != null)
+            return;
+        panelFont = Font.CreateDynamicFontFromOSFont(new[] { "Yu Gothic", "Meiryo", "Noto Sans CJK JP", "Arial" }, 14);
+        labelStyle = new GUIStyle(GUI.skin.label) { wordWrap = true, fontSize = 15 };
+        buttonStyle = new GUIStyle(GUI.skin.button) { fontSize = 15 };
+        titleStyle = new GUIStyle(labelStyle) {
+            fontSize = 20, alignment = TextAnchor.MiddleCenter, fontStyle = FontStyle.Bold
+        };
+        tileStyle = new GUIStyle(labelStyle) {
+            alignment = TextAnchor.MiddleCenter, fontSize = 14, wordWrap = false
+        };
+        if (panelFont != null)
+            labelStyle.font = buttonStyle.font = titleStyle.font = tileStyle.font = panelFont;
+        badgeValueStyle = new GUIStyle(tileStyle) { fontSize = 24, fontStyle = FontStyle.Bold };
+        assistButtonStyle = new GUIStyle(buttonStyle) { fontSize = 20 };
+        modeButtonStyle = new GUIStyle(buttonStyle) { fontSize = 26 };
+    }
+
+    private void DrawBoardBadges(float scale)
+    {
+        if (prediction == null || roundEnded)
+            return;
+        Vector2 viewport = new Vector2(Screen.width, Screen.height) / scale;
+        for (int offset = 1; offset <= 3; offset++)
+        {
+            int seat = prediction.opponents[offset - 1].seat;
+            Vector2 center = DangerBadgeCenters[seat];
+            const float width = 104f, height = 97f, icon = 60f;
+            float x = Mathf.Clamp(center.x * viewport.x - width * 0.5f, 4f, viewport.x - width - 4f);
+            const float seatLabelHeight = 28f;
+            float y = Mathf.Clamp(center.y * viewport.y - height * 0.5f, seatLabelHeight + 4f, viewport.y - height - 4f);
+            int points = prediction.opponents[offset - 1].danger_index;
+            Fill(new Rect(x, y - seatLabelHeight, width, height + seatLabelHeight), new Color(0.04f, 0.12f, 0.10f, 0.94f));
+            GUI.Label(new Rect(x, y - seatLabelHeight, width, seatLabelHeight), $"{seat + 1}P", badgeValueStyle);
+            GUI.DrawTexture(new Rect(x + (width - icon) * 0.5f, y + 3f, icon, icon), badges[DangerStage(points) - 1], ScaleMode.ScaleToFit);
+            string value = $"{points:+0;-0;0}点";
+            GUI.Label(new Rect(x, y + 63f, width, height - 63f), value, badgeValueStyle);
+        }
+    }
+
+    private void DrawTiles(Opponent entry, float availableWidth)
+    {
+        const float cellWidth = 49f;
+        const float cellHeight = 91f;
+        int columns = Mathf.Max(1, Mathf.FloorToInt(availableWidth / (cellWidth + 4f)));
+        int column = 0;
+        bool any = false;
+        for (int tile = 0; tile < 34; tile++)
+        {
+            int count = entry.display_counts[tile];
+            if (count <= 0)
+                continue;
+            any = true;
+            if (column == 0)
+                GUILayout.BeginHorizontal();
+            Rect cell = GUILayoutUtility.GetRect(cellWidth, cellHeight, GUILayout.Width(cellWidth));
+            Texture texture = tileTextures != null && tile < tileTextures.Length ? tileTextures[tile] : null;
+            var image = new Rect(cell.x + 7f, cell.y + 1f, 35f, 50f);
+            if (texture != null)
+                GUI.DrawTexture(image, texture, ScaleMode.ScaleToFit);
+            else
+                GUI.Label(image, TileName(tile), tileStyle);
+            GUI.Label(new Rect(cell.x, cell.y + 51f, cellWidth, 20f), $"×{count}", tileStyle);
+            GUI.Label(new Rect(cell.x, cell.y + 71f, cellWidth, 20f), $"{entry.tile_support[tile]:P0}", tileStyle);
+            column++;
+            if (column == columns)
+            {
+                GUILayout.EndHorizontal();
+                column = 0;
+            }
+        }
+        if (column != 0)
+            GUILayout.EndHorizontal();
+        if (!any)
+            GUILayout.Label("基準を満たす候補なし", labelStyle);
+    }
+
+    private void DrawModeChoice()
+    {
+        float scale = OverlayScale;
+        Matrix4x4 previous = GUI.matrix;
+        bool enabled = GUI.enabled;
+        try
+        {
+            GUI.matrix = previous * Matrix4x4.Scale(new Vector3(scale, scale, 1f));
+            Rect viewport = new Rect(0f, 0f, Screen.width / scale, Screen.height / scale);
+            Rect area = PanelRect(scale);
+            area.center = viewport.center;
+            Fill(viewport, new Color(0f, 0f, 0f, 0.32f));
+            Fill(area, new Color(0.03f, 0.16f, 0.12f, 0.98f));
+            GUI.Label(new Rect(area.x, area.y + 68f, area.width, 48f), "モードを選択", titleStyle);
+            Rect button = new Rect(area.x + 96f, area.y + 140f, area.width - 192f, 68f);
+            if (GUI.Button(button, "麻雀", modeButtonStyle))
+                SelectMode(GameMode.Standard);
+            button.y += 84f;
+            GUI.enabled = enabled && go_global.g_player_num == 4;
+            if (GUI.Button(button, "手牌予想麻雀", modeButtonStyle))
+                SelectMode(GameMode.Prediction);
+            GUI.enabled = enabled;
+            if (go_global.g_player_num != 4)
+                GUI.Label(new Rect(area.x, button.yMax + 8f, area.width, 40f), "手牌予想麻雀は4人対局で利用できます", titleStyle);
+        }
+        finally
+        {
+            GUI.enabled = enabled;
+            GUI.matrix = previous;
+        }
+    }
+
+    private void SelectMode(GameMode selected)
+    {
+        mode = selected;
+        assistEnabled = selected == GameMode.Prediction;
+        if (assistEnabled)
+            LoadDangerMedia();
+        RestoreBoardControls();
+    }
+
+    private void OnGUI()
+    {
+        if (ChoosingMode)
+        {
+            EnsureStyles();
+            DrawModeChoice();
+            return;
+        }
+        if (!CanShowOverlay())
+            return;
+
+        EnsureStyles();
+        if (GUI.Button(AssistRect(), assistEnabled ? "予測アシスト：オン" : "予測アシスト：オフ", assistButtonStyle))
+        {
+            assistEnabled = !assistEnabled;
+            showPanel = false;
+            SyncDangerMusic();
+        }
+        if (!assistEnabled)
+            return;
+
+        if (GUI.Button(PredictionRect(), showPanel ? "手牌予測を閉じる" : "手牌予測", assistButtonStyle))
+            showPanel = !showPanel;
+        float scale = OverlayScale;
+        Matrix4x4 previous = GUI.matrix;
+        GUI.matrix = previous * Matrix4x4.Scale(new Vector3(scale, scale, 1f));
+        try
+        {
+            if (mode == GameMode.Prediction)
+                DrawBoardBadges(scale);
+            if (showPanel)
+                DrawPanel(PanelRect(scale));
+        }
+        finally
+        {
+            GUI.matrix = previous;
+        }
+    }
+
+    private void DrawPanel(Rect area)
+    {
+        Fill(area, new Color(0.03f, 0.16f, 0.12f, 0.98f));
+        GUILayout.BeginArea(new Rect(area.x + 12f, area.y + 10f, area.width - 24f, area.height - 20f));
+        GUILayout.Label("相手プレイヤーの手牌予測", titleStyle);
+        if (roundEnded)
+            GUILayout.Label("終局前の最終予測", labelStyle);
+        if (error != null)
+            GUILayout.Label("予測を取得できません。 " + error, labelStyle);
+        if (prediction == null && error == null)
+            GUILayout.Label(roundEnded ? "この局の手番予測はありません" : "自分の手番の予測を待っています…", labelStyle);
+        if (prediction != null)
+        {
+            int next = GUILayout.Toolbar(selectedOpponent, Array.ConvertAll(prediction.opponents,
+                                                                           entry => $"{entry.seat + 1}P"), buttonStyle);
+            if (next != selectedOpponent)
+                scroll = Vector2.zero;
+            selectedOpponent = next;
+            Opponent entry = prediction.opponents[selectedOpponent];
+            scroll = GUILayout.BeginScrollView(scroll);
+            GUILayout.Label($"保有の推定割合（1枚以上）／ 仮手牌{prediction.search_samples}組", labelStyle);
+            DrawTiles(entry, area.width - 45f);
+            string pace = entry.turn_estimate > 0 ? $" ／ 自摸の概算 {entry.turn_estimate:F1}巡" : "";
+            if (entry.turns_beyond_round)
+                pace += "（残り巡数の目安を超過）";
+            GUILayout.Label($"聴牌相当 {entry.tenpai_index}% ／ 和了形まで最短あと{entry.minimum_draws}自摸{pace}", labelStyle);
+            if (entry.routes != null && entry.routes.Length > 0)
+                GUILayout.Label("手の狙い候補  " + string.Join("・", entry.routes), labelStyle);
+            if (entry.risk_available && entry.risk_trials > 0 && entry.ron_risks.Length > 0)
+            {
+                showAllRisks = GUILayout.Toggle(showAllRisks, "手元の全牌のロン仮説を表示", buttonStyle);
+                GUILayout.Label(RiskTiles(entry, showAllRisks), labelStyle);
+            }
+            GUILayout.EndScrollView();
+        }
+        GUILayout.EndArea();
+    }
+
+}

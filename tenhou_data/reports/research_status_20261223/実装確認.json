@@ -1,0 +1,43 @@
+{
+  "integration_tests_run": 3,
+  "integration_tests_passed": true,
+  "selected_models_smoke": {
+    "plain": {
+      "input_shape": [
+        1,
+        410
+      ],
+      "output_shape": [
+        1,
+        3,
+        34,
+        5
+      ],
+      "finite": true,
+      "probabilities_sum_to_one": true,
+      "teacher_not_in_signature": true
+    },
+    "river": {
+      "input_shape": [
+        1,
+        410
+      ],
+      "output_shape": [
+        1,
+        3,
+        34,
+        5
+      ],
+      "finite": true,
+      "probabilities_sum_to_one": true,
+      "teacher_not_in_signature": true
+    }
+  },
+  "gui_source_checks_passed": true,
+  "unity_compilation_tested": true,
+  "unity_visual_tested": false,
+  "model_retraining": false,
+  "final_evaluation_rerun": false,
+  "unity_compilation_passed": true,
+  "compiler_exit_code": 0
+}

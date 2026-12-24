@@ -1,0 +1,178 @@
+--- D:\home\gp23a178\pifw_gui\Assets\mahjong\MahjongPredictionPanel.cs
++++ MahjongPredictionPanel.cs (progress display)
+@@ -61,7 +61,7 @@
+     private bool roundEnded;
+     private Vector2 scroll;
+     // Stage numbers match the folders in the supplied media set. Highest BGM priority first.
+-    private static readonly int[] MusicPriority = { 7, 6, 5, 1, 2, 4, 3 };
++    private static readonly int[] MusicPriority = { 7, 6, 5, 4, 3, 2, 1 };
+     private Texture2D[] badges;
+     private AudioClip[] dangerTracks;
+     private AudioSource dangerMusic;
+@@ -106,6 +106,10 @@
+         public bool riichi;
+         public bool risk_available;
+         public int danger_index;
++        public int progress_stage;
++        public string progress_label;
++        public string progress_short;
++        public string progress_detail;
+         public int minimum_draws;
+         public float turn_estimate;
+         public bool turns_beyond_round;
+@@ -348,7 +352,7 @@
+                     return false;
+                 displayedSize += entry.display_counts[tile];
+             }
+-            if (entry.concealed_size != concealedSize || displayedSize > concealedSize)
++            if (entry.concealed_size != concealedSize || displayedSize != concealedSize)
+                 return false;
+             if (entry.risk_available)
+             {
+@@ -540,21 +544,21 @@
+         for (int i = 0; i < length; i++)
+         {
+             RonRisk r = entry.ron_risks[i];
+-            tiles[i] = $"{TileName(r.tile - 1)} {r.probability:P1}";
+-        }
+-        return "ロン仮説・打牌別  " + string.Join("  ", tiles);
+-    }
+-
+-    private static int DangerStage(int points)
+-    {
+-        if (points < -10) return 1;
+-        if (points < 0) return 2;
+-        if (points <= 10) return 3;
+-        if (points <= 20) return 4;
+-        if (points <= 30) return 5;
+-        if (points <= 39) return 6;
+-        return 7;
+-    }
++            tiles[i] = $"{TileName(r.tile - 1)}（候補内 {r.hypothesis_hits}/{entry.risk_trials}組）";
++        }
++        return "ロンされる牌の候補〈試験表示〉  " + string.Join("  ", tiles);
++    }
++
++    // Stage 1 is the sole unknown picture. Progress is hand shape, not turns.
++    private static int ProgressStage(Opponent entry)
++    {
++        return entry != null && entry.progress_stage >= 1 && entry.progress_stage <= 7
++            ? entry.progress_stage : 1;
++    }
++
++    private bool HasCurrentPrediction => prediction != null && desired != null
++        && displayed != null && displayed.round == desired.round && displayed.json == desired.json
++        && string.IsNullOrEmpty(error);
+ 
+     private void LoadDangerMedia()
+     {
+@@ -566,7 +570,8 @@
+         {
+             badges[stage - 1] = Resources.Load<Texture2D>($"MahjongDanger/Stage{stage}");
+             dangerTracks[stage - 1] = Resources.Load<AudioClip>($"MahjongDanger/Music{stage}");
+-            dangerTracks[stage - 1].LoadAudioData();
++            if (dangerTracks[stage - 1] != null)
++                dangerTracks[stage - 1].LoadAudioData();
+         }
+         dangerMusic = gameObject.AddComponent<AudioSource>();
+         dangerMusic.playOnAwake = false;
+@@ -578,7 +583,7 @@
+     {
+         foreach (int stage in MusicPriority)
+             foreach (Opponent opponent in visible.opponents)
+-                if (DangerStage(opponent.danger_index) == stage)
++                if (ProgressStage(opponent) == stage)
+                     return stage;
+         return 0;
+     }
+@@ -590,13 +595,18 @@
+ 
+     private void SyncDangerMusic()
+     {
+-        if (mode != GameMode.Prediction || !assistEnabled || !CanShowOverlay() || roundEnded || prediction == null)
++        if (mode != GameMode.Prediction || !assistEnabled || !CanShowOverlay() || roundEnded || !HasCurrentPrediction)
+         {
+             StopDangerMusic();
+             return;
+         }
+         LoadDangerMedia();
+         int stage = PreferredMusicStage(prediction);
++        if (stage < 1 || stage > dangerTracks.Length)
++        {
++            StopDangerMusic();
++            return;
++        }
+         AudioClip next = dangerTracks[stage - 1];
+         if (dangerMusic.clip == next)
+             return;
+@@ -692,7 +702,7 @@
+         };
+         if (panelFont != null)
+             labelStyle.font = buttonStyle.font = titleStyle.font = tileStyle.font = panelFont;
+-        badgeValueStyle = new GUIStyle(tileStyle) { fontSize = 24, fontStyle = FontStyle.Bold };
++        badgeValueStyle = new GUIStyle(tileStyle) { fontSize = 16, fontStyle = FontStyle.Bold, wordWrap = true };
+         assistButtonStyle = new GUIStyle(buttonStyle) { fontSize = 20 };
+         modeButtonStyle = new GUIStyle(buttonStyle) { fontSize = 26 };
+     }
+@@ -710,11 +720,12 @@
+             float x = Mathf.Clamp(center.x * viewport.x - width * 0.5f, 4f, viewport.x - width - 4f);
+             const float seatLabelHeight = 28f;
+             float y = Mathf.Clamp(center.y * viewport.y - height * 0.5f, seatLabelHeight + 4f, viewport.y - height - 4f);
+-            int points = prediction.opponents[offset - 1].danger_index;
++            Opponent entry = prediction.opponents[offset - 1];
++            int stage = HasCurrentPrediction ? ProgressStage(entry) : 1;
+             Fill(new Rect(x, y - seatLabelHeight, width, height + seatLabelHeight), new Color(0.04f, 0.12f, 0.10f, 0.94f));
+             GUI.Label(new Rect(x, y - seatLabelHeight, width, seatLabelHeight), $"{seat + 1}P", badgeValueStyle);
+-            GUI.DrawTexture(new Rect(x + (width - icon) * 0.5f, y + 3f, icon, icon), badges[DangerStage(points) - 1], ScaleMode.ScaleToFit);
+-            string value = $"{points:+0;-0;0}点";
++            GUI.DrawTexture(new Rect(x + (width - icon) * 0.5f, y + 3f, icon, icon), badges[stage - 1], ScaleMode.ScaleToFit);
++            string value = !HasCurrentPrediction ? "更新中" : entry.progress_short ?? "予測不能";
+             GUI.Label(new Rect(x, y + 63f, width, height - 63f), value, badgeValueStyle);
+         }
+     }
+@@ -722,7 +733,7 @@
+     private void DrawTiles(Opponent entry, float availableWidth)
+     {
+         const float cellWidth = 49f;
+-        const float cellHeight = 91f;
++        const float cellHeight = 71f;
+         int columns = Mathf.Max(1, Mathf.FloorToInt(availableWidth / (cellWidth + 4f)));
+         int column = 0;
+         bool any = false;
+@@ -742,7 +753,6 @@
+             else
+                 GUI.Label(image, TileName(tile), tileStyle);
+             GUI.Label(new Rect(cell.x, cell.y + 51f, cellWidth, 20f), $"×{count}", tileStyle);
+-            GUI.Label(new Rect(cell.x, cell.y + 71f, cellWidth, 20f), $"{entry.tile_support[tile]:P0}", tileStyle);
+             column++;
+             if (column == columns)
+             {
+@@ -845,9 +855,9 @@
+             GUILayout.Label("終局前の最終予測", labelStyle);
+         if (error != null)
+             GUILayout.Label("予測を取得できません。 " + error, labelStyle);
+-        if (prediction == null && error == null)
++        if ((prediction == null || (!roundEnded && !HasCurrentPrediction)) && error == null)
+             GUILayout.Label(roundEnded ? "この局の手番予測はありません" : "自分の手番の予測を待っています…", labelStyle);
+-        if (prediction != null)
++        if (prediction != null && (roundEnded || HasCurrentPrediction))
+         {
+             int next = GUILayout.Toolbar(selectedOpponent, Array.ConvertAll(prediction.opponents,
+                                                                            entry => $"{entry.seat + 1}P"), buttonStyle);
+@@ -856,12 +866,11 @@
+             selectedOpponent = next;
+             Opponent entry = prediction.opponents[selectedOpponent];
+             scroll = GUILayout.BeginScrollView(scroll);
+-            GUILayout.Label($"保有の推定割合（1枚以上）／ 仮手牌{prediction.search_samples}組", labelStyle);
++            GUILayout.Label($"候補手牌（{entry.concealed_size}枚・推定）", labelStyle);
+             DrawTiles(entry, area.width - 45f);
+-            string pace = entry.turn_estimate > 0 ? $" ／ 自摸の概算 {entry.turn_estimate:F1}巡" : "";
+-            if (entry.turns_beyond_round)
+-                pace += "（残り巡数の目安を超過）";
+-            GUILayout.Label($"聴牌相当 {entry.tenpai_index}% ／ 和了形まで最短あと{entry.minimum_draws}自摸{pace}", labelStyle);
++            GUILayout.Label(entry.progress_label ?? "まだ判断できません", labelStyle);
++            GUILayout.Label(entry.progress_detail ?? "予測を更新してください。", labelStyle);
++            GUILayout.Label("進行度は試験表示です。危険牌の的中精度は確認目標に達していません。", labelStyle);
+             if (entry.routes != null && entry.routes.Length > 0)
+                 GUILayout.Label("手の狙い候補  " + string.Join("・", entry.routes), labelStyle);
+             if (entry.risk_available && entry.risk_trials > 0 && entry.ron_risks.Length > 0)

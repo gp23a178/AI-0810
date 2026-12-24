@@ -1,0 +1,32 @@
+{
+ "weights": {
+  "danger_research_2026121301": "e6901ed97ce3ae7452b401fb721ce4dd1f36d210d5eeac2cfb6d4acdae419858",
+  "danger_research_2026121302": "b1b1120688cc9e484dc1c96e020190e60d4aefecb0b48a7c3490e18fc532d709",
+  "danger_research_2026121303": "17b7f9819b64ae1b2df55efcf0a18d4e27211f6ba97cb5f20c064e99f5cc89fb",
+  "state_score_2026121301": "dfd18e818cfb0e6abd75d0f3db40894043d4b192fe85bd1cd00f035407f7c0d9",
+  "state_score_2026121301_half0": "d316022d1925697678160e33ed1a35a33b5708a30a77ed5a72ecd70d6fc76116",
+  "state_score_2026121301_half1": "c25bdae6a6314d786f6df8330a236deaf08e895b8a3f0a5b6d2fa45b0c953cab",
+  "state_score_2026121302": "17dabd4aa321313ea01f457e0db15c3b19bb53ee61556eddc4bbb32c1468df32",
+  "state_score_2026121302_half0": "63410bea1e26e43d7cc7b556916e5ed7d9b091152987a5accd053e57f17a5399",
+  "state_score_2026121302_half1": "f867290e61928de7eba2ac2db64c3f61e6c019c0acacd7c14015cf497c6cba1c",
+  "state_score_2026121303": "bee9e8f5bc09f56df4911d1a2cc4bc6ead8cb7bf42a3c9af7d7affa02849cd5c",
+  "state_score_2026121303_half0": "14e8246f0f67b1b99085c7f48fe0e300aecbdf1f7728e0571129ab14b52d5253",
+  "state_score_2026121303_half1": "9df14745a601fe6eb12f7a94e3c005ebddaf7178ba295208853e64edbced46e1"
+ },
+ "platt": {
+  "2026121301": [
+   0.9933891519153919,
+   -0.00426299901094751
+  ],
+  "2026121302": [
+   0.9928010216386439,
+   0.0008071904519946216
+  ],
+  "2026121303": [
+   1.0001344071029734,
+   0.01105532568022305
+  ]
+ },
+ "comparison": "標準（手牌予測なし）／午前（★ありの手牌予測）／新（今の本研究の手牌予測）",
+ "primary": "相手情報=対数損失、危険牌=AP。新−午前、新−標準の2比較で調整した同時95%区間、対局単位2000回、未使用400対局"
+}

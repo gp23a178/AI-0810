@@ -1,0 +1,65 @@
+[
+  {
+    "progress_evaluated": false,
+    "progress_shanten": -1,
+    "progress_stage": 1,
+    "progress_label": "まだ判断できません",
+    "progress_short": "予測不能",
+    "progress_source": "unavailable",
+    "progress_detail": "情報が少ない、または今の手の形を推定できません。安全という意味ではありません。"
+  },
+  {
+    "progress_evaluated": false,
+    "progress_shanten": 4,
+    "progress_stage": 2,
+    "progress_label": "完成まで段階が残っています（推定）",
+    "progress_short": "四向聴以上",
+    "progress_source": "hypothetical_hand_shape",
+    "progress_detail": "候補の手牌は四向聴以上です。手の形を整える必要があります。 実際に必要なターン数の予測ではありません。"
+  },
+  {
+    "progress_evaluated": false,
+    "progress_shanten": 3,
+    "progress_stage": 3,
+    "progress_label": "手の形が整い始めています（推定）",
+    "progress_short": "三向聴・推定",
+    "progress_source": "hypothetical_hand_shape",
+    "progress_detail": "候補の手牌は三向聴相当です。まだ組み合わせを整える段階です。 実際に必要なターン数の予測ではありません。"
+  },
+  {
+    "progress_evaluated": false,
+    "progress_shanten": 2,
+    "progress_stage": 4,
+    "progress_label": "完成に近づいています（推定）",
+    "progress_short": "二向聴・推定",
+    "progress_source": "hypothetical_hand_shape",
+    "progress_detail": "候補の手牌は二向聴相当です。テンパイまで手の形をあと2段階進める必要があります。 実際に必要なターン数の予測ではありません。"
+  },
+  {
+    "progress_evaluated": false,
+    "progress_shanten": 1,
+    "progress_stage": 5,
+    "progress_label": "イーシャンテン相当（推定）",
+    "progress_short": "一向聴・推定",
+    "progress_source": "hypothetical_hand_shape",
+    "progress_detail": "候補の手牌は、テンパイまで手の形をあと1段階進める必要があります。 実際に必要なターン数の予測ではありません。"
+  },
+  {
+    "progress_evaluated": false,
+    "progress_shanten": 0,
+    "progress_stage": 6,
+    "progress_label": "テンパイの可能性（推定）",
+    "progress_short": "テンパイ？",
+    "progress_source": "hypothetical_hand_shape",
+    "progress_detail": "候補の手牌は、あと1枚で和了形になる形です。役やフリテンの確認が別に必要です。 実際に必要なターン数の予測ではありません。"
+  },
+  {
+    "progress_evaluated": false,
+    "progress_shanten": -1,
+    "progress_stage": 7,
+    "progress_label": "立直を確認",
+    "progress_short": "立直を確認",
+    "progress_source": "public_riichi",
+    "progress_detail": "公開された立直を確認しました。どの牌でもロンされるという意味ではありません。"
+  }
+]

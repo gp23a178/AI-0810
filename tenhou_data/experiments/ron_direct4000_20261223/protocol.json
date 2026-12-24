@@ -1,0 +1,51 @@
+{
+  "seed": 2026122301,
+  "sizes": {
+    "train": 4000,
+    "development": 400,
+    "final": 400
+  },
+  "points": 32,
+  "model_seeds": [
+    2026122301,
+    2026122302,
+    2026122303
+  ],
+  "label": "Any of the 3 opponents can legally ron this discard now (yaku and all furiten included). Oracle v4.",
+  "unit": "one legally discardable tile kind at one own decision",
+  "variants": {
+    "S": "sampling reference: river1000 hand model, 128 joint hands, legal ron frequency",
+    "R": "logistic on simple known rules only",
+    "A": "direct model, without the river counts at +-1/+-2",
+    "B": "A + target opponent river at +-1/+-2 (research feature)",
+    "C": "B + research hand model count probabilities"
+  },
+  "primary": "final average precision (AP) of any-opponent legal ron",
+  "contrasts": [
+    [
+      "A",
+      "S"
+    ],
+    [
+      "B",
+      "A"
+    ],
+    [
+      "C",
+      "B"
+    ]
+  ],
+  "interval": "paired whole-game bootstrap 2000; Bonferroni simultaneous 95% over the 3 contrasts",
+  "training": "same architecture, initial seeds, order; at most 12 epochs, best development log loss kept",
+  "selection": "displayed variant = lowest mean development log loss among A/B/C, before final is extracted",
+  "calibration": "Platt scaling on development only",
+  "display_levels": {
+    "注意": 0.05,
+    "危険": 0.1,
+    "特に危険": 0.2
+  },
+  "hard_rule": "tiles that opponent discarded or passed (furiten) are zero for that opponent",
+  "production_changed": false,
+  "fresh_pool": 43152,
+  "used_games": 8258
+}

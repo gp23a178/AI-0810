@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-24",
+ "epochs": 20,
+ "seeds": [
+  2026121301,
+  2026121302,
+  2026121303
+ ],
+ "order": "1本ずつ順番に学習。最良の周は調整用の対局の損失で選ぶ",
+ "hand": {
+  "train": "1000対局（前回と同じ）",
+  "development": "200対局（前回と同じ）",
+  "schedule": "前回と同じ120周用の学習率のまま20周で止める",
+  "variants": {
+   "standard": "標準",
+   "old": "旧（周辺牌の枚数）",
+   "research": "本研究（周辺牌の捨て方＋局面の強さ）",
+   "nocut": "本研究（手出し・ツモ切りなし）"
+  },
+  "primary": "平均一致枚数",
+  "contrasts": [
+   [
+    "old",
+    "standard"
+   ],
+   [
+    "research",
+    "old"
+   ],
+   [
+    "research",
+    "standard"
+   ],
+   [
+    "research",
+    "nocut"
+   ]
+  ]
+ },
+ "state": {
+  "train": "4000対局",
+  "development": "400対局",
+  "target": "リーチしていない相手のシャンテン数（0/1/2/3以上）",
+  "variants": {
+   "standard": "標準",
+   "research": "本研究",
+   "score": "本研究＋点数差・一発・ダブルリーチ",
+   "nocut": "本研究（手出し・ツモ切りなし）"
+  },
+  "primary": "対数損失（小さいほど良い）",
+  "contrasts": [
+   [
+    "research",
+    "standard"
+   ],
+   [
+    "score",
+    "research"
+   ],
+   [
+    "research",
+    "nocut"
+   ]
+  ]
+ },
+ "danger": {
+  "train": "4000対局",
+  "development": "400対局",
+  "target": "相手3人の誰かが合法的にロンできる牌",
+  "variants": {
+   "standard": "標準",
+   "oldhand": "旧モデルの手牌予測を使う版",
+   "research": "本研究",
+   "score": "本研究＋点数差・一発・ダブルリーチ",
+   "nocut": "本研究（手出し・ツモ切りなし）"
+  },
+  "primary": "AP（大きいほど良い）",
+  "contrasts": [
+   [
+    "research",
+    "standard"
+   ],
+   [
+    "research",
+    "oldhand"
+   ],
+   [
+    "score",
+    "research"
+   ],
+   [
+    "research",
+    "nocut"
+   ]
+  ],
+  "tenpai": "テンパイ確率は、学習局面を含まない半分ずつの手牌状態モデルで計算。oldhandとscoreも本研究と同じ確率を使う"
+ },
+ "adoption": "点数差などは、調整用の対局で3回とも良くなった場合だけ入れる（手牌状態=対数損失、危険牌=AP）",
+ "final": "どの学習・調整にも使っていない400対局。全モデルの固定後に正解を作る。対局単位の再抽出2000回、モデルの種類ごとに比較数で調整した同時95%区間",
+ "fresh_pool": 38352,
+ "used_games": 13058
+}

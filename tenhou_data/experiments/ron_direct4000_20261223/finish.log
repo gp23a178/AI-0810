@@ -1,0 +1,237 @@
+R_2026122301 {'platt': [1.0203171901804022, 0.09046270152114033], 'development_ap': 0.1481022111466586, 'development_loss': 0.0905904620885849}
+R_2026122302 {'platt': [1.021187774691552, 0.09552075289869943], 'development_ap': 0.1480198678365158, 'development_loss': 0.09059266000986099}
+R_2026122303 {'platt': [1.021642529296272, 0.10291940994955517], 'development_ap': 0.14796507303009288, 'development_loss': 0.0905999094247818}
+A_2026122301 {'platt': [1.0075409993583615, 0.013364317948818538], 'development_ap': 0.1913907706143544, 'development_loss': 0.08493152260780334}
+A_2026122302 {'platt': [0.9969074590989484, 0.037918274216939274], 'development_ap': 0.19245232597795828, 'development_loss': 0.08494178205728531}
+A_2026122303 {'platt': [1.024312179932856, 0.07934006119120784], 'development_ap': 0.1925506042473645, 'development_loss': 0.08496574312448502}
+B_2026122301 {'platt': [0.9931673112397301, 0.026436245526985758], 'development_ap': 0.19271677552446037, 'development_loss': 0.08462096750736237}
+B_2026122302 {'platt': [0.9934140205212872, 0.033689424995035466], 'development_ap': 0.19270286351696175, 'development_loss': 0.08465162664651871}
+B_2026122303 {'platt': [1.0203441377733284, 0.07042798341769618], 'development_ap': 0.19381882440462794, 'development_loss': 0.08464690297842026}
+C_2026122301 {'platt': [0.9994539925559113, -0.0023911914935679235], 'development_ap': 0.19355875803030623, 'development_loss': 0.08460003137588501}
+C_2026122302 {'platt': [1.0007295020163753, -0.006502800005264042], 'development_ap': 0.19327261226177583, 'development_loss': 0.08459416031837463}
+C_2026122303 {'platt': [1.01770092338597, 0.06733559955332513], 'development_ap': 0.19392481541111117, 'development_loss': 0.08455539494752884}
+S {'platt': [0.6416655533287834, 0.7472919527650439], 'development_ap': 0.03117436259480113}
+selected C 2026122303 {'A': 0.08494634926319122, 'B': 0.08463983237743378, 'C': 0.08458319554726283}
+final 400 400 errors 0 113 s
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798024259.244130    8925 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798024260.190068    8925 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+final positions 12780 features 101 candidates 129124 dangerous 3302 rate 0.0256
+final sampling seconds/decision 0.04095905167065871
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798024440.158153    9016 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798024441.045880    9016 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+{
+ "positions": 12780,
+ "games": 400,
+ "candidates": 129124,
+ "dangerous": 3302,
+ "base_rate": 0.02557231808184381,
+ "ap": {
+  "R": {
+   "value": 0.1458895317515198,
+   "ci95": [
+    0.13648780934261823,
+    0.1562197994744732
+   ]
+  },
+  "A": {
+   "value": 0.18557703563616465,
+   "ci95": [
+    0.1713477994305826,
+    0.20165360159690693
+   ]
+  },
+  "B": {
+   "value": 0.18653796184517457,
+   "ci95": [
+    0.17259870600470428,
+    0.20203761222058098
+   ]
+  },
+  "C": {
+   "value": 0.1865700501915222,
+   "ci95": [
+    0.17267203413684543,
+    0.20245050617184907
+   ]
+  },
+  "S": {
+   "value": 0.03159092302805576,
+   "ci95": [
+    0.029295641298759063,
+    0.03463685705108433
+   ]
+  }
+ },
+ "brier": {
+  "R": 0.023125624793306754,
+  "A": 0.022385821612854715,
+  "B": 0.022350289714348298,
+  "C": 0.022343877091181075,
+  "S": 0.02482038534207548
+ },
+ "contrasts": {
+  "A-S": {
+   "value": 0.1539861126081089,
+   "simultaneous95": [
+    0.13736710474530275,
+    0.17271746403014476
+   ],
+   "per_seed": [
+    0.15418822450167918,
+    0.15432561914553317,
+    0.15344449417711425
+   ]
+  },
+  "B-A": {
+   "value": 0.0009609262090099213,
+   "simultaneous95": [
+    -0.002928139672754764,
+    0.005176543693197961
+   ],
+   "per_seed": [
+    0.000931732033323418,
+    0.00013105161579254898,
+    0.0018199949779138247
+   ]
+  },
+  "C-B": {
+   "value": 3.208834634763069e-05,
+   "simultaneous95": [
+    -0.001676351755406964,
+    0.0019346177596984808
+   ],
+   "per_seed": [
+    0.00030290505798608036,
+    -0.000695559316957306,
+    0.000488919298014201
+   ]
+  }
+ },
+ "selected": "C_2026122303",
+ "levels": {
+  "注意": {
+   "cut": 0.05,
+   "tiles": 23014,
+   "hit": 2708,
+   "precision": 0.11766750673503085,
+   "precision_ci": [
+    0.11222477946909766,
+    0.12339970712738361
+   ],
+   "recall": 0.8201090248334343,
+   "recall_ci": [
+    0.8022053920550066,
+    0.8365833068167702
+   ],
+   "decisions": 0.3314553990610329
+  },
+  "危険": {
+   "cut": 0.1,
+   "tiles": 12327,
+   "hit": 1942,
+   "precision": 0.15754035856250506,
+   "precision_ci": [
+    0.1492225744912575,
+    0.16588218137007227
+   ],
+   "recall": 0.5881284070260449,
+   "recall_ci": [
+    0.564578426112069,
+    0.6103981317823021
+   ],
+   "decisions": 0.24413145539906103
+  },
+  "特に危険": {
+   "cut": 0.2,
+   "tiles": 2548,
+   "hit": 630,
+   "precision": 0.24725274725274726,
+   "precision_ci": [
+    0.22764416224777387,
+    0.26833460502639656
+   ],
+   "recall": 0.19079345850999394,
+   "recall_ci": [
+    0.17406785043266557,
+    0.20855394980847994
+   ],
+   "decisions": 0.09014084507042254
+  }
+ },
+ "bands": [
+  {
+   "low": 0,
+   "high": 0.01,
+   "tiles": 86089,
+   "predicted": 0.0014257879229262471,
+   "actual": 0.0014519857356921325
+  },
+  {
+   "low": 0.01,
+   "high": 0.02,
+   "tiles": 8450,
+   "predicted": 0.014457380399107933,
+   "actual": 0.01668639053254438
+  },
+  {
+   "low": 0.02,
+   "high": 0.05,
+   "tiles": 11571,
+   "predicted": 0.03292611241340637,
+   "actual": 0.028346728891193503
+  },
+  {
+   "low": 0.05,
+   "high": 0.1,
+   "tiles": 10687,
+   "predicted": 0.07341459393501282,
+   "actual": 0.07167586787685974
+  },
+  {
+   "low": 0.1,
+   "high": 0.2,
+   "tiles": 9779,
+   "predicted": 0.13853545486927032,
+   "actual": 0.13416504755087433
+  },
+  {
+   "low": 0.2,
+   "high": 1.01,
+   "tiles": 2548,
+   "predicted": 0.2554752826690674,
+   "actual": 0.24725274725274726
+  }
+ ],
+ "reference": {
+  "注意_S": 0.032284696271834536,
+  "注意_R_2026122303": 0.11036760232901711,
+  "危険_S": 0.039425651009978094,
+  "危険_R_2026122303": 0.1419647927314026,
+  "特に危険_S": 0.08791208791208792,
+  "特に危険_R_2026122303": 0.20054945054945056
+ },
+ "strata": {
+  "riichi": {
+   "tiles": 21202,
+   "rate": 0.09286859730214131,
+   "R": 0.16794020972374177,
+   "A": 0.20759613810547353,
+   "B": 0.20567639701981988,
+   "C": 0.20561239837345113,
+   "S": 0.094550694295324
+  },
+  "no_riichi": {
+   "tiles": 107922,
+   "rate": 0.012351513129853041,
+   "R": 0.10120425728901929,
+   "A": 0.14512833828488245,
+   "B": 0.15169289846926207,
+   "C": 0.15220774583030727,
+   "S": 0.02328471804794674
+  }
+ }
+}

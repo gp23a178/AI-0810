@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="504pt" viewBox="0 0 1152 504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-23T16:20:23.887427</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 504 
+L 1152 504 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 36 253.44 
+L 540 253.44 
+Q 548.64 253.44 548.64 244.8 
+L 548.64 118.8 
+Q 548.64 110.16 540 110.16 
+L 36 110.16 
+Q 27.36 110.16 27.36 118.8 
+L 27.36 244.8 
+Q 27.36 253.44 36 253.44 
+z
+" clip-path="url(#pc51e58f28d)" style="fill: #e9f1fa; stroke: #b9c6cf; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 597.6 253.44 
+L 1116 253.44 
+Q 1124.64 253.44 1124.64 244.8 
+L 1124.64 118.8 
+Q 1124.64 110.16 1116 110.16 
+L 597.6 110.16 
+Q 588.96 110.16 588.96 118.8 
+L 588.96 244.8 
+Q 588.96 253.44 597.6 253.44 
+z
+" clip-path="url(#pc51e58f28d)" style="fill: #fff1d8; stroke: #b9c6cf; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'Meiryo'; text-anchor: start; fill: #203341" x="25.2" y="45.392383" transform="rotate(-0 25.2 45.392383)">「34個の数」と「5要素の印」は、役割が違います</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 13px; font-family: 'Meiryo'; text-anchor: start; fill: #566775" x="25.2" y="79.813086" transform="rotate(-0 25.2 79.813086)">牌の順番：一～九萬、一～九筒、一～九索、東・南・西・北・白・發・中</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Meiryo'; text-anchor: start; fill: #203341" x="45.36" y="142.926875" transform="rotate(-0 45.36 142.926875)">入力：牌の種類ごとに数える</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 14px; font-family: 'Meiryo'; fill: #203341" transform="translate(45.36 186.09625)">例：三萬を2枚、五萬を1枚捨てた</text>
+    <text style="font-size: 14px; font-family: 'Meiryo'; fill: #203341" transform="translate(45.36 208.313594)">→ [0, 0, 2, 0, 1, 0, …]　34種類分の枚数</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Meiryo'; text-anchor: start; fill: #203341" x="606.96" y="142.926875" transform="rotate(-0 606.96 142.926875)">教師：その牌を実際に何枚持っていたか</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 14px; font-family: 'Meiryo'; fill: #203341" transform="translate(606.96 186.290937)">例：相手が五萬を2枚持っていた</text>
+    <text style="font-size: 14px; font-family: 'Meiryo'; fill: #203341" transform="translate(606.96 208.340937)">→ 正解「2枚」を [0, 0, 1, 0, 0] にする</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 17px; font-family: 'Meiryo'; fill: #203341" transform="translate(43.2 321.574805)">今回の比較モデルは、捨て牌の1枚ごとに</text>
+    <text style="font-size: 17px; font-family: 'Meiryo'; fill: #203341" transform="translate(43.2 347.074805)">34個の印を並べる方式ではありません。</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 17px; font-family: 'Meiryo'; fill: #203341" transform="translate(604.8 321.574805)">5つの位置は、左から 0・1・2・3・4枚。</text>
+    <text style="font-size: 17px; font-family: 'Meiryo'; fill: #203341" transform="translate(604.8 347.074805)">正解の位置だけを1にします。</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 16px; font-family: 'Meiryo'; fill: #203341" transform="translate(43.2 433.2)">入力は410個の数値。出力と教師の分類は「3人 × 34種類 × 5通り」。</text>
+    <text style="font-size: 16px; font-family: 'Meiryo'; fill: #203341" transform="translate(43.2 457.2)">「5ビットの入力が2つ」ではありません。旧方式の捨て牌履歴とは区別します。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc51e58f28d">
+   <rect x="0" y="0" width="1152" height="504"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,181 @@
+diff --git a/src/header/GTP.h b/src/header/GTP.h
+index 219dcae..e0c91a7 100755
+--- a/src/header/GTP.h
++++ b/src/header/GTP.h
+@@ -160,6 +160,7 @@ public:
+ 	void Print_legal_board();	//駒番号も一緒に表示されるが、実際にlegal_board[]に入っているのは'@'か'.'だけ
+ 
+ private:
++	int mahjong_watch_observer = -1;
+ 	char in_str[FRAME];
+ 	bool Output_Data(const char* data, ...);
+ 	bool Error_Data(const char* data, ...);
+diff --git a/src/header/RULES_and_MAKE_MOVE.h b/src/header/RULES_and_MAKE_MOVE.h
+index 56beada..639424d 100755
+--- a/src/header/RULES_and_MAKE_MOVE.h
++++ b/src/header/RULES_and_MAKE_MOVE.h
+@@ -337,6 +337,7 @@ public:
+ 	void state_board_chess(int sb_debug);
+ 	void state_board_checkers(int sb_debug);
+ 	void state_board_mahjong(int sb_debug);
++	std::string mahjong_public_observation(int observer);
+ 	void state_board_millionaire(int sb_debug);
+ 	void state_board_suzumejong(int sb_debug);
+ 	void state_board_chinesecheckers(int sb_debug);
+diff --git a/src/source/GTP.cpp b/src/source/GTP.cpp
+index 736c383..a3ead7f 100755
+--- a/src/source/GTP.cpp
++++ b/src/source/GTP.cpp
+@@ -1076,6 +1076,7 @@ bool GTP::Set_Gtp()
+ bool GTP::Loop_Gtp()
+ {
+ 	char* str;
++	std::string watched_observation;
+ 	// stdoutをバッファリングしないように。GTPで通信に失敗するので。
+ 	// GTP以外ではできるだけ出力をしないこと　場合によってめっちゃ遅くなる
+ 
+@@ -1149,6 +1150,16 @@ bool GTP::Loop_Gtp()
+ 			{
+ 				break;
+ 			}
++			if (mahjong_watch_observer >= 0) {
++				const std::string observation = mahjong_public_observation(mahjong_watch_observer);
++				if (observation != watched_observation) {
++					watched_observation = observation;
++					if (!observation.empty()) {
++						Output_Data("%s\n", observation.c_str());
++						std::fflush(stdout);
++					}
++				}
++			}
+ 		}
+ 	}
+ 	return true;
+@@ -2882,6 +2893,32 @@ bool GTP::Move_Gtp(char* str)
+ 		fflush(fpd);
+ #endif
+ 	}
++	else if (cmd == "mahjong_public_observation" || cmd == "mahjong_watch")
++	{
++		// Offline validation only. Do not expose observer selection over GUI/TCP.
++		if (tcp_flag || gui_flag || arena_flag) {
++			Output_Data("?This command is only available in the offline console (-c)\n");
++		}
++		else {
++			const int observer = get_player_name(str);
++			if (observer < 0 || observer >= 4) {
++				Output_Data("?Select an observer from 1P to 4P\n");
++			}
++			else if (cmd == "mahjong_watch") {
++				mahjong_watch_observer = observer;
++			}
++			else {
++				const std::string observation = mahjong_public_observation(observer);
++				if (observation.empty()) {
++					Output_Data("?No active four-player mahjong round\n");
++				}
++				else {
++					Output_Data("%s\n", observation.c_str());
++					std::fflush(stdout);
++				}
++			}
++		}
++	}
+ 	else if (cmd == "cand")
+ 	{
+ 		TE cand_mov;
+diff --git a/src/source/RULES.cpp b/src/source/RULES.cpp
+index 3acf2c0..7f5b19d 100755
+--- a/src/source/RULES.cpp
++++ b/src/source/RULES.cpp
+@@ -1,5 +1,8 @@
+ ﻿#include"RULES_and_MAKE_MOVE.h"
+ #include <AI.h>
++#ifdef __linux__
++#include "terminal_predictions.h"
++#endif
+ 
+ int assist_param[B_ASSIST_NUM]; // 支援用情報で利用する各ゲーム独自パラメータを格納するための領域(0～93の値を入れること) 将来的には Boardとかに移したい
+ 
+@@ -800,7 +803,11 @@ void RULES_and_MAKE_MOVE::koma_data_print(FILE* fp) {
+ #endif
+ 
+ 
+-	for (int pname = 0; pname < get_max_player_num(); pname++) {
++	int first_zone = 0;
++#ifdef __linux__
++	if (print_terminal_predictions(*this, fp)) first_zone = 4;
++#endif
++	for (int pname = first_zone; pname < get_max_player_num(); pname++) {
+ 
+ 		if (get_koma_data_size(pname) > 0)
+ 			fprintf(fp, "p%d,", pname + 1);
+diff --git a/src/source/peculiar/RULES_mahjong.cpp b/src/source/peculiar/RULES_mahjong.cpp
+index d88cb1d..ec9fc38 100755
+--- a/src/source/peculiar/RULES_mahjong.cpp
++++ b/src/source/peculiar/RULES_mahjong.cpp
+@@ -1,4 +1,5 @@
+ ﻿#include"RULES_and_MAKE_MOVE.h"
++#include <sstream>
+ 
+ // 注）thread 利用するのでプレイに変化するローカル変数は使わない
+ 
+@@ -1765,6 +1766,58 @@ int get_furo_size(RULES_and_MAKE_MOVE& rmm, int player) { //カンの場合は3
+ 	return result;
+ }
+ 
++
++std::string RULES_and_MAKE_MOVE::mahjong_public_observation(int observer)
++{
++	if (game_select != GM_MAHJONG || get_player_num() != 4 || observer < 0 || observer >= 4
++		|| ed.is_end() || get_koma_data_size(DORA) == 0) {
++		return {};
++	}
++
++	// Read only the visible sizes of other hands, and only the observer's tile types.
++	std::ostringstream out;
++	auto tiles = [&](int zone) {
++		out << '[';
++		for (int i = 0; i < get_koma_data_size(zone); ++i) {
++			if (i) out << ',';
++			out << get_furo_koma_type(get_koma_type(zone, i));
++		}
++		out << ']';
++	};
++	out << "{\"schema\":\"pifw-mahjong-observation-v2\",\"observer\":" << observer << ",\"own_hand\":";
++	tiles(observer);
++	out << ",\"rivers\":[";
++	for (int seat = 0; seat < 4; ++seat) {
++		if (seat) out << ',';
++		tiles(kawa_player_name(seat));
++	}
++	out << "],\"meld_tiles\":[";
++	for (int seat = 0; seat < 4; ++seat) {
++		if (seat) out << ',';
++		tiles(furo_player_name(seat));
++	}
++	out << "],\"meld_counts\":[";
++	for (int seat = 0; seat < 4; ++seat) {
++		if (seat) out << ',';
++		out << get_furo_size(*this, seat) / 3;
++	}
++	out << "],\"concealed_sizes\":[";
++	for (int seat = 0; seat < 4; ++seat) {
++		if (seat) out << ',';
++		out << get_koma_data_size(seat);
++	}
++	out << "],\"riichi\":[";
++	const int declared = get_koma_data_ext(EXT_RIICHIED_PLAYER_BIT);
++	for (int seat = 0; seat < 4; ++seat) {
++		if (seat) out << ',';
++		out << (is_player_bit(declared, seat) ? 1 : 0);
++	}
++	out << "],\"dora_indicators\":";
++	tiles(DORA);
++	out << '}';
++	return out.str();
++}
++
+ #define OMT_UP1 1
+ #define OMT_UP2 2
+ #define OMT_DOWN1 -1

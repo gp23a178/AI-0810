@@ -1,0 +1,102 @@
+diff --git a/Assets/kyoutuu/ManagerScene.cs b/Assets/kyoutuu/ManagerScene.cs
+index fdb89c0..1b0d51f 100755
+--- a/Assets/kyoutuu/ManagerScene.cs
++++ b/Assets/kyoutuu/ManagerScene.cs
+@@ -118,6 +118,12 @@ public class ManagerScene : MonoBehaviour
+         OnDemandRendering.renderFrameInterval = (renderActiveGrace > 0) ? 1 : IDLE_RENDER_INTERVAL;
+     }
+ 
++    private void OnDestroy()
++    {
++        stream?.Dispose();
++        stream = null;
++    }
++
+     private async void ConnectToServer()
+     {
+ 
+@@ -129,7 +135,13 @@ public class ManagerScene : MonoBehaviour
+ 
+         // ConnectToAnyServer()メソッドを非同期で呼び出し、結果を待つ
+         // この間、他の処理は継続される
+-        stream = await connectionManager.ConnectToAnyServer();
++        var connectedStream = await connectionManager.ConnectToAnyServer();
++        if (this == null)
++        {
++            connectedStream?.Dispose();
++            return;
++        }
++        stream = connectedStream;
+ 
+         if (stream != null)
+         {
+@@ -521,6 +533,8 @@ public class ManagerScene : MonoBehaviour
+             Debug.Log("score / not found " + message[count - 1]);
+         }
+ 
++        int boardStart = count;
++
+         // board 情報
+         for (int y = 0; y < go_global.g_board_sizey; y++)
+         {
+@@ -590,7 +604,7 @@ public class ManagerScene : MonoBehaviour
+             Debug.Log("cand / not found " + message[count - 1]);
+         }
+ 
+-        if (count != go_global.b_extend_num + 3 * (go_global.g_board_sizex * go_global.g_board_sizey + 1))
++        if (count != boardStart + 3 * (go_global.g_board_sizex * go_global.g_board_sizey + 1))
+         {
+             Debug.Log("Error: messege count");
+         }
+@@ -739,6 +753,7 @@ public class ManagerScene : MonoBehaviour
+         }
+ 
+         go_global.g_recv_flag = true;
++        MahjongPredictionPanel.OnBoardReceived(gtp_type == EGTPCOM.GC_CLBD);
+         go_global.g_koma_data_lock_flag = false;
+         //Debug.Log("recieved");
+ 
+@@ -852,7 +867,7 @@ public class ConnectionManager : MonoBehaviour
+     // 接続試行を開始するメインメソッド
+     public async Task<NetworkStream> ConnectToAnyServer()
+     {
+-        string[] ipAddresses = { "127.0.0.1", "133.89.56.55", "133.89.56.59" };
++        string[] ipAddresses = { "127.0.0.1" };
+         int port = 10081;
+ 
+         foreach (string ipOrHost in ipAddresses)
+diff --git a/Assets/kyoutuu/common_ray_pointer.cs b/Assets/kyoutuu/common_ray_pointer.cs
+index edaafb2..bd10ff7 100755
+--- a/Assets/kyoutuu/common_ray_pointer.cs
++++ b/Assets/kyoutuu/common_ray_pointer.cs
+@@ -41,7 +41,17 @@ public class common_ray_pointer : MonoBehaviour
+         }
+ 
+         // スクリーン位置から3Dオブジェクトに対してRay（光線）を発射
+-        Ray rayOrigin = Camera.main.ScreenPointToRay(Mouse.current.position.ReadValue());
++        var mouse = Mouse.current;
++        if (mouse == null)
++            return;
++        Vector2 position = mouse.position.ReadValue();
++        if (MahjongPredictionPanel.BlocksBoardPointer(position))
++        {
++            go_global.g_koma_sel_idx = -1;
++            go_global.g_koma_sel_kt = 0;
++            return;
++        }
++        Ray rayOrigin = Camera.main.ScreenPointToRay(position);
+ 
+         // Rayがオブジェクトにヒットした場合
+         if (Physics.Raycast(rayOrigin, out RaycastHit hitInfo))
+diff --git a/Assets/mahjong/Mahjong.cs b/Assets/mahjong/Mahjong.cs
+index 5a963c8..3e77922 100755
+--- a/Assets/mahjong/Mahjong.cs
++++ b/Assets/mahjong/Mahjong.cs
+@@ -201,6 +201,7 @@ public class Mahjong : MonoBehaviour
+     // Start is called before the first frame update
+     void Start()
+     {
++        gameObject.AddComponent<MahjongPredictionPanel>();
+         for (int i = 0; i < Constants.GT_MAHJONG_KTQ; i++)
+             go_global.g_ins_a[i] = koma_object;
+ 
